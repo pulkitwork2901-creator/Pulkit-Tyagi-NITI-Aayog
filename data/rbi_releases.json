@@ -7241,7 +7241,30 @@
      "nri_deposits": 3.7
     }
    }
+  },
+  "64074": {
+   "kind": "sectoral",
+   "title": "Sectoral Deployment of Bank Credit – October 2026",
+   "date": "Nov 30, 2026",
+   "data": {
+    "2026-10": {
+     "credit_agri": 17.6,
+     "credit_agri_year_ago": 8.9,
+     "credit_industry": 18.1,
+     "credit_industry_year_ago": 9.9,
+     "credit_services": 24.3,
+     "credit_services_year_ago": 13.4,
+     "credit_personal": 15.1,
+     "credit_personal_year_ago": 13.7
+    }
+   }
+  },
+  "64082": {
+   "kind": "services",
+   "title": "Monthly Data on India’s International Trade in Services for the Month of October 2026",
+   "date": "Nov 30, 2026",
+   "data": {}
   }
  },
- "fetched_at": "2026-11-29"
+ "fetched_at": "2026-11-30"
 }

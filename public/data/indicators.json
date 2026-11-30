@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29T13:36:31+00:00",
+ "generated_at": "2026-11-30T13:53:17+00:00",
  "sources": {
   "mospi": {
    "status": "ok",
-   "fetched_at": "2026-11-29T13:36:31+00:00",
+   "fetched_at": "2026-11-30T13:53:17+00:00",
    "message": null
   },
   "rbi": {
@@ -12,7 +12,7 @@
    "message": null,
    "skipped": [],
    "latest_reading": "2026-11-06",
-   "age_days": 23
+   "age_days": 24
   }
  },
  "indicators": [
@@ -24,12 +24,12 @@
    "change_unit": "pts",
    "id": "gdp",
    "mode": "live",
-   "value": 7.8,
+   "value": 7.9,
    "unit": "% YoY",
-   "period": "Q1 2026-27",
-   "compare_value": 8.6,
-   "compare_period": "Q4 2025-26",
-   "change": -0.8,
+   "period": "Q2 2026-27",
+   "compare_value": 7.8,
+   "compare_period": "Q1 2026-27",
+   "change": 0.1,
    "source": "MoSPI National Accounts, base 2022-23 (constant prices)",
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
@@ -111,9 +111,15 @@
      "label": "Q1 2026-27",
      "short": "Q1 26-27",
      "value": 7.8
+    },
+    {
+     "date": "2026-09-30",
+     "label": "Q2 2026-27",
+     "short": "Q2 26-27",
+     "value": 7.9
     }
    ],
-   "updated_at": null
+   "updated_at": "2026-11-30T13:53:17+00:00"
   },
   {
    "label": "Nominal GDP growth",
@@ -123,12 +129,12 @@
    "change_unit": "pts",
    "id": "gdp_nominal",
    "mode": "live",
-   "value": 10.3,
+   "value": 12.5,
    "unit": "% YoY",
-   "period": "Q1 2026-27",
-   "compare_value": 9.2,
-   "compare_period": "Q4 2025-26",
-   "change": 1.1,
+   "period": "Q2 2026-27",
+   "compare_value": 10.3,
+   "compare_period": "Q1 2026-27",
+   "change": 2.2,
    "source": "MoSPI National Accounts, base 2022-23 (current prices)",
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
@@ -210,10 +216,16 @@
      "label": "Q1 2026-27",
      "short": "Q1 26-27",
      "value": 10.3
+    },
+    {
+     "date": "2026-09-30",
+     "label": "Q2 2026-27",
+     "short": "Q2 26-27",
+     "value": 12.5
     }
    ],
    "note": "GDP growth at current prices, before adjusting for inflation.",
-   "updated_at": "2026-11-09T15:41:35+00:00"
+   "updated_at": "2026-11-30T13:53:17+00:00"
   },
   {
    "label": "IIP growth",
@@ -3488,12 +3500,12 @@
    "change_unit": "pts",
    "id": "gdp_deflator",
    "mode": "live",
-   "value": 2.3,
+   "value": 4.3,
    "unit": "% YoY",
-   "period": "Q1 2026-27",
-   "compare_value": 0.6,
-   "compare_period": "Q4 2025-26",
-   "change": 1.7,
+   "period": "Q2 2026-27",
+   "compare_value": 2.3,
+   "compare_period": "Q1 2026-27",
+   "change": 2.0,
    "source": "Derived from MoSPI National Accounts (current and constant prices)",
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
@@ -3575,10 +3587,16 @@
      "label": "Q1 2026-27",
      "short": "Q1 26-27",
      "value": 2.3
+    },
+    {
+     "date": "2026-09-30",
+     "label": "Q2 2026-27",
+     "short": "Q2 26-27",
+     "value": 4.3
     }
    ],
    "note": "Implied GDP deflator inflation: (1 + nominal growth) / (1 + real growth) - 1. The broadest measure of inflation across everything the economy produces.",
-   "updated_at": "2026-11-09T15:41:35+00:00"
+   "updated_at": "2026-11-30T13:53:17+00:00"
   },
   {
    "label": "Households' inflation expectations, one year ahead",
@@ -4500,12 +4518,12 @@
    "change_unit": "$",
    "id": "crude_basket",
    "mode": "ppac",
-   "value": 93.18,
+   "value": 93.24,
    "unit": "US$ per barrel",
    "period": "Nov 2026 (to date)",
    "compare_value": 119.91,
    "compare_period": "Oct 2026",
-   "change": -26.73,
+   "change": -26.67,
    "source": "PPAC, Crude Oil FOB Price (Indian Basket)",
    "source_url": "https://ppac.gov.in/prices/international-prices-of-crude-oil",
    "released": null,
@@ -4916,11 +4934,11 @@
      "date": "2026-11-30",
      "label": "Nov 2026 (to date)",
      "short": "Nov 26",
-     "value": 93.18
+     "value": 93.24
     }
    ],
    "note": "Monthly average FOB price of the crude basket Indian refineries import (Brent Dated as the sweet grade, Oman and Dubai as the sour grade). PPAC does not publish monthly figures for 2022-23 on its site, so that year is a gap.",
-   "updated_at": "2026-11-27T13:48:40+00:00"
+   "updated_at": "2026-11-30T13:53:17+00:00"
   },
   {
    "label": "Crude oil price in rupees",
@@ -9019,14 +9037,14 @@
    "change_unit": "pts",
    "id": "credit_agri",
    "mode": "rbi",
-   "value": 19.5,
+   "value": 17.6,
    "unit": "% YoY",
-   "period": "Sep 2026",
+   "period": "Oct 2026",
    "compare_value": 8.9,
-   "compare_period": "Growth a year earlier (Sep 2025), as restated by RBI",
-   "change": 10.6,
+   "compare_period": "Growth a year earlier (Oct 2025), as restated by RBI",
+   "change": 8.7,
    "source": "RBI, Sectoral Deployment of Bank Credit (monthly release)",
-   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63891",
+   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64074",
    "released": null,
    "history": [
     {
@@ -9442,10 +9460,16 @@
      "label": "Sep 2026",
      "short": "Sep 26",
      "value": 19.5
+    },
+    {
+     "date": "2026-10-31",
+     "label": "Oct 2026",
+     "short": "Oct 26",
+     "value": 17.6
     }
    ],
    "note": "Growth as first published for each month (select banks covering about 92 to 95% of non-food credit). July 2023 to June 2025 exclude the HDFC merger, as RBI's headline does. From December 2025 RBI compares last-day-of-month figures, so the year-ago rate it now restates can differ slightly from the one first published.",
-   "updated_at": "2026-11-09T15:45:58+00:00"
+   "updated_at": "2026-11-30T13:53:17+00:00"
   },
   {
    "label": "Credit to industry",
@@ -9455,14 +9479,14 @@
    "change_unit": "pts",
    "id": "credit_industry",
    "mode": "rbi",
-   "value": 19.5,
+   "value": 18.1,
    "unit": "% YoY",
-   "period": "Sep 2026",
-   "compare_value": 7.7,
-   "compare_period": "Growth a year earlier (Sep 2025), as restated by RBI",
-   "change": 11.8,
+   "period": "Oct 2026",
+   "compare_value": 9.9,
+   "compare_period": "Growth a year earlier (Oct 2025), as restated by RBI",
+   "change": 8.2,
    "source": "RBI, Sectoral Deployment of Bank Credit (monthly release)",
-   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63891",
+   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64074",
    "released": null,
    "history": [
     {
@@ -9878,9 +9902,15 @@
      "label": "Sep 2026",
      "short": "Sep 26",
      "value": 19.5
+    },
+    {
+     "date": "2026-10-31",
+     "label": "Oct 2026",
+     "short": "Oct 26",
+     "value": 18.1
     }
    ],
-   "updated_at": "2026-11-09T15:45:58+00:00"
+   "updated_at": "2026-11-30T13:53:17+00:00"
   },
   {
    "label": "Credit to services",
@@ -9890,14 +9920,14 @@
    "change_unit": "pts",
    "id": "credit_services",
    "mode": "rbi",
-   "value": 28.3,
+   "value": 24.3,
    "unit": "% YoY",
-   "period": "Sep 2026",
-   "compare_value": 9.9,
-   "compare_period": "Growth a year earlier (Sep 2025), as restated by RBI",
-   "change": 18.4,
+   "period": "Oct 2026",
+   "compare_value": 13.4,
+   "compare_period": "Growth a year earlier (Oct 2025), as restated by RBI",
+   "change": 10.9,
    "source": "RBI, Sectoral Deployment of Bank Credit (monthly release)",
-   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63891",
+   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64074",
    "released": null,
    "history": [
     {
@@ -10313,9 +10343,15 @@
      "label": "Sep 2026",
      "short": "Sep 26",
      "value": 28.3
+    },
+    {
+     "date": "2026-10-31",
+     "label": "Oct 2026",
+     "short": "Oct 26",
+     "value": 24.3
     }
    ],
-   "updated_at": "2026-11-09T15:45:58+00:00"
+   "updated_at": "2026-11-30T13:53:17+00:00"
   },
   {
    "label": "Personal loans",
@@ -10325,14 +10361,14 @@
    "change_unit": "pts",
    "id": "credit_personal",
    "mode": "rbi",
-   "value": 17.3,
+   "value": 15.1,
    "unit": "% YoY",
-   "period": "Sep 2026",
-   "compare_value": 11.5,
-   "compare_period": "Growth a year earlier (Sep 2025), as restated by RBI",
-   "change": 5.8,
+   "period": "Oct 2026",
+   "compare_value": 13.7,
+   "compare_period": "Growth a year earlier (Oct 2025), as restated by RBI",
+   "change": 1.4,
    "source": "RBI, Sectoral Deployment of Bank Credit (monthly release)",
-   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63891",
+   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64074",
    "released": null,
    "history": [
     {
@@ -10748,9 +10784,15 @@
      "label": "Sep 2026",
      "short": "Sep 26",
      "value": 17.3
+    },
+    {
+     "date": "2026-10-31",
+     "label": "Oct 2026",
+     "short": "Oct 26",
+     "value": 15.1
     }
    ],
-   "updated_at": "2026-11-09T15:45:58+00:00"
+   "updated_at": "2026-11-30T13:53:17+00:00"
   },
   {
    "label": "Bank deposit growth",
@@ -16202,7 +16244,7 @@
    "compare_period": "Sep 2025",
    "change": 2.62,
    "source": "RBI, Monthly data on India's international trade in services",
-   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63893",
+   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64082",
    "released": null,
    "history": [
     {
@@ -16728,7 +16770,7 @@
    "compare_period": "Sep 2025",
    "change": 2.26,
    "source": "RBI, Monthly data on India's international trade in services",
-   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63893",
+   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64082",
    "released": null,
    "history": [
     {
@@ -17254,7 +17296,7 @@
    "compare_period": "Sep 2025",
    "change": 0.37,
    "source": "RBI, Monthly data on India's international trade in services",
-   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63893",
+   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64082",
    "released": null,
    "history": [
     {
