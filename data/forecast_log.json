@@ -594,6 +594,60 @@
      "simple": 7.21
     }
    ]
+  },
+  {
+   "series": "gst_gross",
+   "title": "Gross GST collections",
+   "unit": "₹ lakh crore a month",
+   "kind": "seasonal",
+   "model": "Seasonal ARIMA(0, 1, 0)(0,1,1)[12] on logs",
+   "made_on": "2026-12-01",
+   "data_to": "2026-11",
+   "published": true,
+   "forecast": [
+    {
+     "month": "2026-12",
+     "value": 2.163,
+     "low": 2.04,
+     "high": 2.294,
+     "simple": 1.851
+    },
+    {
+     "month": "2027-01",
+     "value": 2.321,
+     "low": 2.137,
+     "high": 2.522,
+     "simple": 2.041
+    },
+    {
+     "month": "2027-02",
+     "value": 2.215,
+     "low": 2.002,
+     "high": 2.45,
+     "simple": 1.946
+    },
+    {
+     "month": "2027-03",
+     "value": 2.378,
+     "low": 2.117,
+     "high": 2.672,
+     "simple": 2.115
+    },
+    {
+     "month": "2027-04",
+     "value": 2.811,
+     "low": 2.469,
+     "high": 3.201,
+     "simple": 2.57
+    },
+    {
+     "month": "2027-05",
+     "value": 2.265,
+     "low": 1.965,
+     "high": 2.611,
+     "simple": 2.052
+    }
+   ]
   }
  ]
 }

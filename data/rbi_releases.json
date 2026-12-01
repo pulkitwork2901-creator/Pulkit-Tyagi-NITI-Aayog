@@ -7264,7 +7264,112 @@
    "title": "Monthly Data on India’s International Trade in Services for the Month of October 2026",
    "date": "Nov 30, 2026",
    "data": {}
+  },
+  "64095": {
+   "kind": "bop_quarter",
+   "title": "Developments in India’s Balance of Payments during the Second Quarter (July-September) of 2026-27",
+   "date": "Dec 01, 2026",
+   "data": {
+    "2025-09": {
+     "current_account": {
+      "credit": 262.2,
+      "debit": 281.0,
+      "net": -18.8
+     },
+     "goods": {
+      "credit": 108.9,
+      "debit": 197.9,
+      "net": -89.0
+     },
+     "services": {
+      "credit": 101.6,
+      "debit": 50.7,
+      "net": 50.9
+     },
+     "primary_income": {
+      "credit": 12.7,
+      "debit": 29.7,
+      "net": -17.0
+     },
+     "secondary_income": {
+      "credit": 39.0,
+      "debit": 2.7,
+      "net": 36.3
+     },
+     "fdi": {
+      "credit": 26.7,
+      "debit": 24.2,
+      "net": 2.5
+     },
+     "fpi": {
+      "credit": 135.6,
+      "debit": 141.3,
+      "net": -5.7
+     },
+     "nri_deposits": {
+      "credit": 23.3,
+      "debit": 20.9,
+      "net": 2.5
+     },
+     "ecb": {
+      "credit": 7.0,
+      "debit": 4.7,
+      "net": 2.2
+     },
+     "ca_pct_gdp": -2.1,
+     "remittances": 38.2
+    },
+    "2026-09": {
+     "current_account": {
+      "credit": 299.2,
+      "debit": 318.4,
+      "net": -19.2
+     },
+     "goods": {
+      "credit": 135.0,
+      "debit": 223.7,
+      "net": -88.6
+     },
+     "services": {
+      "credit": 113.1,
+      "debit": 59.2,
+      "net": 53.9
+     },
+     "primary_income": {
+      "credit": 10.8,
+      "debit": 32.5,
+      "net": -21.7
+     },
+     "secondary_income": {
+      "credit": 40.3,
+      "debit": 3.0,
+      "net": 37.2
+     },
+     "fdi": {
+      "credit": 33.1,
+      "debit": 27.0,
+      "net": 6.1
+     },
+     "fpi": {
+      "credit": 184.6,
+      "debit": 184.4,
+      "net": 0.3
+     },
+     "nri_deposits": {
+      "credit": 150.6,
+      "debit": 27.7,
+      "net": 122.8
+     },
+     "ecb": {
+      "credit": 14.7,
+      "debit": 7.3,
+      "net": 7.5
+     },
+     "ca_pct_gdp": -2.0,
+     "remittances": 39.3
+    }
+   }
   }
  },
- "fetched_at": "2026-11-30"
+ "fetched_at": "2026-12-01"
 }
