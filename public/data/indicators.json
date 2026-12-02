@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T14:39:58+00:00",
+ "generated_at": "2026-12-02T14:50:29+00:00",
  "sources": {
   "mospi": {
    "status": "ok",
-   "fetched_at": "2026-12-01T14:39:58+00:00",
+   "fetched_at": "2026-12-02T14:50:29+00:00",
    "message": null
   },
   "rbi": {
@@ -12,7 +12,7 @@
    "message": null,
    "skipped": [],
    "latest_reading": "2026-11-06",
-   "age_days": 25
+   "age_days": 26
   }
  },
  "indicators": [
@@ -4518,12 +4518,12 @@
    "change_unit": "$",
    "id": "crude_basket",
    "mode": "ppac",
-   "value": 93.28,
+   "value": 96.87,
    "unit": "US$ per barrel",
-   "period": "Nov 2026",
-   "compare_value": 119.91,
-   "compare_period": "Oct 2026",
-   "change": -26.63,
+   "period": "Dec 2026 (to date)",
+   "compare_value": 93.28,
+   "compare_period": "Nov 2026",
+   "change": 3.59,
    "source": "PPAC, Crude Oil FOB Price (Indian Basket)",
    "source_url": "https://ppac.gov.in/prices/international-prices-of-crude-oil",
    "released": null,
@@ -4935,10 +4935,16 @@
      "label": "Nov 2026",
      "short": "Nov 26",
      "value": 93.28
+    },
+    {
+     "date": "2026-12-31",
+     "label": "Dec 2026 (to date)",
+     "short": "Dec 26",
+     "value": 96.87
     }
    ],
    "note": "Monthly average FOB price of the crude basket Indian refineries import (Brent Dated as the sweet grade, Oman and Dubai as the sour grade). PPAC does not publish monthly figures for 2022-23 on its site, so that year is a gap.",
-   "updated_at": "2026-12-01T14:39:58+00:00"
+   "updated_at": "2026-12-02T14:50:29+00:00"
   },
   {
    "label": "Crude oil price in rupees",
