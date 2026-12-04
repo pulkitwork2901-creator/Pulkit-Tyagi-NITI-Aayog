@@ -7369,7 +7369,18 @@
      "remittances": 39.3
     }
    }
+  },
+  "64123": {
+   "kind": "surveys",
+   "title": "RBI releases the results of Forward Looking Surveys",
+   "date": "Dec 04, 2026",
+   "data": {
+    "iesh": {}
+   },
+   "pubs": {
+    "iesh": "24133"
+   }
   }
  },
- "fetched_at": "2026-12-03"
+ "fetched_at": "2026-12-04"
 }
