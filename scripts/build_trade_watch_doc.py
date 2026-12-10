@@ -161,6 +161,8 @@ def flow_section(doc, q, flow, noun):
 
 def theme_section(doc, q, series_theme):
     th = q.get("theme")
+    if th and series_theme.get("quarter") and series_theme["quarter"] != q["id"]:
+        th = None                      # the theme belongs to another quarter
     if not th:
         doc.add_heading("3. Thematic analysis", level=1)
         para(doc, "[To be written by the team: a sector or theme of the quarter.]", italic=True)
@@ -176,8 +178,12 @@ def theme_section(doc, q, series_theme):
               f"{X['share']:.1f}% of all merchandise exports, against {pct(q['flows']['exports']['growth'])} for exports as a whole; "
               f"the sector contributed {X['contrib']:+.2f} points to India's export growth. Imports were {usd(M['cur'])} ({pct(M['growth'])}). "
               + (f"Exports to the United States were {usd(us['cur'])} ({pct(us['growth'])}), {us['share']:.1f}% of the sector. " if us else "")
-              + "The largest gains were in " + " and ".join(f"{c['name'].lower()} ({pct(c['growth'])})" for c in top_up)
-              + "; the largest falls in " + " and ".join(f"{c['name'].lower()} ({pct(c['growth'])})" for c in top_dn) + ".")
+              + ("The largest gains were in " + " and ".join(f"{c['name'].lower()} ({pct(c['growth'])})" for c in top_up)
+                 + "; the largest falls in " + " and ".join(f"{c['name'].lower()} ({pct(c['growth'])})" for c in top_dn) + "."
+                 if len(X["chapters"]) > 1 else
+                 "Among products, the largest increase was in " + X["product_gains"][0]["name"].lower()
+                 + f" ({X['product_gains'][0]['change']:+,.0f} US$ mn) and the largest fall in " + X["product_falls"][0]["name"].lower()
+                 + f" ({X['product_falls'][0]['change']:+,.0f} US$ mn)."))
     ser = series_theme.get("series", [])
     if ser:
         fig, ax = plt.subplots(figsize=(7.2, 2.6), dpi=200)
@@ -211,6 +217,14 @@ def theme_section(doc, q, series_theme):
     falls = [p for p in X["product_falls"] if (p["change"] or 0) < 0][:6]
     table(doc, ["Product", "HS code", "Change, US$ mn", "Growth"],
           [[p["name"][:60], p["hs8"], f"{p['change']:+,.0f}", pct(p["growth"])] for p in gains + falls], [8.5, 2.4, 3, 2])
+    inp = th.get("inputs")
+    if inp:
+        doc.add_heading(f"Imported inputs: {inp['label']}", level=3)
+        para(doc, f"India imported {usd(inp['cur'])} of these inputs in {q['label']} ({pct(inp['growth'])} on a year earlier). "
+                  f"The main supplier and its share are from the {inp['supplier_year']} import dependence data on the Monitor.")
+        table(doc, ["Input", "HS code", "US$ mn", "Change", "Main supplier"],
+              [[l["name"][:55], l["hs8"], f"{l['cur']:,.0f}", pct(l["growth"]), f"{l['supplier']} {l['supplier_share']:.0f}%" if l["supplier"] else "–"] for l in inp["lines"]],
+              [6.5, 2.2, 2, 2, 3.2])
     for h in ("Global context", "Competitiveness and constraints", "Way forward"):
         doc.add_heading(h, level=3)
         para(doc, "[For the team: " + {"Global context": "world demand and India's share (ITC Trade Map, WTO), main competitors and their tariff treatment.",
@@ -256,6 +270,7 @@ def build(q, series, path, series_theme=None):
         "A quarter is the April-to-date total at its last month minus the April-to-date total at the previous quarter-end; the year-earlier quarter uses the revised previous-year figures.",
         "Services: Reserve Bank of India, monthly data on India's international trade in services.",
         "Country means the country of destination or consignment, not always where goods were made or consumed.",
+        "Very large percentage changes in single HS 8-digit lines can reflect changes in tariff codes rather than in trade; check the code history before quoting them.",
     ]:
         doc.add_paragraph(line, style="List Bullet")
     doc.save(path)

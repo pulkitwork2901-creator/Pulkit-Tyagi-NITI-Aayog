@@ -1,0 +1,13 @@
+{
+  "quarter": "fy27-q2",
+  "name": "Pharmaceuticals",
+  "name_hi": "औषधि (फ़ार्मास्यूटिकल्स)",
+  "chapters": ["30"],
+  "inputs": {
+    "label": "Drug ingredients (APIs and intermediates)",
+    "label_hi": "दवा के कच्चे माल (API और मध्यवर्ती)",
+    "headings": ["2941", "2933", "2934", "2935", "2936", "2937", "2939", "2942", "2924", "2922"]
+  },
+  "why": "Chosen from the data for July to September 2026: pharmaceuticals is India's fifth-largest export group, yet its exports grew only 1.3% while India's total exports grew 22.7%. The United States, its largest market, bought less than a year earlier, and the sector depends on imported drug ingredients, most of them from China (88% of imported 'other antibiotics' in 2025). The runner-up was textiles and apparel (+8.0%, knitted apparel −2.9%).",
+  "why_hi": "जुलाई-सितंबर 2026 के आंकड़ों से चुना गया: औषधि भारत का पाँचवाँ सबसे बड़ा निर्यात समूह है, फिर भी इसका निर्यात केवल 1.3% बढ़ा, जबकि भारत का कुल निर्यात 22.7% बढ़ा। इसका सबसे बड़ा बाज़ार अमेरिका एक वर्ष पहले से कम खरीद रहा है, और यह क्षेत्र आयातित दवा कच्चे माल पर निर्भर है, जिनमें से अधिकतर चीन से आते हैं (2025 में आयातित 'अन्य एंटीबायोटिक्स' का 88%)। दूसरे स्थान पर वस्त्र और परिधान रहे (+8.0%, बुने हुए परिधान −2.9%)।"
+}

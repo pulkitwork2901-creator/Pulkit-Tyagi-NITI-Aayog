@@ -102,14 +102,15 @@ function Theme({ q, d, hi, linked }) {
   const M = T.imports;
   const L = (en, h) => (hi ? h : en);
   const name = hi ? d.theme.name_hi || d.theme.name : d.theme.name;
-  const ser = d.theme.series;
+  const at = d.theme.series.findIndex((x) => x.id === q.id);
+  const ser = d.theme.series.slice(Math.max(0, at - 7), at + 1);
   const us = (X.partners || []).find((p) => p.id === 'united-states');
   const pn = (p) => (p.id ? <a href={`#/exports/country/${p.id}`}>{p.name}</a> : p.name);
   const prod = (p) => (linked.exports.has(p.hs8) ? <a href={`#/exports/product/${p.hs8}`}>{p.name}</a> : p.name);
   return (
     <section className="eb-section eb-tw-theme" aria-labelledby="eb-tw-th">
       <h2 id="eb-tw-th">{L('Thematic analysis', 'विषयगत विश्लेषण')}: {name}</h2>
-      {d.theme.why ? <div className="eb-themebrief"><p className="eb-themebrief-kicker">{L('Why this sector', 'यह क्षेत्र क्यों')}</p><p>{hi ? d.theme.why_hi || d.theme.why : d.theme.why}</p></div> : null}
+      {d.theme.why && (!d.theme.quarter || d.theme.quarter === q.id) ? <div className="eb-themebrief"><p className="eb-themebrief-kicker">{L('Why this sector', 'यह क्षेत्र क्यों')}</p><p>{hi ? d.theme.why_hi || d.theme.why : d.theme.why}</p></div> : null}
       <ul className="eb-an-strip">
         <Kpi label={L('Exports in the quarter', 'तिमाही में निर्यात')} value={usd(X.cur, hi)} g={X.growth} sub={L(`${formatValue(X.share, 1)}% of India's exports`, `भारत के निर्यात का ${formatValue(X.share, 1)}%`)} />
         <Kpi label={L('Imports in the quarter', 'तिमाही में आयात')} value={usd(M.cur, hi)} g={M.growth} neutral sub="" />
@@ -157,6 +158,18 @@ function Theme({ q, d, hi, linked }) {
           <Movers gains={X.product_gains} falls={X.product_falls} hi={hi} neutral={false} nameOf={prod} />
         </section>
       </div>
+      {T.inputs ? (
+        <section className="eb-mc eb-an-card">
+          <h3 className="eb-mc-title">{L('Imported inputs', 'आयातित कच्चा माल')}: {hi ? T.inputs.label_hi || T.inputs.label : T.inputs.label}</h3>
+          <p className="eb-mc-note">{L(`${usd(T.inputs.cur)} imported in ${q.label} (${pct(T.inputs.growth)} on a year earlier). Main supplier and its share from the ${T.inputs.supplier_year} import dependence data.`, `${q.label} में ${usd(T.inputs.cur, true)} का आयात (${pct(T.inputs.growth)})। मुख्य आपूर्तिकर्ता और हिस्सा ${T.inputs.supplier_year} के आयात निर्भरता आंकड़ों से।`)}</p>
+          <Table caption="Imported inputs" rows={T.inputs.lines.map((x) => ({ ...x, key: x.hs8 }))} cols={[
+            { k: 'name', label: L('Input (HS 8-digit)', 'कच्चा माल (HS 8-अंकीय)'), render: (r) => <>{r.name}<span className="eb-rowmeta">HS {r.hs8}</span></> },
+            { k: 'cur', label: 'US$ mn', num: true, render: (r) => formatValue(r.cur, 0) },
+            { k: 'growth', label: L('Change', 'बदलाव'), num: true, render: (r) => <Pill g={r.growth} neutral /> },
+            { k: 'supplier', label: L('Main supplier', 'मुख्य आपूर्तिकर्ता'), num: true, render: (r) => (r.supplier ? `${r.supplier} ${formatValue(r.supplier_share, 0)}%` : '–') },
+          ]} />
+        </section>
+      ) : null}
       <p className="eb-chartnote">{L('Global context (world demand, competitors) and policy discussion are for the team to add in the report; the figures here update every day.', 'वैश्विक संदर्भ और नीति चर्चा टीम रिपोर्ट में जोड़ेगी; ये आंकड़े हर दिन अद्यतन होते हैं।')}</p>
     </section>
   );
@@ -197,7 +210,7 @@ export default function TradeWatchPage({ base, tradeBase, id }) {
   const topDown = [...X.sectors].filter((x) => x.contrib != null).sort((a, b) => a.contrib - b.contrib)[0];
   const lead2 = topUp && topDown ? (hi
     ? `निर्यात में सबसे बड़ा योगदान ${topUp.name} का रहा (${formatValue(topUp.contrib, 2)} अंक); सबसे बड़ी गिरावट ${topDown.name} में (${formatValue(topDown.contrib, 2)} अंक)। सबसे बड़ा बाज़ार ${X.partners[0].name} (${formatValue(X.partners[0].share, 1)}%), सबसे बड़ा आपूर्तिकर्ता ${M.partners[0].name} (${formatValue(M.partners[0].share, 1)}%)।`
-    : `${topUp.name} added the most to export growth (${formatValue(topUp.contrib, 2)} points) and ${topDown.name} took away the most (${formatValue(topDown.contrib, 2)} points). The largest market was ${X.partners[0].name} (${formatValue(X.partners[0].share, 1)}%), the largest supplier ${M.partners[0].name} (${formatValue(M.partners[0].share, 1)}%).`) : null;
+    : `${topUp.name} added the most to export growth (${formatValue(topUp.contrib, 2)} points) and ${topDown.name.toLowerCase()} took away the most (${formatValue(topDown.contrib, 2)} points). The largest market was ${X.partners[0].name} (${formatValue(X.partners[0].share, 1)}%), the largest supplier ${M.partners[0].name} (${formatValue(M.partners[0].share, 1)}%).`) : null;
 
   return (
     <>
@@ -346,11 +359,13 @@ export default function TradeWatchPage({ base, tradeBase, id }) {
             'तिमाही = तिमाही के अंतिम महीने तक अप्रैल से कुल, घटा पिछली तिमाही के अंत तक का कुल। एक वर्ष पहले की तिमाही उन्हीं फ़ाइलों के संशोधित पिछले वर्ष के कॉलम से।',
             'नवीनतम महीने अनंतिम होते हैं और बाद में संशोधित होते हैं; अनंतिम तिमाहियाँ ऊपर चिह्नित हैं और संशोधन आने पर अपने आप अद्यतन होती हैं।',
             'देश का अर्थ माल भेजने वाला (या गंतव्य) देश है, जो हमेशा बनाने वाला देश नहीं होता।',
+            'एक HS 8-अंकीय पंक्ति में बहुत बड़ा प्रतिशत बदलाव व्यापार के बजाय टैरिफ कोड बदलने से भी हो सकता है।',
           ] : [
             "Source: the Commerce Ministry's Export Import Data Bank (tradestat.commerce.gov.in), monthly data by HS code and country, downloaded automatically every day; services from RBI.",
             'A quarter is the April-to-date total at its last month minus the April-to-date total at the previous quarter-end. The same quarter a year earlier comes from the revised previous-year columns of the same files.',
             'The latest months are provisional and revised later. Provisional quarters are marked at the top and update by themselves when revisions arrive.',
             'Country means the country of consignment (or destination), which is not always where goods were made.',
+            'Very large percentage changes in single HS 8-digit lines can come from changes in tariff codes rather than in trade.',
           ]).map((t) => <li key={t}>{t}</li>)}
         </ul>
         <p className="eb-tr-source">{L('Updated', 'अद्यतन')} {formatDateTime(d.generated_at)}. {d.source}.</p>

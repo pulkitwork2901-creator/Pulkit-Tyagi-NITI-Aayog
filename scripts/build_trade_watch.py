@@ -117,6 +117,25 @@ def services(ind: dict, ym: str) -> dict | None:
     return out
 
 
+def theme_inputs(theme: dict, hs8: dict, names: dict, dep: dict) -> dict | None:
+    """Imports of the theme's key inputs (named HS 4-digit headings), with main suppliers from dependence.json."""
+    inp = theme.get("inputs")
+    if not inp:
+        return None
+    heads = set(inp["headings"])
+    rows = {k: v for k, v in hs8.items() if k[:4] in heads}
+    t = (sum(v[0] for v in rows.values()), sum(v[1] for v in rows.values()))
+    sup = {}
+    if dep:
+        i = dep["periods"].index(dep["latest_full"])
+        sup = {p["hs8"]: (p["top"][i], p["share"][i]) for p in dep["products"] if p.get("top") and p["top"][i]}
+    lines = [{"hs8": k, "name": nice(names["hs8"].get(k, k)), "prev": r1(v[0]), "cur": r1(v[1]), "growth": growth(*v),
+              "supplier": sup.get(k, (None, None))[0], "supplier_share": sup.get(k, (None, None))[1]}
+             for k, v in sorted(rows.items(), key=lambda kv: -kv[1][1])[:10]]
+    return {"label": inp["label"], "label_hi": inp.get("label_hi"), "prev": r1(t[0]), "cur": r1(t[1]), "growth": growth(*t),
+            "lines": lines, "supplier_year": dep.get("latest_full") if dep else None}
+
+
 def theme_part(theme: dict, tot, hs2: dict, hs8: dict, cur: dict, prv: dict | None, pq, names, cmap, chap) -> dict:
     """The thematic sector inside one flow and quarter: chapters, products, partners."""
     ch = set(theme["chapters"])
@@ -204,6 +223,9 @@ def build_quarter(ym: str, flows: dict, names: dict, cmap: dict, chap: dict, ind
         if theme:
             out.setdefault("theme", {"name": theme["name"], "chapters": theme["chapters"]})[flow] = \
                 theme_part(theme, tot, hs2, hs8, cur, prv, pq, names, cmap, chap)
+            if flow == "imports" and theme.get("inputs"):
+                dp_path = TRADE / "dependence.json"
+                out["theme"]["inputs"] = theme_inputs(theme, hs8, names, load(dp_path) if dp_path.exists() else None)
         if dp:
             out["flows"][flow]["drivers_note"] = "contrib = change in the chapter as % of total in the same quarter a year earlier"
     x, m = out["flows"]["exports"], out["flows"]["imports"]
@@ -236,7 +258,7 @@ def main() -> int:
                        "services_exports": (q["services"] or {}).get("exports", [None, None])[1],
                        "services_imports": (q["services"] or {}).get("imports", [None, None])[1],
                        "provisional": q["provisional"]} for q in quarters],
-           "theme": ({k: theme[k] for k in ("name", "name_hi", "chapters", "quarter", "why", "why_hi") if k in theme} | {
+           "theme": ({k: theme[k] for k in ("name", "name_hi", "chapters", "quarter", "why", "why_hi", "inputs") if k in theme} | {
                "series": [{"id": q["id"], "label": q["label"], "exports": q["theme"]["exports"]["cur"], "imports": q["theme"]["imports"]["cur"],
                            "exports_prev": q["theme"]["exports"]["prev"], "share": q["theme"]["exports"]["share"]}
                           for q in quarters if q.get("theme")]}) if theme else None,
