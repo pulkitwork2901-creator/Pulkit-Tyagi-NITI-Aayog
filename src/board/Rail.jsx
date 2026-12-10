@@ -63,6 +63,7 @@ export default function Rail({ route, groups, data, error, onReload, skins = [],
           <NavLink href="#/exports" current={route.name === 'exports'}>{L('Exports', 'निर्यात')}</NavLink>
           <NavLink href="#/imports" current={route.name === 'imports'}>{L('Imports', 'आयात')}</NavLink>
           <NavLink href="#/balance" current={route.name === 'balance'}>{L('Trade balance', 'व्यापार संतुलन')}</NavLink>
+          <NavLink href="#/trade-watch" current={route.name === 'trade-watch'}>{L('Trade Watch (quarterly)', 'ट्रेड वॉच (तिमाही)')}</NavLink>
           <NavLink href="#/dependence" current={route.name === 'dependence'}>{L('Import dependence', 'आयात निर्भरता')}</NavLink>
         </Group>
         <Group id="eb-nav-states" title={L('States', 'राज्य')}>

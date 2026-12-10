@@ -13,6 +13,7 @@ const P = {
   exports: ['#/exports', 'Exports', 'निर्यात'],
   imports: ['#/imports', 'Imports', 'आयात'],
   balance: ['#/balance', 'Trade balance', 'व्यापार संतुलन'],
+  tradeWatch: ['#/trade-watch', 'Trade Watch (quarterly)', 'ट्रेड वॉच (तिमाही)'],
   dependence: ['#/dependence', 'Import dependence', 'आयात निर्भरता'],
   states: ['#/states', 'State profiles', 'राज्य प्रोफ़ाइल'],
   stateExports: ['#/states/exports', 'Exports by state', 'राज्यवार निर्यात'],
@@ -30,8 +31,9 @@ function linksFor(route) {
   if (name === 'forecasts' || name === 'analysis') return ['relationships', 'taxGrowth', 'glance'];
   if (name === 'relationships') return ['forecasts', 'prices', 'glance'];
   if (name === 'tax-growth') return ['dtax', 'govt', 'forecasts'];
-  if (name === 'dependence') return ['imports', 'balance', 'tradeTheme'];
-  if (name === 'exports' || name === 'imports' || name === 'balance') return ['dependence', 'states', 'tradeTheme'];
+  if (name === 'dependence') return ['tradeWatch', 'imports', 'balance'];
+  if (name === 'trade-watch') return ['exports', 'imports', 'dependence'];
+  if (name === 'exports' || name === 'imports' || name === 'balance') return ['tradeWatch', 'dependence', 'states'];
   if (name === 'states') return arg ? ['states', 'stateExports', 'dtax'] : ['stateExports', 'dtax', 'prices'];
   if (name === 'direct-taxes') return ['taxGrowth', 'govt', 'states'];
   if (name === 'theme' && arg === 'prices-and-inflation') return ['states', 'relationships', 'glance'];

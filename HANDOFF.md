@@ -1,6 +1,6 @@
 # E&F-II Economic Monitor (formerly "E&F-II Dashboard"): handoff for a new Claude session
 
-Last updated: 23 November 2026. Read this first, then README.md.
+Last updated: 10 December 2026. Read this first, then README.md.
 
 ## The person and how to work with them
 
@@ -44,6 +44,13 @@ Last updated: 23 November 2026. Read this first, then README.md.
 - PPAC endpoint: POST AjaxController/getInternationalPricesCrudeOil (financialYear, reportBy=4, pageId=30); no 2022-23 monthly data.
 - GST: GST portal JSON feed www.gst.gov.in/fomessage/newsupdates links GSTN's monthly PDF (new file name each month); parsed with pypdf.
 - Commit messages end with the Co-Authored-By and Claude-Session lines given by the system; never put model names in commits.
+
+## Trade Watch, automatic (added 10 Dec 2026)
+
+- The Commerce Ministry's Export Import Data Bank works for scripts: tradestat.commerce.gov.in (allowed in the cloud environment from 10 Dec 2026, along with www.commerce.gov.in, dgciskol.gov.in, ftddp.dgciskol.gov.in). Laravel forms: GET the page for `_token` and a session cookie, then POST; a stale token gives 419. Monthly pages under /meidb/ (commoditywise_export|import, country_wise_export|import, country_wise_all_commodities_export|import), annual under /eidb/. Field names differ per page (see FORMS in scripts/fetch_tradestat.py). Value code 1 = US$ million on meidb pages; report year 1 = financial year. An unpublished month returns zeros.
+- Pipeline: fetch_tradestat.py -> data/tradestat/; build_trade_watch.py -> public/data/tradewatch.json; build_trade_watch_doc.py -> public/data/tradewatch/*.docx. Page #/trade-watch[/fyNN-qN]. Seeded locally on 10 Dec 2026 (June 2023 to September 2026).
+- This also gives every HS 8-digit line (about 10,000), not just the 300 published products. Product-by-country for every line would need one query per country (about 250 a quarter); not done yet. State-wise data is on a different DGCI&S page, not tested.
+- NITI's own Trade Watch Quarterly (niti.gov.in) has a thematic chapter each issue; the draft leaves that section for the team.
 
 ## Visual upgrades (26 Nov 2026)
 

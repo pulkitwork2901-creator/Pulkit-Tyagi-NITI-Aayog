@@ -96,6 +96,19 @@ The sidebar (`src/board/Rail.jsx`, labels in English and Hindi) has six groups:
 
 Every page ends with "Related pages" links (`src/board/Related.jsx`). On phones the sidebar becomes one row that scrolls sideways.
 
+## Trade Watch (#/trade-watch), automatic quarterly trade data
+
+India's trade by financial-year quarter, built every day without manual downloads:
+
+1. `scripts/fetch_tradestat.py` downloads monthly data from the Commerce Ministry's Export Import Data Bank (tradestat.commerce.gov.in, "meidb" pages) for every quarter-end month (June, September, December, March) since June 2023: India's total, every HS 2-digit chapter, every HS 8-digit line (about 10,000 per flow), every partner country, and for the latest seven quarter-ends the 15 largest partners by chapter. Each file in `data/tradestat/<flow>/<YYYY-MM>.json` holds, per line, the month a year earlier, the month, and April-to-month of the previous and current financial year (US$ million). Product names are in `data/tradestat/names.json`.
+   - Manners: identifies itself as "NITI-EF2-dashboard/1.0", waits 2.5 seconds between requests, fetches each month once, and fetches a provisional "(F)" month again after 20 days until the portal marks it revised "(R)". The portal's robots.txt allows all agents. Each query gets a fresh form token, as a browser does.
+   - Safety: a month is saved only if its chapters and its countries each add up to its total (within 1%) and the total agrees with the board's own monthly figure (RBI/Commerce) within 2%; otherwise the last good file is kept and a warning printed. A month the portal has not published yet (it returns zeros) is skipped.
+   - The portal's form field names are listed in `FORMS` at the top of the script; if the Ministry redesigns the pages, that is where to look.
+2. `scripts/build_trade_watch.py` turns them into quarters (`public/data/tradewatch.json`): a quarter is the April-to-date total at its last month minus that at the previous quarter-end; the year-earlier quarter uses the revised previous-year columns. For each quarter: totals and balance, services (RBI, from the board's indicators), every chapter with its contribution to growth, partners and the biggest partner changes, the largest HS 8-digit products and the biggest movers among all lines, and the largest partners by chapter.
+3. `scripts/build_trade_watch_doc.py` writes a draft report in Word for the latest two quarters (`public/data/tradewatch/Trade_Watch_<quarter>_draft.docx`: overview, key figures, charts, sector, partner and product tables, an empty thematic section, sources), offered for download on the page.
+
+The page (`src/board/pages/TradeWatchPage.jsx`) has a quarter selector, headline figures, a written summary in English and Hindi, exports and imports by quarter, what drove growth by product group, markets and suppliers, what each large partner buys or sends, products and movers, CSV downloads and print. All three scripts run in the daily workflow after the trade steps.
+
 ## Visual features added in November 2026
 
 - **Indicator pages** (`#/indicator/<id>`): time-range buttons (1Y, 3Y, 5Y, All) on the trend chart; the RBI's 2 to 6% tolerance band on the CPI charts (`TrendChart` takes `band` and `controls`); a "where today sits" gauge with the highest, lowest, average and year-ago readings; a year-by-month heat grid for monthly series; the release table shows the latest 12 with a button for the rest.

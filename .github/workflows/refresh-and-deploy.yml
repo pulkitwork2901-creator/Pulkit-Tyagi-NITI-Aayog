@@ -97,6 +97,18 @@ jobs:
         run: python scripts/build_chapters.py
         continue-on-error: true
 
+      - name: Trade Watch data (Commerce Ministry Export Import Data Bank, quarter-end months)
+        run: python scripts/fetch_tradestat.py
+        continue-on-error: true   # keeps the last good files in data/tradestat
+        timeout-minutes: 40       # normally seconds: only new or provisional months are fetched
+
+      - name: Trade Watch (quarterly page and draft report)
+        run: |
+          python scripts/build_trade_watch.py
+          python scripts/build_trade_watch_doc.py
+        continue-on-error: true
+        timeout-minutes: 5
+
       - name: Discoveries (findings mined from all the data above)
         run: python scripts/build_insights.py
         continue-on-error: true   # keeps the last good public/data/insights.json
@@ -106,7 +118,7 @@ jobs:
         run: |
           git config user.name "board-bot"
           git config user.email "board-bot@users.noreply.github.com"
-          git add public/data/indicators.json public/data/indicators.csv data/rbi_releases.json data/ppac_crude.json data/gst_reports.json data/direct_taxes.json data/cpi_components.json data/forecast_log.json public/data/direct-taxes.json public/data/models.json public/data/insights.json public/data/reform/evidence.json data/reform/njdg-snapshots.csv data/reform/msme-snapshots.csv public/data/trade
+          git add public/data/indicators.json public/data/indicators.csv data/rbi_releases.json data/ppac_crude.json data/gst_reports.json data/direct_taxes.json data/cpi_components.json data/forecast_log.json public/data/direct-taxes.json public/data/models.json public/data/insights.json public/data/tradewatch.json public/data/tradewatch data/tradestat public/data/reform/evidence.json data/reform/njdg-snapshots.csv data/reform/msme-snapshots.csv public/data/trade
           git diff --cached --quiet || git commit -m "Refresh indicators $(date -u +%F)"
           git push
 
