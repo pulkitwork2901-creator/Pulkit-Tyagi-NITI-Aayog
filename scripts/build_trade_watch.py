@@ -28,6 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data" / "tradestat"
 OUT = ROOT / "public" / "data" / "tradewatch.json"
+THEME = ROOT / "data" / "tradewatch_theme.json"   # the quarter's thematic sector: name and HS chapters
 TRADE = ROOT / "public" / "data" / "trade"
 INDICATORS = ROOT / "public" / "data" / "indicators.json"
 QMONTHS = {6: (1, "Apr-Jun"), 9: (2, "Jul-Sep"), 12: (3, "Oct-Dec"), 3: (4, "Jan-Mar")}
@@ -116,7 +117,39 @@ def services(ind: dict, ym: str) -> dict | None:
     return out
 
 
-def build_quarter(ym: str, flows: dict, names: dict, cmap: dict, chap: dict, ind: list) -> dict | None:
+def theme_part(theme: dict, tot, hs2: dict, hs8: dict, cur: dict, prv: dict | None, pq, names, cmap, chap) -> dict:
+    """The thematic sector inside one flow and quarter: chapters, products, partners."""
+    ch = set(theme["chapters"])
+    rows = {k: v for k, v in hs2.items() if k in ch}
+    t = (sum(v[0] for v in rows.values()), sum(v[1] for v in rows.values()))
+    prods = [{"hs8": k, "name": nice(names["hs8"].get(k, k)), "hs2": k[:2], "prev": r1(v[0]), "cur": r1(v[1]),
+              "growth": growth(*v), "change": r1(v[1] - v[0])} for k, v in hs8.items() if k[:2] in ch]
+    partners = []
+    if cur.get("country_hs2") and (pq is None or (prv and prv.get("country_hs2"))):
+        for k, crow in cur["country_hs2"].items():
+            prow = (prv or {}).get("country_hs2", {}).get(k) if pq else None
+            if pq and prow is None:
+                continue
+            qr = quarter_rows({h: v for h, v in crow.items() if h in ch}, {h: v for h, v in (prow or {}).items() if h in ch} if pq else None)
+            a, b = sum(v[0] for v in qr.values()), sum(v[1] for v in qr.values())
+            cid, cname = cmap.get(k.strip().upper(), (None, nice(k)))
+            partners.append({"id": cid, "name": cname, "prev": r1(a), "cur": r1(b), "growth": growth(a, b),
+                             "share": r1(b / t[1] * 100) if t[1] else None})
+        partners.sort(key=lambda p: -(p["cur"] or 0))
+    return {"prev": r1(t[0]), "cur": r1(t[1]), "growth": growth(*t), "share": r1(t[1] / tot[1] * 100) if tot[1] else None,
+            "contrib": round((t[1] - t[0]) / tot[0] * 100, 2) if tot[0] else None,
+            "chapters": sorted(({"hs2": k, "name": chap.get(k) or nice(names["hs2"].get(k, k)), "prev": r1(v[0]), "cur": r1(v[1]),
+                                 "growth": growth(*v), "share": r1(v[1] / t[1] * 100) if t[1] else None} for k, v in rows.items()),
+                               key=lambda r: -(r["cur"] or 0)),
+            "products": sorted(prods, key=lambda p: -(p["cur"] or 0))[:15],
+            "product_gains": sorted(prods, key=lambda p: -(p["change"] or 0))[:8],
+            "product_falls": sorted(prods, key=lambda p: (p["change"] or 0))[:8],
+            "lines": len(prods),
+            "partners": partners[:12],
+            "partners_note": "largest 15 partners of the flow only" if partners else None}
+
+
+def build_quarter(ym: str, flows: dict, names: dict, cmap: dict, chap: dict, ind: list, theme: dict | None = None) -> dict | None:
     start, q, fy, label = fy_of(ym)
     pq = prev_qe(ym)
     out = {"id": f"fy{str(start + 1)[2:]}-q{q}", "label": f"Q{q} FY{str(start + 1)[2:]}", "fy": fy, "months": label,
@@ -168,6 +201,9 @@ def build_quarter(ym: str, flows: dict, names: dict, cmap: dict, chap: dict, ind
             "lines": len(prods),
             "by_partner": ph,
         }
+        if theme:
+            out.setdefault("theme", {"name": theme["name"], "chapters": theme["chapters"]})[flow] = \
+                theme_part(theme, tot, hs2, hs8, cur, prv, pq, names, cmap, chap)
         if dp:
             out["flows"][flow]["drivers_note"] = "contrib = change in the chapter as % of total in the same quarter a year earlier"
     x, m = out["flows"]["exports"], out["flows"]["imports"]
@@ -187,8 +223,9 @@ def main() -> int:
     names = load(SRC / "names.json")
     cmap, chap = country_map(), chapter_names()
     ind = load(INDICATORS)["indicators"]
+    theme = load(THEME) if THEME.exists() else None
     months = sorted(set(flows["exports"]) & set(flows["imports"]))
-    quarters = [q for ym in months if (q := build_quarter(ym, flows, names, cmap, chap, ind))]
+    quarters = [q for ym in months if (q := build_quarter(ym, flows, names, cmap, chap, ind, theme))]
     quarters.sort(key=lambda q: q["quarter_end"])
     doc = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "source": "Ministry of Commerce and Industry, Export Import Data Bank (tradestat.commerce.gov.in), monthly data by HS code and country; services: RBI",
@@ -199,6 +236,10 @@ def main() -> int:
                        "services_exports": (q["services"] or {}).get("exports", [None, None])[1],
                        "services_imports": (q["services"] or {}).get("imports", [None, None])[1],
                        "provisional": q["provisional"]} for q in quarters],
+           "theme": ({k: theme[k] for k in ("name", "name_hi", "chapters", "quarter", "why", "why_hi") if k in theme} | {
+               "series": [{"id": q["id"], "label": q["label"], "exports": q["theme"]["exports"]["cur"], "imports": q["theme"]["imports"]["cur"],
+                           "exports_prev": q["theme"]["exports"]["prev"], "share": q["theme"]["exports"]["share"]}
+                          for q in quarters if q.get("theme")]}) if theme else None,
            "quarters": quarters}
     OUT.write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")))
     last = quarters[-1] if quarters else None

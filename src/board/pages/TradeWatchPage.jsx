@@ -95,6 +95,73 @@ function Movers({ gains, falls, hi, neutral, nameOf }) {
   );
 }
 
+// The quarter's thematic sector: chapters, markets, products, and the trend.
+function Theme({ q, d, hi, linked }) {
+  const T = q.theme;
+  const X = T.exports;
+  const M = T.imports;
+  const L = (en, h) => (hi ? h : en);
+  const name = hi ? d.theme.name_hi || d.theme.name : d.theme.name;
+  const ser = d.theme.series;
+  const us = (X.partners || []).find((p) => p.id === 'united-states');
+  const pn = (p) => (p.id ? <a href={`#/exports/country/${p.id}`}>{p.name}</a> : p.name);
+  const prod = (p) => (linked.exports.has(p.hs8) ? <a href={`#/exports/product/${p.hs8}`}>{p.name}</a> : p.name);
+  return (
+    <section className="eb-section eb-tw-theme" aria-labelledby="eb-tw-th">
+      <h2 id="eb-tw-th">{L('Thematic analysis', 'विषयगत विश्लेषण')}: {name}</h2>
+      {d.theme.why ? <div className="eb-themebrief"><p className="eb-themebrief-kicker">{L('Why this sector', 'यह क्षेत्र क्यों')}</p><p>{hi ? d.theme.why_hi || d.theme.why : d.theme.why}</p></div> : null}
+      <ul className="eb-an-strip">
+        <Kpi label={L('Exports in the quarter', 'तिमाही में निर्यात')} value={usd(X.cur, hi)} g={X.growth} sub={L(`${formatValue(X.share, 1)}% of India's exports`, `भारत के निर्यात का ${formatValue(X.share, 1)}%`)} />
+        <Kpi label={L('Imports in the quarter', 'तिमाही में आयात')} value={usd(M.cur, hi)} g={M.growth} neutral sub="" />
+        <Kpi label={L('Sector trade balance', 'क्षेत्र का व्यापार संतुलन')} value={`${X.cur - M.cur < 0 ? '−' : '+'}${usd(X.cur - M.cur, hi)}`} sub={L(`${X.prev - M.prev < 0 ? '−' : '+'}${usd(X.prev - M.prev)} a year earlier`, `एक वर्ष पहले ${usd(X.prev - M.prev, true)}`)} />
+        <Kpi label={L('Contribution to export growth', 'निर्यात वृद्धि में योगदान')} value={`${X.contrib > 0 ? '+' : ''}${formatValue(X.contrib, 2)} ${L('pts', 'अंक')}`} sub={L(`of India's ${pct(q.flows.exports.growth)}`, `कुल ${pct(q.flows.exports.growth)} में से`)} />
+        {us ? <Kpi label={L('Exports to the US', 'अमेरिका को निर्यात')} value={usd(us.cur, hi)} g={us.growth} sub={L(`${formatValue(us.share, 1)}% of the sector`, `क्षेत्र का ${formatValue(us.share, 1)}%`)} /> : null}
+      </ul>
+      <div className="eb-an-grid2">
+        <section className="eb-mc eb-an-card">
+          <h3 className="eb-mc-title">{L('Sector exports and imports each quarter', 'हर तिमाही क्षेत्र का निर्यात और आयात')}</h3>
+          <p className="eb-mc-note">{L('Left bar exports, right bar imports; the figure above is the balance. US$.', 'बायाँ निर्यात, दायाँ आयात; ऊपर संतुलन।')}</p>
+          <PairColumns periods={ser.map((x) => x.label)} x={ser.map((x) => x.exports)} m={ser.map((x) => x.imports)} height={190} />
+          <ol className="eb-tw-yoy">
+            {ser.map((x) => <li key={x.id} className={x.id === q.id ? 'eb-tw-on' : undefined}><span>{x.label}</span><Pill g={x.exports_prev ? Math.round((x.exports / x.exports_prev - 1) * 1000) / 10 : null} /></li>)}
+          </ol>
+        </section>
+        <section className="eb-mc eb-an-card">
+          <h3 className="eb-mc-title">{L('Exports by product group', 'उत्पाद समूह के अनुसार निर्यात')}</h3>
+          <CsvButton name={`trade-watch-${q.id}-theme-chapters`} head={['HS chapter', 'name', 'exports (US$ mn)', 'a year earlier', 'growth %', 'share of sector %']}
+            rows={X.chapters.map((x) => [x.hs2, x.name, x.cur, x.prev, x.growth, x.share])} />
+          <Table caption="Sector chapters" rows={X.chapters.map((x) => ({ ...x, key: x.hs2 }))} cols={[
+            { k: 'name', label: L('Product group', 'उत्पाद समूह'), render: (r) => <a href={`#/exports/chapter/${r.hs2}`}>{r.name}</a> },
+            { k: 'cur', label: 'US$ bn', num: true, render: (r) => bn(r.cur) },
+            { k: 'growth', label: L('Change', 'बदलाव'), num: true, render: (r) => <Pill g={r.growth} /> },
+            { k: 'share', label: L('Share', 'हिस्सा'), num: true, render: (r) => `${formatValue(r.share, 1)}%` },
+          ]} />
+        </section>
+      </div>
+      <div className="eb-an-grid2">
+        {X.partners?.length ? (
+          <section className="eb-mc eb-an-card">
+            <h3 className="eb-mc-title">{L('Markets for the sector', 'क्षेत्र के बाज़ार')}</h3>
+            <p className="eb-mc-note">{L("Among India's 15 largest export markets overall.", 'भारत के 15 सबसे बड़े निर्यात बाज़ारों में से।')}</p>
+            <Table caption="Sector markets" rows={X.partners.slice(0, 10).map((x) => ({ ...x, key: x.name }))} cols={[
+              { k: 'name', label: L('Country', 'देश'), render: pn },
+              { k: 'cur', label: 'US$ bn', num: true, render: (r) => bn(r.cur) },
+              { k: 'growth', label: L('Change', 'बदलाव'), num: true, render: (r) => <Pill g={r.growth} /> },
+              { k: 'share', label: L('Share', 'हिस्सा'), num: true, render: (r) => `${formatValue(r.share, 1)}%` },
+            ]} />
+          </section>
+        ) : null}
+        <section className="eb-mc eb-an-card">
+          <h3 className="eb-mc-title">{L('Biggest product movers in the sector', 'क्षेत्र में सबसे बड़े उत्पाद बदलाव')}</h3>
+          <p className="eb-mc-note">{L(`Among ${X.lines} HS 8-digit export lines in the sector.`, `क्षेत्र की ${X.lines} HS 8-अंकीय निर्यात पंक्तियों में से।`)}</p>
+          <Movers gains={X.product_gains} falls={X.product_falls} hi={hi} neutral={false} nameOf={prod} />
+        </section>
+      </div>
+      <p className="eb-chartnote">{L('Global context (world demand, competitors) and policy discussion are for the team to add in the report; the figures here update every day.', 'वैश्विक संदर्भ और नीति चर्चा टीम रिपोर्ट में जोड़ेगी; ये आंकड़े हर दिन अद्यतन होते हैं।')}</p>
+    </section>
+  );
+}
+
 export default function TradeWatchPage({ base, tradeBase, id }) {
   const hi = useHi();
   const { data: d, error } = useTradeFile(`${base}tradewatch.json`);
@@ -268,6 +335,8 @@ export default function TradeWatchPage({ base, tradeBase, id }) {
           </section>
         </div>
       </section>
+
+      {q.theme && d.theme ? <Theme q={q} d={d} hi={hi} linked={linked} /> : null}
 
       <section className="eb-section eb-ds-method" aria-labelledby="eb-tw-how">
         <h2 id="eb-tw-how">{L('How these figures are made', 'ये आंकड़े कैसे बनते हैं')}</h2>

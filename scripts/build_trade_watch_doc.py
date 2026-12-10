@@ -159,7 +159,66 @@ def flow_section(doc, q, flow, noun):
           [8.5, 2.4, 3, 2])
 
 
-def build(q, series, path):
+def theme_section(doc, q, series_theme):
+    th = q.get("theme")
+    if not th:
+        doc.add_heading("3. Thematic analysis", level=1)
+        para(doc, "[To be written by the team: a sector or theme of the quarter.]", italic=True)
+        return
+    X, M = th["exports"], th["imports"]
+    doc.add_heading(f"3. Thematic analysis: {th['name']}", level=1)
+    if series_theme.get("why"):
+        para(doc, series_theme["why"])
+    us = next((p for p in X.get("partners", []) if p["id"] == "united-states"), None)
+    top_up = sorted([c for c in X["chapters"] if c["growth"] is not None], key=lambda c: -(c["cur"] - c["prev"]))[:2]
+    top_dn = sorted([c for c in X["chapters"] if c["growth"] is not None], key=lambda c: (c["cur"] - c["prev"]))[:2]
+    para(doc, f"In {q['label']} India exported {usd(X['cur'])} of {th['name'].lower()} ({pct(X['growth'])} on a year earlier), "
+              f"{X['share']:.1f}% of all merchandise exports, against {pct(q['flows']['exports']['growth'])} for exports as a whole; "
+              f"the sector contributed {X['contrib']:+.2f} points to India's export growth. Imports were {usd(M['cur'])} ({pct(M['growth'])}). "
+              + (f"Exports to the United States were {usd(us['cur'])} ({pct(us['growth'])}), {us['share']:.1f}% of the sector. " if us else "")
+              + "The largest gains were in " + " and ".join(f"{c['name'].lower()} ({pct(c['growth'])})" for c in top_up)
+              + "; the largest falls in " + " and ".join(f"{c['name'].lower()} ({pct(c['growth'])})" for c in top_dn) + ".")
+    ser = series_theme.get("series", [])
+    if ser:
+        fig, ax = plt.subplots(figsize=(7.2, 2.6), dpi=200)
+        xs = range(len(ser))
+        ax.bar([x - 0.2 for x in xs], [s["exports"] / 1000 for s in ser], 0.4, color=TEAL, label="Exports")
+        ax.bar([x + 0.2 for x in xs], [s["imports"] / 1000 for s in ser], 0.4, color=ORANGE, label="Imports")
+        ax.set_xticks(list(xs), [s["label"] for s in ser], fontsize=7)
+        ax.set_ylabel("US$ bn", fontsize=8)
+        ax.tick_params(axis="y", labelsize=7)
+        for side in ("top", "right"):
+            ax.spines[side].set_visible(False)
+        ax.legend(fontsize=7, frameon=False, ncols=2)
+        ax.set_title(f"{th['name']}: exports and imports by quarter", fontsize=8.5, loc="left")
+        fig.tight_layout()
+        b = io.BytesIO()
+        fig.savefig(b, format="png")
+        plt.close(fig)
+        doc.add_picture(io.BytesIO(b.getvalue()), width=Cm(16))
+    doc.add_heading("Exports by product group", level=3)
+    table(doc, ["Product group (HS chapter)", "US$ bn", "A year earlier", "Change", "Share of sector"],
+          [[f"{c['name']} ({c['hs2']})", bn(c["cur"], 2), bn(c["prev"], 2), pct(c["growth"]), f"{c['share']:.1f}%"] for c in X["chapters"]],
+          [7.5, 2, 2.4, 2, 2.4])
+    if X.get("partners"):
+        doc.add_heading("Markets", level=3)
+        table(doc, ["Country", "US$ bn", "A year earlier", "Change", "Share of sector"],
+              [[p["name"], bn(p["cur"], 2), bn(p["prev"], 2), pct(p["growth"]), f"{p['share']:.1f}%"] for p in X["partners"][:10]],
+              [6, 2.2, 2.6, 2.2, 2.6])
+        para(doc, "Among India's 15 largest export markets overall.", italic=True, size=8.5)
+    doc.add_heading("Biggest product movers (HS 8-digit exports)", level=3)
+    gains = [p for p in X["product_gains"] if (p["change"] or 0) > 0][:6]
+    falls = [p for p in X["product_falls"] if (p["change"] or 0) < 0][:6]
+    table(doc, ["Product", "HS code", "Change, US$ mn", "Growth"],
+          [[p["name"][:60], p["hs8"], f"{p['change']:+,.0f}", pct(p["growth"])] for p in gains + falls], [8.5, 2.4, 3, 2])
+    for h in ("Global context", "Competitiveness and constraints", "Way forward"):
+        doc.add_heading(h, level=3)
+        para(doc, "[For the team: " + {"Global context": "world demand and India's share (ITC Trade Map, WTO), main competitors and their tariff treatment.",
+                                        "Competitiveness and constraints": "costs, scale, raw materials, standards, market access, industry consultations.",
+                                        "Way forward": "policy options, with evidence from the tables above."}[h] + "]", italic=True)
+
+
+def build(q, series, path, series_theme=None):
     doc = Document()
     st = doc.styles["Normal"]
     st.font.name = "Calibri"
@@ -190,9 +249,7 @@ def build(q, series, path):
     doc.add_heading("2. Merchandise trade", level=1)
     flow_section(doc, q, "exports", "Exports")
     flow_section(doc, q, "imports", "Imports")
-    doc.add_heading("3. Thematic analysis", level=1)
-    para(doc, "[To be written by the team: a sector or theme of the quarter. The product group pages on the Monitor "
-              "(#/exports/chapter/<HS chapter>) give partners, states, headings and products for any sector.]", italic=True)
+    theme_section(doc, q, series_theme or {})
     doc.add_heading("4. Notes and sources", level=1)
     for line in [
         "Merchandise trade: Ministry of Commerce and Industry, Export Import Data Bank (tradestat.commerce.gov.in), monthly data by HS code and country, downloaded automatically.",
@@ -217,7 +274,9 @@ def main() -> int:
     for q in d["quarters"][-a.quarters:]:
         name = f"Trade_Watch_{q['label'].replace(' ', '_')}_draft.docx"
         idx = d["quarters"].index(q)
-        build(q, d["series"][max(0, idx - 9): idx + 1], OUT / name)
+        st = dict(d.get("theme") or {})
+        st["series"] = st.get("series", [])[max(0, idx - 9): idx + 1]
+        build(q, d["series"][max(0, idx - 9): idx + 1], OUT / name, st)
         drafts[q["id"]] = name
         print(f"Wrote public/data/tradewatch/{name}")
     keep = set(drafts.values())
