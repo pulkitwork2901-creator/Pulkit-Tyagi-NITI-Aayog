@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:34:59+00:00",
+ "generated_at": "2026-12-11T06:04:45+00:00",
  "forecasts": [
   {
    "id": "credit_nonfood",
@@ -13967,7 +13967,7 @@
    ]
   },
   "source": "MoSPI CPI API (api.mospi.gov.in), All India combined",
-  "fetched_at": "2026-12-10T08:34:24+00:00"
+  "fetched_at": "2026-12-11T06:04:11+00:00"
  },
  "forecast_record": {
   "entries": [
@@ -18619,6 +18619,34 @@
     2.309,
     4.108,
     1.743
+   ]
+  },
+  {
+   "id": "nri_deposits",
+   "group": "Capital flows, reserves and the rupee",
+   "label": "Net NRI deposit inflows",
+   "measure": "level",
+   "unit": "US$ bn",
+   "decimals": 1,
+   "value": 0.7,
+   "period": "Oct 2026",
+   "since": "May 2025",
+   "n": 11,
+   "pct": 18.2,
+   "up_is_good": null,
+   "spark": [
+    1.1,
+    1.7,
+    1.0,
+    1.0,
+    0.4,
+    2.3,
+    0.6,
+    1.4,
+    33.5,
+    83.0,
+    3.7,
+    0.7
    ]
   },
   {

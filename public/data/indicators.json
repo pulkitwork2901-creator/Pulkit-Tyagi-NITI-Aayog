@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T08:33:56+00:00",
+ "generated_at": "2026-12-11T06:03:48+00:00",
  "sources": {
   "mospi": {
    "status": "ok",
-   "fetched_at": "2026-12-10T08:33:56+00:00",
+   "fetched_at": "2026-12-11T06:03:48+00:00",
    "message": null
   },
   "rbi": {
@@ -12,7 +12,7 @@
    "message": null,
    "skipped": [],
    "latest_reading": "2026-11-06",
-   "age_days": 34
+   "age_days": 35
   }
  },
  "indicators": [
@@ -20423,14 +20423,14 @@
    "change_unit": "bn",
    "id": "nri_deposits",
    "mode": "rbi",
-   "value": 3.7,
+   "value": 0.7,
    "unit": "US$ bn",
-   "period": "Sep 2026",
-   "compare_value": 0.4,
-   "compare_period": "Sep 2025",
-   "change": 3.3,
+   "period": "Oct 2026",
+   "compare_value": 2.3,
+   "compare_period": "Oct 2025",
+   "change": -1.6,
    "source": "RBI, Developments in India's balance of payments (monthly, from April 2026)",
-   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63974",
+   "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
    "released": null,
    "history": [
     {
@@ -20464,6 +20464,12 @@
      "value": 0.4
     },
     {
+     "date": "2025-10-31",
+     "label": "Oct 2025",
+     "short": "Oct 25",
+     "value": 2.3
+    },
+    {
      "date": "2026-05-31",
      "label": "May 2026",
      "short": "May 26",
@@ -20492,10 +20498,16 @@
      "label": "Sep 2026",
      "short": "Sep 26",
      "value": 3.7
+    },
+    {
+     "date": "2026-10-31",
+     "label": "Oct 2026",
+     "short": "Oct 26",
+     "value": 0.7
     }
    ],
    "note": "Net inflow into NRI deposit accounts. RBI's 5 June 2026 measures on NRI deposits drew US$ 119 bn in April to August 2026, against US$ 6 bn a year earlier. Monthly figures exist only for April to August of 2025 and 2026.",
-   "updated_at": "2026-11-13T13:41:44+00:00"
+   "updated_at": "2026-12-11T06:03:48+00:00"
   },
   {
    "label": "External commercial borrowing registrations",
