@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14T03:56:36+00:00",
+ "generated_at": "2026-12-15T10:15:41+00:00",
  "sources": {
   "mospi": {
    "status": "ok",
-   "fetched_at": "2026-12-14T03:56:36+00:00",
+   "fetched_at": "2026-12-15T10:15:41+00:00",
    "message": null
   },
   "rbi": {
@@ -12,7 +12,7 @@
    "message": null,
    "skipped": [],
    "latest_reading": "2026-11-06",
-   "age_days": 38
+   "age_days": 39
   }
  },
  "indicators": [
@@ -974,22 +974,16 @@
    "change_unit": "pts",
    "id": "cpi",
    "mode": "live",
-   "value": 6.09,
+   "value": 6.17,
    "unit": "% YoY",
-   "period": "Oct 2026",
-   "compare_value": 5.54,
-   "compare_period": "Sep 2026",
-   "change": 0.55,
+   "period": "Nov 2026",
+   "compare_value": 6.09,
+   "compare_period": "Oct 2026",
+   "change": 0.08,
    "source": "MoSPI CPI, base 2024, All India combined",
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-11-30",
-     "label": "Nov 2021",
-     "short": "Nov 21",
-     "value": 4.91
-    },
     {
      "date": "2021-12-31",
      "label": "Dec 2021",
@@ -1343,10 +1337,16 @@
      "label": "Oct 2026",
      "short": "Oct 26",
      "value": 6.09
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": 6.17
     }
    ],
    "note": "From January 2026: MoSPI's CPI on the 2024 base. Earlier months: CPI inflation as published on the 2012 base (RBI DBIE). The two series agree within about 0.1 point where they overlap.",
-   "updated_at": "2026-11-12T13:45:16+00:00"
+   "updated_at": "2026-12-15T10:15:41+00:00"
   },
   {
    "label": "Core CPI inflation (excluding food and fuel)",
@@ -1356,12 +1356,12 @@
    "change_unit": "pts",
    "id": "cpi_core",
    "mode": "live",
-   "value": 4.76,
+   "value": 4.77,
    "unit": "% YoY",
-   "period": "Oct 2026",
-   "compare_value": 4.6,
-   "compare_period": "Sep 2026",
-   "change": 0.16,
+   "period": "Nov 2026",
+   "compare_value": 4.78,
+   "compare_period": "Oct 2026",
+   "change": -0.01,
    "source": "Computed from MoSPI CPI component indices and official weights",
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
@@ -1928,11 +1928,17 @@
      "date": "2026-10-31",
      "label": "Oct 2026",
      "short": "Oct 26",
-     "value": 4.76
+     "value": 4.78
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": 4.77
     }
    ],
    "note": "CPI excluding food and beverages and household fuel (electricity, gas and other fuels), All India combined. Computed from MoSPI's published indices with MoSPI's basket weights (2024 base: food 36.75%, fuel 5.49%; 2012 base: food 45.86%, fuel and light 6.84%). Petrol and diesel for vehicles stay in, as in the usual Indian measure. Not an official MoSPI series.",
-   "updated_at": "2026-11-12T13:45:16+00:00"
+   "updated_at": "2026-12-15T10:15:41+00:00"
   },
   {
    "label": "CPI inflation, rural",
@@ -1942,12 +1948,12 @@
    "change_unit": "pts",
    "id": "cpi_rural",
    "mode": "live",
-   "value": 6.63,
+   "value": 6.74,
    "unit": "% YoY",
-   "period": "Oct 2026",
-   "compare_value": 6.08,
-   "compare_period": "Sep 2026",
-   "change": 0.55,
+   "period": "Nov 2026",
+   "compare_value": 6.63,
+   "compare_period": "Oct 2026",
+   "change": 0.11,
    "source": "MoSPI CPI, rural, base 2024 (2012 base before 2026)",
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
@@ -2503,10 +2509,16 @@
      "label": "Oct 2026",
      "short": "Oct 26",
      "value": 6.63
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": 6.74
     }
    ],
    "note": "All India rural CPI inflation. From January 2026 MoSPI's 2024-base series; earlier months as published on the 2012 base.",
-   "updated_at": "2026-11-12T13:45:16+00:00"
+   "updated_at": "2026-12-15T10:15:41+00:00"
   },
   {
    "label": "CPI inflation, urban",
@@ -2516,12 +2528,12 @@
    "change_unit": "pts",
    "id": "cpi_urban",
    "mode": "live",
-   "value": 5.41,
+   "value": 5.46,
    "unit": "% YoY",
-   "period": "Oct 2026",
-   "compare_value": 4.88,
-   "compare_period": "Sep 2026",
-   "change": 0.53,
+   "period": "Nov 2026",
+   "compare_value": 5.42,
+   "compare_period": "Oct 2026",
+   "change": 0.04,
    "source": "MoSPI CPI, urban, base 2024 (2012 base before 2026)",
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
@@ -3076,11 +3088,17 @@
      "date": "2026-10-31",
      "label": "Oct 2026",
      "short": "Oct 26",
-     "value": 5.41
+     "value": 5.42
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": 5.46
     }
    ],
    "note": "All India urban CPI inflation. From January 2026 MoSPI's 2024-base series; earlier months as published on the 2012 base.",
-   "updated_at": "2026-11-12T13:45:16+00:00"
+   "updated_at": "2026-12-15T10:15:41+00:00"
   },
   {
    "label": "WPI inflation",
@@ -3090,12 +3108,12 @@
    "change_unit": "pts",
    "id": "wpi",
    "mode": "live",
-   "value": 12.29,
+   "value": 11.92,
    "unit": "% YoY",
-   "period": "Oct 2026",
-   "compare_value": 11.39,
-   "compare_period": "Sep 2026",
-   "change": 0.9,
+   "period": "Nov 2026",
+   "compare_value": 12.29,
+   "compare_period": "Oct 2026",
+   "change": -0.37,
    "source": "MoSPI (Office of the Economic Adviser data), WPI base 2022-23",
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
@@ -3285,10 +3303,16 @@
      "label": "Oct 2026",
      "short": "Oct 26",
      "value": 12.29
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": 11.92
     }
    ],
    "note": "Year-on-year change in the WPI headline index, 2022-23 base; the series starts in 2023, so inflation is available from 2024.",
-   "updated_at": "2026-11-16T16:29:33+00:00"
+   "updated_at": "2026-12-15T10:15:41+00:00"
   },
   {
    "label": "WPI food inflation",
@@ -3298,12 +3322,12 @@
    "change_unit": "pts",
    "id": "wpi_food",
    "mode": "live",
-   "value": 8.58,
+   "value": 8.55,
    "unit": "% YoY",
-   "period": "Oct 2026",
-   "compare_value": 8.66,
-   "compare_period": "Sep 2026",
-   "change": -0.08,
+   "period": "Nov 2026",
+   "compare_value": 8.58,
+   "compare_period": "Oct 2026",
+   "change": -0.03,
    "source": "MoSPI (Office of the Economic Adviser data), WPI base 2022-23",
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
@@ -3486,17 +3510,23 @@
      "date": "2026-09-30",
      "label": "Sep 2026",
      "short": "Sep 26",
-     "value": 8.66
+     "value": 8.3
     },
     {
      "date": "2026-10-31",
      "label": "Oct 2026",
      "short": "Oct 26",
      "value": 8.58
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": 8.55
     }
    ],
    "note": "Year-on-year change in the WPI food index, 2022-23 base; the series starts in 2023, so inflation is available from 2024.",
-   "updated_at": "2026-11-16T16:29:33+00:00"
+   "updated_at": "2026-12-15T10:15:41+00:00"
   },
   {
    "label": "GDP deflator inflation",
@@ -4524,12 +4554,12 @@
    "change_unit": "$",
    "id": "crude_basket",
    "mode": "ppac",
-   "value": 95.57,
+   "value": 93.93,
    "unit": "US$ per barrel",
    "period": "Dec 2026 (to date)",
    "compare_value": 93.28,
    "compare_period": "Nov 2026",
-   "change": 2.29,
+   "change": 0.65,
    "source": "PPAC, Crude Oil FOB Price (Indian Basket)",
    "source_url": "https://ppac.gov.in/prices/international-prices-of-crude-oil",
    "released": null,
@@ -4946,11 +4976,11 @@
      "date": "2026-12-31",
      "label": "Dec 2026 (to date)",
      "short": "Dec 26",
-     "value": 95.57
+     "value": 93.93
     }
    ],
    "note": "Monthly average FOB price of the crude basket Indian refineries import (Brent Dated as the sweet grade, Oman and Dubai as the sour grade). PPAC does not publish monthly figures for 2022-23 on its site, so that year is a gap.",
-   "updated_at": "2026-12-12T06:01:30+00:00"
+   "updated_at": "2026-12-15T10:15:41+00:00"
   },
   {
    "label": "Crude oil price in rupees",
@@ -7533,12 +7563,12 @@
    "change_unit": "pts",
    "id": "real_repo",
    "mode": "derived",
-   "value": -0.59,
+   "value": -0.67,
    "unit": "%",
-   "period": "Oct 2026",
-   "compare_value": -0.29,
-   "compare_period": "Sep 2026",
-   "change": -0.3,
+   "period": "Nov 2026",
+   "compare_value": -0.59,
+   "compare_period": "Oct 2026",
+   "change": -0.08,
    "source": "Derived: RBI policy repo rate minus MoSPI CPI inflation",
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
@@ -7896,10 +7926,16 @@
      "label": "Oct 2026",
      "short": "Oct 26",
      "value": -0.59
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": -0.67
     }
    ],
    "note": "The policy repo rate at each month's end minus CPI inflation for that month. Near zero or below means borrowing is cheap once inflation is allowed for, so policy is not restraining demand.",
-   "updated_at": "2026-11-12T13:45:16+00:00"
+   "updated_at": "2026-12-15T10:15:41+00:00"
   },
   {
    "label": "Real 10-year yield (G-sec minus CPI inflation)",
@@ -7909,12 +7945,12 @@
    "change_unit": "pts",
    "id": "real_gsec10",
    "mode": "derived",
-   "value": 1.36,
+   "value": 1.04,
    "unit": "%",
-   "period": "Oct 2026",
-   "compare_value": 1.6,
-   "compare_period": "Sep 2026",
-   "change": -0.24,
+   "period": "Nov 2026",
+   "compare_value": 1.36,
+   "compare_period": "Oct 2026",
+   "change": -0.32,
    "source": "Derived: RBI 10-year G-sec yield minus MoSPI CPI inflation",
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
@@ -8272,10 +8308,16 @@
      "label": "Oct 2026",
      "short": "Oct 26",
      "value": 1.36
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": 1.04
     }
    ],
    "note": "The 10-year G-sec yield at each month's end minus CPI inflation for that month. Near zero or below means borrowing is cheap once inflation is allowed for, so policy is not restraining demand.",
-   "updated_at": "2026-11-12T13:45:16+00:00"
+   "updated_at": "2026-12-15T10:15:41+00:00"
   },
   {
    "label": "Broad money (M3) growth",

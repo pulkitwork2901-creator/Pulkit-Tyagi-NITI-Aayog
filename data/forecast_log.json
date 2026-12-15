@@ -648,6 +648,114 @@
      "simple": 2.052
     }
    ]
+  },
+  {
+   "series": "cpi",
+   "title": "CPI inflation",
+   "unit": "% year on year",
+   "kind": "rate",
+   "model": "ARIMA(2, 1, 0)",
+   "made_on": "2026-12-15",
+   "data_to": "2026-11",
+   "published": false,
+   "forecast": [
+    {
+     "month": "2026-12",
+     "value": 6.017,
+     "low": 5.071,
+     "high": 6.963,
+     "simple": 6.17
+    },
+    {
+     "month": "2027-01",
+     "value": 5.96,
+     "low": 4.475,
+     "high": 7.445,
+     "simple": 6.17
+    },
+    {
+     "month": "2027-02",
+     "value": 5.995,
+     "low": 4.262,
+     "high": 7.729,
+     "simple": 6.17
+    },
+    {
+     "month": "2027-03",
+     "value": 6.02,
+     "low": 4.119,
+     "high": 7.922,
+     "simple": 6.17
+    },
+    {
+     "month": "2027-04",
+     "value": 6.015,
+     "low": 3.939,
+     "high": 8.091,
+     "simple": 6.17
+    },
+    {
+     "month": "2027-05",
+     "value": 6.006,
+     "low": 3.751,
+     "high": 8.261,
+     "simple": 6.17
+    }
+   ]
+  },
+  {
+   "series": "cpi_core",
+   "title": "Core CPI inflation",
+   "unit": "% year on year",
+   "kind": "rate",
+   "model": "ARIMA(0, 1, 0)",
+   "made_on": "2026-12-15",
+   "data_to": "2026-11",
+   "published": false,
+   "forecast": [
+    {
+     "month": "2026-12",
+     "value": 4.77,
+     "low": 4.31,
+     "high": 5.23,
+     "simple": 4.77
+    },
+    {
+     "month": "2027-01",
+     "value": 4.77,
+     "low": 4.12,
+     "high": 5.42,
+     "simple": 4.77
+    },
+    {
+     "month": "2027-02",
+     "value": 4.77,
+     "low": 3.974,
+     "high": 5.566,
+     "simple": 4.77
+    },
+    {
+     "month": "2027-03",
+     "value": 4.77,
+     "low": 3.851,
+     "high": 5.689,
+     "simple": 4.77
+    },
+    {
+     "month": "2027-04",
+     "value": 4.77,
+     "low": 3.742,
+     "high": 5.798,
+     "simple": 4.77
+    },
+    {
+     "month": "2027-05",
+     "value": 4.77,
+     "low": 3.644,
+     "high": 5.896,
+     "simple": 4.77
+    }
+   ]
   }
  ]
 }
