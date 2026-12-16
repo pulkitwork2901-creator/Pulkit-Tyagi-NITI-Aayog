@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15T10:15:41+00:00",
+ "generated_at": "2026-12-16T06:04:20+00:00",
  "sources": {
   "mospi": {
    "status": "ok",
-   "fetched_at": "2026-12-15T10:15:41+00:00",
+   "fetched_at": "2026-12-16T06:04:20+00:00",
    "message": null
   },
   "rbi": {
@@ -12,7 +12,7 @@
    "message": null,
    "skipped": [],
    "latest_reading": "2026-11-06",
-   "age_days": 39
+   "age_days": 40
   }
  },
  "indicators": [
@@ -838,12 +838,12 @@
    "change_unit": "pts",
    "id": "unemployment",
    "mode": "live",
-   "value": 4.9,
+   "value": 4.7,
    "unit": "%",
-   "period": "Oct 2026",
-   "compare_value": 5.0,
-   "compare_period": "Sep 2026",
-   "change": -0.1,
+   "period": "Nov 2026",
+   "compare_value": 4.9,
+   "compare_period": "Oct 2026",
+   "change": -0.2,
    "source": "MoSPI Periodic Labour Force Survey, monthly",
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
@@ -961,10 +961,16 @@
      "label": "Oct 2026",
      "short": "Oct 26",
      "value": 4.9
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": 4.7
     }
    ],
    "note": "Current weekly status, persons aged 15 and above, rural and urban combined. Monthly estimates start in April 2025; March 2026 was not published.",
-   "updated_at": "2026-11-16T16:29:33+00:00"
+   "updated_at": "2026-12-16T06:04:20+00:00"
   },
   {
    "label": "CPI inflation",
@@ -4554,12 +4560,12 @@
    "change_unit": "$",
    "id": "crude_basket",
    "mode": "ppac",
-   "value": 93.93,
+   "value": 93.12,
    "unit": "US$ per barrel",
    "period": "Dec 2026 (to date)",
    "compare_value": 93.28,
    "compare_period": "Nov 2026",
-   "change": 0.65,
+   "change": -0.16,
    "source": "PPAC, Crude Oil FOB Price (Indian Basket)",
    "source_url": "https://ppac.gov.in/prices/international-prices-of-crude-oil",
    "released": null,
@@ -4976,11 +4982,11 @@
      "date": "2026-12-31",
      "label": "Dec 2026 (to date)",
      "short": "Dec 26",
-     "value": 93.93
+     "value": 93.12
     }
    ],
    "note": "Monthly average FOB price of the crude basket Indian refineries import (Brent Dated as the sweet grade, Oman and Dubai as the sour grade). PPAC does not publish monthly figures for 2022-23 on its site, so that year is a gap.",
-   "updated_at": "2026-12-15T10:15:41+00:00"
+   "updated_at": "2026-12-16T06:04:20+00:00"
   },
   {
    "label": "Crude oil price in rupees",
