@@ -756,6 +756,276 @@
      "simple": 4.77
     }
    ]
+  },
+  {
+   "series": "credit_nonfood",
+   "title": "Non-food bank credit growth",
+   "unit": "% year on year",
+   "kind": "rate",
+   "model": "ARIMA(1, 1, 1)",
+   "made_on": "2026-12-22",
+   "data_to": "2026-11",
+   "published": true,
+   "forecast": [
+    {
+     "month": "2026-12",
+     "value": 20.92,
+     "low": 19.734,
+     "high": 22.106,
+     "simple": 20.552
+    },
+    {
+     "month": "2027-01",
+     "value": 21.242,
+     "low": 19.408,
+     "high": 23.076,
+     "simple": 20.552
+    },
+    {
+     "month": "2027-02",
+     "value": 21.524,
+     "low": 19.099,
+     "high": 23.948,
+     "simple": 20.552
+    },
+    {
+     "month": "2027-03",
+     "value": 21.77,
+     "low": 18.781,
+     "high": 24.758,
+     "simple": 20.552
+    },
+    {
+     "month": "2027-04",
+     "value": 21.985,
+     "low": 18.449,
+     "high": 25.521,
+     "simple": 20.552
+    },
+    {
+     "month": "2027-05",
+     "value": 22.172,
+     "low": 18.103,
+     "high": 26.242,
+     "simple": 20.552
+    }
+   ]
+  },
+  {
+   "series": "deposit_growth",
+   "title": "Bank deposit growth",
+   "unit": "% year on year",
+   "kind": "rate",
+   "model": "ARIMA(0, 1, 1)",
+   "made_on": "2026-12-22",
+   "data_to": "2026-11",
+   "published": false,
+   "forecast": [
+    {
+     "month": "2026-12",
+     "value": 16.817,
+     "low": 15.836,
+     "high": 17.798,
+     "simple": 16.801
+    },
+    {
+     "month": "2027-01",
+     "value": 16.817,
+     "low": 15.311,
+     "high": 18.323,
+     "simple": 16.801
+    },
+    {
+     "month": "2027-02",
+     "value": 16.817,
+     "low": 14.926,
+     "high": 18.707,
+     "simple": 16.801
+    },
+    {
+     "month": "2027-03",
+     "value": 16.817,
+     "low": 14.608,
+     "high": 19.026,
+     "simple": 16.801
+    },
+    {
+     "month": "2027-04",
+     "value": 16.817,
+     "low": 14.33,
+     "high": 19.304,
+     "simple": 16.801
+    },
+    {
+     "month": "2027-05",
+     "value": 16.817,
+     "low": 14.08,
+     "high": 19.554,
+     "simple": 16.801
+    }
+   ]
+  },
+  {
+   "series": "m3_growth",
+   "title": "Broad money (M3) growth",
+   "unit": "% year on year",
+   "kind": "rate",
+   "model": "ARIMA(0, 1, 0)",
+   "made_on": "2026-12-22",
+   "data_to": "2026-11",
+   "published": false,
+   "forecast": [
+    {
+     "month": "2026-12",
+     "value": 16.433,
+     "low": 15.566,
+     "high": 17.299,
+     "simple": 16.433
+    },
+    {
+     "month": "2027-01",
+     "value": 16.433,
+     "low": 15.207,
+     "high": 17.658,
+     "simple": 16.433
+    },
+    {
+     "month": "2027-02",
+     "value": 16.433,
+     "low": 14.932,
+     "high": 17.934,
+     "simple": 16.433
+    },
+    {
+     "month": "2027-03",
+     "value": 16.433,
+     "low": 14.7,
+     "high": 18.166,
+     "simple": 16.433
+    },
+    {
+     "month": "2027-04",
+     "value": 16.433,
+     "low": 14.495,
+     "high": 18.37,
+     "simple": 16.433
+    },
+    {
+     "month": "2027-05",
+     "value": 16.433,
+     "low": 14.31,
+     "high": 18.555,
+     "simple": 16.433
+    }
+   ]
+  },
+  {
+   "series": "inr_usd",
+   "title": "Rupee per US dollar",
+   "unit": "₹ per US$",
+   "kind": "rate",
+   "model": "ARIMA(0, 1, 0)",
+   "made_on": "2026-12-22",
+   "data_to": "2026-11",
+   "published": false,
+   "forecast": [
+    {
+     "month": "2026-12",
+     "value": 92.57,
+     "low": 91.153,
+     "high": 93.987,
+     "simple": 92.57
+    },
+    {
+     "month": "2027-01",
+     "value": 92.57,
+     "low": 90.566,
+     "high": 94.573,
+     "simple": 92.57
+    },
+    {
+     "month": "2027-02",
+     "value": 92.57,
+     "low": 90.116,
+     "high": 95.024,
+     "simple": 92.57
+    },
+    {
+     "month": "2027-03",
+     "value": 92.57,
+     "low": 89.737,
+     "high": 95.403,
+     "simple": 92.57
+    },
+    {
+     "month": "2027-04",
+     "value": 92.57,
+     "low": 89.402,
+     "high": 95.738,
+     "simple": 92.57
+    },
+    {
+     "month": "2027-05",
+     "value": 92.57,
+     "low": 89.1,
+     "high": 96.04,
+     "simple": 92.57
+    }
+   ]
+  },
+  {
+   "series": "gsec10",
+   "title": "10-year G-sec yield",
+   "unit": "%",
+   "kind": "rate",
+   "model": "ARIMA(0, 1, 0)",
+   "made_on": "2026-12-22",
+   "data_to": "2026-12",
+   "published": false,
+   "forecast": [
+    {
+     "month": "2027-01",
+     "value": 7.2,
+     "low": 6.977,
+     "high": 7.423,
+     "simple": 7.2
+    },
+    {
+     "month": "2027-02",
+     "value": 7.2,
+     "low": 6.884,
+     "high": 7.516,
+     "simple": 7.2
+    },
+    {
+     "month": "2027-03",
+     "value": 7.2,
+     "low": 6.813,
+     "high": 7.587,
+     "simple": 7.2
+    },
+    {
+     "month": "2027-04",
+     "value": 7.2,
+     "low": 6.753,
+     "high": 7.647,
+     "simple": 7.2
+    },
+    {
+     "month": "2027-05",
+     "value": 7.2,
+     "low": 6.701,
+     "high": 7.699,
+     "simple": 7.2
+    },
+    {
+     "month": "2027-06",
+     "value": 7.2,
+     "low": 6.653,
+     "high": 7.747,
+     "simple": 7.2
+    }
+   ]
   }
  ]
 }
