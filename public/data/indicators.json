@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T21:14:44+00:00",
+ "generated_at": "2026-12-22T07:28:12+00:00",
  "sources": {
   "mospi": {
    "status": "ok",
-   "fetched_at": "2026-12-21T21:14:44+00:00",
+   "fetched_at": "2026-12-22T07:28:12+00:00",
    "message": null
   },
   "rbi": {
@@ -11,8 +11,8 @@
    "file": "macro-indicators.xlsx",
    "message": null,
    "skipped": [],
-   "latest_reading": "2026-11-06",
-   "age_days": 45
+   "latest_reading": "2026-12-11",
+   "age_days": 11
   }
  },
  "indicators": [
@@ -4996,22 +4996,16 @@
    "change_unit": "₹",
    "id": "crude_basket_inr",
    "mode": "ppac",
-   "value": 11421,
+   "value": 8635,
    "unit": "₹ per barrel",
-   "period": "Oct 2026",
-   "compare_value": 11143,
-   "compare_period": "Sep 2026",
-   "change": 278,
+   "period": "Nov 2026",
+   "compare_value": 11421,
+   "compare_period": "Oct 2026",
+   "change": -2786,
    "source": "PPAC Indian basket (US$) x RBI reference rate (month end)",
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-11-30",
-     "label": "Nov 2021",
-     "short": "Nov 21",
-     "value": 6055
-    },
     {
      "date": "2021-12-31",
      "label": "Dec 2021",
@@ -5293,10 +5287,16 @@
      "label": "Oct 2026",
      "short": "Oct 26",
      "value": 11421
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": 8635
     }
    ],
    "note": "Indian basket price in US$ multiplied by the rupee's month-end reference rate: what a barrel costs in rupees. A weaker rupee raises it even when dollar prices are flat.",
-   "updated_at": "2026-11-09T15:38:59+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Policy repo rate",
@@ -5306,22 +5306,16 @@
    "change_unit": "pts",
    "id": "repo",
    "mode": "rbi",
-   "value": 5.5,
+   "value": 6.0,
    "unit": "%",
-   "period": "Week to 6 Nov 2026",
-   "compare_value": 5.25,
-   "compare_period": "Before week to 9 Oct 2026",
-   "change": 0.25,
+   "period": "Week to 11 Dec 2026",
+   "compare_value": 5.5,
+   "compare_period": "Before week to 4 Dec 2026",
+   "change": 0.5,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-12-31",
-     "label": "Dec 2021",
-     "short": "Dec 21",
-     "value": 4.0
-    },
     {
      "date": "2022-01-28",
      "label": "Jan 2022",
@@ -5671,13 +5665,19 @@
      "value": 5.5
     },
     {
-     "date": "2026-11-06",
-     "label": "Week to 6 Nov 2026",
+     "date": "2026-11-27",
+     "label": "Nov 2026",
      "short": "Nov 26",
      "value": 5.5
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Week to 11 Dec 2026",
+     "short": "Dec 26",
+     "value": 6.0
     }
    ],
-   "updated_at": "2026-11-20T19:10:30+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Standing deposit facility rate",
@@ -5687,12 +5687,12 @@
    "change_unit": "pts",
    "id": "sdf_rate",
    "mode": "rbi",
-   "value": 5.25,
+   "value": 5.75,
    "unit": "%",
-   "period": "Week to 6 Nov 2026",
-   "compare_value": 5.0,
-   "compare_period": "Before week to 9 Oct 2026",
-   "change": 0.25,
+   "period": "Week to 11 Dec 2026",
+   "compare_value": 5.25,
+   "compare_period": "Before week to 4 Dec 2026",
+   "change": 0.5,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
@@ -6028,13 +6028,19 @@
      "value": 5.25
     },
     {
-     "date": "2026-11-06",
-     "label": "Week to 6 Nov 2026",
+     "date": "2026-11-27",
+     "label": "Nov 2026",
      "short": "Nov 26",
      "value": 5.25
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Week to 11 Dec 2026",
+     "short": "Dec 26",
+     "value": 5.75
     }
    ],
-   "updated_at": "2026-11-20T19:10:30+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Marginal standing facility rate",
@@ -6044,22 +6050,16 @@
    "change_unit": "pts",
    "id": "msf_rate",
    "mode": "rbi",
-   "value": 5.75,
+   "value": 6.25,
    "unit": "%",
-   "period": "Week to 6 Nov 2026",
-   "compare_value": 5.5,
-   "compare_period": "Before week to 9 Oct 2026",
-   "change": 0.25,
+   "period": "Week to 11 Dec 2026",
+   "compare_value": 5.75,
+   "compare_period": "Before week to 4 Dec 2026",
+   "change": 0.5,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-12-31",
-     "label": "Dec 2021",
-     "short": "Dec 21",
-     "value": 4.25
-    },
     {
      "date": "2022-01-28",
      "label": "Jan 2022",
@@ -6409,13 +6409,19 @@
      "value": 5.75
     },
     {
-     "date": "2026-11-06",
-     "label": "Week to 6 Nov 2026",
+     "date": "2026-11-27",
+     "label": "Nov 2026",
      "short": "Nov 26",
      "value": 5.75
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Week to 11 Dec 2026",
+     "short": "Dec 26",
+     "value": 6.25
     }
    ],
-   "updated_at": "2026-11-20T19:10:30+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Cash reserve ratio",
@@ -6427,7 +6433,7 @@
    "mode": "rbi",
    "value": 3.0,
    "unit": "% of deposits",
-   "period": "Week to 6 Nov 2026",
+   "period": "Week to 11 Dec 2026",
    "compare_value": 3.25,
    "compare_period": "Before week to 5 Dec 2025",
    "change": -0.25,
@@ -6435,12 +6441,6 @@
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-12-31",
-     "label": "Dec 2021",
-     "short": "Dec 21",
-     "value": 4.0
-    },
     {
      "date": "2022-01-28",
      "label": "Jan 2022",
@@ -6790,13 +6790,19 @@
      "value": 3.0
     },
     {
-     "date": "2026-11-06",
-     "label": "Week to 6 Nov 2026",
+     "date": "2026-11-27",
+     "label": "Nov 2026",
      "short": "Nov 26",
+     "value": 3.0
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Week to 11 Dec 2026",
+     "short": "Dec 26",
      "value": 3.0
     }
    ],
-   "updated_at": "2026-11-20T19:10:30+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "91-day T-bill yield",
@@ -6806,22 +6812,16 @@
    "change_unit": "pts",
    "id": "tbill_91",
    "mode": "rbi",
-   "value": 5.897,
+   "value": 6.1449,
    "unit": "%",
-   "period": "Week to 6 Nov 2026",
-   "compare_value": 5.9337,
-   "compare_period": "Week to 30 Oct 2026",
-   "change": -0.0367,
+   "period": "Week to 11 Dec 2026",
+   "compare_value": 6.1081,
+   "compare_period": "Week to 4 Dec 2026",
+   "change": 0.0368,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-12-31",
-     "label": "Dec 2021",
-     "short": "Dec 21",
-     "value": 3.657
-    },
     {
      "date": "2022-01-28",
      "label": "Jan 2022",
@@ -7171,13 +7171,19 @@
      "value": 5.9337
     },
     {
-     "date": "2026-11-06",
-     "label": "Week to 6 Nov 2026",
+     "date": "2026-11-27",
+     "label": "Nov 2026",
      "short": "Nov 26",
-     "value": 5.897
+     "value": 5.8846
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Week to 11 Dec 2026",
+     "short": "Dec 26",
+     "value": 6.1449
     }
    ],
-   "updated_at": "2026-11-20T19:10:30+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "10-year G-sec yield",
@@ -7187,22 +7193,16 @@
    "change_unit": "pts",
    "id": "gsec10",
    "mode": "rbi",
-   "value": 7.21,
+   "value": 7.2,
    "unit": "% (FBIL)",
-   "period": "Week to 6 Nov 2026",
-   "compare_value": 7.45,
-   "compare_period": "Week to 30 Oct 2026",
-   "change": -0.24,
+   "period": "Week to 11 Dec 2026",
+   "compare_value": 7.34,
+   "compare_period": "Week to 4 Dec 2026",
+   "change": -0.14,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-12-31",
-     "label": "Dec 2021",
-     "short": "Dec 21",
-     "value": 6.4688
-    },
     {
      "date": "2022-01-28",
      "label": "Jan 2022",
@@ -7552,14 +7552,20 @@
      "value": 7.45
     },
     {
-     "date": "2026-11-06",
-     "label": "Week to 6 Nov 2026",
+     "date": "2026-11-27",
+     "label": "Nov 2026",
      "short": "Nov 26",
-     "value": 7.21
+     "value": 7.32
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Week to 11 Dec 2026",
+     "short": "Dec 26",
+     "value": 7.2
     }
    ],
    "note": "FBIL benchmark 10-year yield, last reading of the week.",
-   "updated_at": "2026-11-20T19:10:30+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Real policy rate (repo minus CPI inflation)",
@@ -7579,12 +7585,6 @@
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-12-31",
-     "label": "Dec 2021",
-     "short": "Dec 21",
-     "value": -1.66
-    },
     {
      "date": "2022-01-31",
      "label": "Jan 2022",
@@ -7951,22 +7951,16 @@
    "change_unit": "pts",
    "id": "real_gsec10",
    "mode": "derived",
-   "value": 1.04,
+   "value": 1.15,
    "unit": "%",
    "period": "Nov 2026",
    "compare_value": 1.36,
    "compare_period": "Oct 2026",
-   "change": -0.32,
+   "change": -0.21,
    "source": "Derived: RBI 10-year G-sec yield minus MoSPI CPI inflation",
    "source_url": "https://esankhyiki.mospi.gov.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-12-31",
-     "label": "Dec 2021",
-     "short": "Dec 21",
-     "value": 0.81
-    },
     {
      "date": "2022-01-31",
      "label": "Jan 2022",
@@ -8319,11 +8313,11 @@
      "date": "2026-11-30",
      "label": "Nov 2026",
      "short": "Nov 26",
-     "value": 1.04
+     "value": 1.15
     }
    ],
    "note": "The 10-year G-sec yield at each month's end minus CPI inflation for that month. Near zero or below means borrowing is cheap once inflation is allowed for, so policy is not restraining demand.",
-   "updated_at": "2026-12-15T10:15:41+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Broad money (M3) growth",
@@ -8333,22 +8327,16 @@
    "change_unit": "pts",
    "id": "m3_growth",
    "mode": "rbi",
-   "value": 16.4528,
+   "value": 16.4327,
    "unit": "% YoY",
-   "period": "Oct 2026",
-   "compare_value": 16.8702,
-   "compare_period": "Sep 2026",
-   "change": -0.4174,
+   "period": "Nov 2026",
+   "compare_value": 16.4528,
+   "compare_period": "Oct 2026",
+   "change": -0.0201,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-11-19",
-     "label": "Nov 2021",
-     "short": "Nov 21",
-     "value": 9.52
-    },
     {
      "date": "2021-12-31",
      "label": "Dec 2021",
@@ -8635,7 +8623,7 @@
      "date": "2025-11-28",
      "label": "Nov 2025",
      "short": "Nov 25",
-     "value": 9.8778
+     "value": 9.8757
     },
     {
      "date": "2025-12-31",
@@ -8702,10 +8690,16 @@
      "label": "Oct 2026",
      "short": "Oct 26",
      "value": 16.4528
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": 16.4327
     }
    ],
    "note": "Growth computed from fortnightly M3 outstanding.",
-   "updated_at": "2026-11-20T19:10:30+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Non-food bank credit growth",
@@ -8715,22 +8709,16 @@
    "change_unit": "pts",
    "id": "credit_nonfood",
    "mode": "rbi",
-   "value": 19.7701,
+   "value": 20.5515,
    "unit": "% YoY",
-   "period": "Oct 2026",
-   "compare_value": 19.15,
-   "compare_period": "Sep 2026",
-   "change": 0.6201,
+   "period": "Nov 2026",
+   "compare_value": 19.771,
+   "compare_period": "Oct 2026",
+   "change": 0.7805,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-11-19",
-     "label": "Nov 2021",
-     "short": "Nov 21",
-     "value": 7.0932
-    },
     {
      "date": "2021-12-31",
      "label": "Dec 2021",
@@ -9083,11 +9071,17 @@
      "date": "2026-10-31",
      "label": "Oct 2026",
      "short": "Oct 26",
-     "value": 19.7701
+     "value": 19.771
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": 20.5515
     }
    ],
    "note": "Growth computed from fortnightly outstanding credit. From Dec 2025 RBI reports month-end figures instead of the last reporting Friday, so growth around that change compares dates up to two weeks apart. The latest month uses RBI's published figure where entered.",
-   "updated_at": "2026-11-20T19:10:30+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Credit to agriculture and allied activities",
@@ -10862,22 +10856,16 @@
    "change_unit": "pts",
    "id": "deposit_growth",
    "mode": "rbi",
-   "value": 16.8571,
+   "value": 16.8007,
    "unit": "% YoY",
-   "period": "Oct 2026",
-   "compare_value": 17.8288,
-   "compare_period": "Sep 2026",
-   "change": -0.9717,
+   "period": "Nov 2026",
+   "compare_value": 16.8571,
+   "compare_period": "Oct 2026",
+   "change": -0.0564,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-11-19",
-     "label": "Nov 2021",
-     "short": "Nov 21",
-     "value": 9.8026
-    },
     {
      "date": "2021-12-31",
      "label": "Dec 2021",
@@ -11164,7 +11152,7 @@
      "date": "2025-11-28",
      "label": "Nov 2025",
      "short": "Nov 25",
-     "value": 10.1855
+     "value": 10.183
     },
     {
      "date": "2025-12-31",
@@ -11231,10 +11219,16 @@
      "label": "Oct 2026",
      "short": "Oct 26",
      "value": 16.8571
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": 16.8007
     }
    ],
    "note": "Growth computed from fortnightly outstanding deposits; see the note on reporting dates under bank credit.",
-   "updated_at": "2026-11-20T19:10:30+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Credit-deposit ratio",
@@ -11244,22 +11238,16 @@
    "change_unit": "pts",
    "id": "cd_ratio",
    "mode": "rbi",
-   "value": 82.0588,
+   "value": 82.8951,
    "unit": "%",
-   "period": "Oct 2026",
-   "compare_value": 80.9818,
-   "compare_period": "Sep 2026",
-   "change": 1.077,
+   "period": "Nov 2026",
+   "compare_value": 82.0595,
+   "compare_period": "Oct 2026",
+   "change": 0.8356,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-11-19",
-     "label": "Nov 2021",
-     "short": "Nov 21",
-     "value": 70.7403
-    },
     {
      "date": "2021-12-31",
      "label": "Dec 2021",
@@ -11546,7 +11534,7 @@
      "date": "2025-11-28",
      "label": "Nov 2025",
      "short": "Nov 25",
-     "value": 80.5004
+     "value": 80.5023
     },
     {
      "date": "2025-12-31",
@@ -11612,11 +11600,17 @@
      "date": "2026-10-31",
      "label": "Oct 2026",
      "short": "Oct 26",
-     "value": 82.0588
+     "value": 82.0595
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": 82.8951
     }
    ],
    "note": "Bank credit as a share of aggregate deposits, computed from RBI's fortnightly levels.",
-   "updated_at": "2026-11-20T19:10:30+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Digital payments, value",
@@ -11626,22 +11620,16 @@
    "change_unit": "lakh cr",
    "id": "digital_payments",
    "mode": "rbi",
-   "value": 294.7443,
+   "value": 326.4512,
    "unit": "₹ lakh crore",
-   "period": "Aug 2026",
-   "compare_value": 239.3928,
-   "compare_period": "Aug 2025",
-   "change": 55.3515,
+   "period": "Sep 2026",
+   "compare_value": 278.7936,
+   "compare_period": "Sep 2025",
+   "change": 47.6576,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-09-30",
-     "label": "Sep 2021",
-     "short": "Sep 21",
-     "value": 148.1756
-    },
     {
      "date": "2021-10-31",
      "label": "Oct 2021",
@@ -11995,9 +11983,15 @@
      "label": "Aug 2026",
      "short": "Aug 26",
      "value": 294.7443
+    },
+    {
+     "date": "2026-09-30",
+     "label": "Sep 2026",
+     "short": "Sep 26",
+     "value": 326.4512
     }
    ],
-   "updated_at": null
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Centre's fiscal deficit",
@@ -13108,22 +13102,16 @@
    "change_unit": "'000 cr",
    "id": "sdl_borrowing",
    "mode": "rbi",
-   "value": 79.686,
+   "value": 114.0851,
    "unit": "₹ '000 crore",
-   "period": "Aug 2026",
-   "compare_value": 81.6921,
-   "compare_period": "Aug 2025",
-   "change": -2.0061,
+   "period": "Sep 2026",
+   "compare_value": 87.3826,
+   "compare_period": "Sep 2025",
+   "change": 26.7025,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-09-30",
-     "label": "Sep 2021",
-     "short": "Sep 21",
-     "value": 70.8217
-    },
     {
      "date": "2021-10-31",
      "label": "Oct 2021",
@@ -13477,9 +13465,15 @@
      "label": "Aug 2026",
      "short": "Aug 26",
      "value": 79.686
+    },
+    {
+     "date": "2026-09-30",
+     "label": "Sep 2026",
+     "short": "Sep 26",
+     "value": 114.0851
     }
    ],
-   "updated_at": null
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Net direct tax collections, this year so far",
@@ -15507,25 +15501,25 @@
      "date": "2026-04-30",
      "label": "Apr 2026",
      "short": "Apr 26",
-     "value": 42.5343
+     "value": 42.5064
     },
     {
      "date": "2026-05-31",
      "label": "May 2026",
      "short": "May 26",
-     "value": 44.843
+     "value": 44.7696
     },
     {
      "date": "2026-06-30",
      "label": "Jun 2026",
      "short": "Jun 26",
-     "value": 40.009
+     "value": 39.9397
     },
     {
      "date": "2026-07-31",
      "label": "Jul 2026",
      "short": "Jul 26",
-     "value": 44.2866
+     "value": 44.2637
     },
     {
      "date": "2026-08-31",
@@ -15889,25 +15883,25 @@
      "date": "2026-04-30",
      "label": "Apr 2026",
      "short": "Apr 26",
-     "value": 71.9177
+     "value": 71.9235
     },
     {
      "date": "2026-05-31",
      "label": "May 2026",
      "short": "May 26",
-     "value": 73.3945
+     "value": 73.395
     },
     {
      "date": "2026-06-30",
      "label": "Jun 2026",
      "short": "Jun 26",
-     "value": 70.7805
+     "value": 70.7745
     },
     {
      "date": "2026-07-31",
      "label": "Jul 2026",
      "short": "Jul 26",
-     "value": 76.1585
+     "value": 76.1564
     },
     {
      "date": "2026-08-31",
@@ -16271,25 +16265,25 @@
      "date": "2026-04-30",
      "label": "Apr 2026",
      "short": "Apr 26",
-     "value": -29.3835
+     "value": -29.4171
     },
     {
      "date": "2026-05-31",
      "label": "May 2026",
      "short": "May 26",
-     "value": -28.5515
+     "value": -28.6254
     },
     {
      "date": "2026-06-30",
      "label": "Jun 2026",
      "short": "Jun 26",
-     "value": -30.7714
+     "value": -30.8347
     },
     {
      "date": "2026-07-31",
      "label": "Jul 2026",
      "short": "Jul 26",
-     "value": -31.8719
+     "value": -31.8926
     },
     {
      "date": "2026-08-31",
@@ -19325,23 +19319,17 @@
    "up_is_good": true,
    "change_unit": "bn",
    "id": "fdi_net",
-   "mode": "manual",
-   "value": 3.32,
+   "mode": "rbi",
+   "value": -3.9797,
    "unit": "US$ bn",
-   "period": "Aug 2026",
-   "compare_value": -0.1,
-   "compare_period": "Aug 2025",
-   "change": 3.42,
-   "source": "RBI Bulletin October 2026, Table 35 Foreign Investment Inflows (provisional)",
-   "source_url": "https://www.rbi.org.in",
-   "released": "2026-10-25",
+   "period": "Sep 2026",
+   "compare_value": 3.32,
+   "compare_period": "Aug 2026",
+   "change": -7.2997,
+   "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
+   "source_url": "https://data.rbi.org.in",
+   "released": null,
    "history": [
-    {
-     "date": "2021-09-30",
-     "label": "Sep 2021",
-     "short": "Sep 21",
-     "value": 2.0306
-    },
     {
      "date": "2021-10-31",
      "label": "Oct 2021",
@@ -19598,91 +19586,91 @@
      "date": "2025-04-30",
      "label": "Apr 2025",
      "short": "Apr 25",
-     "value": 1.6617
+     "value": 1.7838
     },
     {
      "date": "2025-05-31",
      "label": "May 2025",
      "short": "May 25",
-     "value": 1.0021
+     "value": 1.1256
     },
     {
      "date": "2025-06-30",
      "label": "Jun 2025",
      "short": "Jun 25",
-     "value": 2.5825
+     "value": 2.7088
     },
     {
      "date": "2025-07-31",
      "label": "Jul 2025",
      "short": "Jul 25",
-     "value": 4.4787
+     "value": 4.6056
     },
     {
      "date": "2025-08-31",
      "label": "Aug 2025",
      "short": "Aug 25",
-     "value": -0.104
+     "value": 0.0182
     },
     {
      "date": "2025-09-30",
      "label": "Sep 2025",
      "short": "Sep 25",
-     "value": -2.2696
+     "value": -2.1492
     },
     {
      "date": "2025-10-31",
      "label": "Oct 2025",
      "short": "Oct 25",
-     "value": -2.2673
+     "value": -2.1321
     },
     {
      "date": "2025-11-30",
      "label": "Nov 2025",
      "short": "Nov 25",
-     "value": -0.736
+     "value": -0.5896
     },
     {
      "date": "2025-12-31",
      "label": "Dec 2025",
      "short": "Dec 25",
-     "value": -2.1143
+     "value": -1.9666
     },
     {
      "date": "2026-01-31",
      "label": "Jan 2026",
      "short": "Jan 26",
-     "value": 0.7444
+     "value": 0.8869
     },
     {
      "date": "2026-02-28",
      "label": "Feb 2026",
      "short": "Feb 26",
-     "value": 3.3871
+     "value": 3.5214
     },
     {
      "date": "2026-03-31",
      "label": "Mar 2026",
      "short": "Mar 26",
-     "value": 1.1231
+     "value": 1.2238
     },
     {
      "date": "2026-04-30",
      "label": "Apr 2026",
      "short": "Apr 26",
-     "value": 5.416
+     "value": 5.5212
     },
     {
      "date": "2026-05-31",
      "label": "May 2026",
      "short": "May 26",
-     "value": -1.4109
+     "value": -1.306
     },
     {
      "date": "2026-06-30",
      "label": "Jun 2026",
      "short": "Jun 26",
-     "value": -0.8771
+     "value": -0.7715
     },
     {
      "date": "2026-07-31",
@@ -19695,10 +19683,15 @@
      "label": "Aug 2026",
      "short": "Aug 26",
      "value": 3.32
+    },
+    {
+     "date": "2026-09-30",
+     "label": "Sep 2026",
+     "short": "Sep 26",
+     "value": -3.9797
     }
    ],
-   "entered_by": "Claude (from RBI release)",
-   "updated_at": null
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Gross FDI into India",
@@ -19708,22 +19701,16 @@
    "change_unit": "bn",
    "id": "fdi_gross",
    "mode": "rbi",
-   "value": 5.2371,
+   "value": 0.4378,
    "unit": "US$ bn",
-   "period": "Aug 2026",
-   "compare_value": 10.7326,
-   "compare_period": "Jul 2026",
-   "change": -5.4955,
+   "period": "Sep 2026",
+   "compare_value": 5.9761,
+   "compare_period": "Aug 2026",
+   "change": -5.5383,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-09-30",
-     "label": "Sep 2021",
-     "short": "Sep 21",
-     "value": 4.2764
-    },
     {
      "date": "2021-10-31",
      "label": "Oct 2021",
@@ -19980,106 +19967,112 @@
      "date": "2025-04-30",
      "label": "Apr 2025",
      "short": "Apr 25",
-     "value": 5.0619
+     "value": 5.1836
     },
     {
      "date": "2025-05-31",
      "label": "May 2025",
      "short": "May 25",
-     "value": 3.7115
+     "value": 3.8333
     },
     {
      "date": "2025-06-30",
      "label": "Jun 2025",
      "short": "Jun 25",
-     "value": 5.6366
+     "value": 5.7584
     },
     {
      "date": "2025-07-31",
      "label": "Jul 2025",
      "short": "Jul 25",
-     "value": 7.1733
+     "value": 7.2961
     },
     {
      "date": "2025-08-31",
      "label": "Aug 2025",
      "short": "Aug 25",
-     "value": 2.0468
+     "value": 2.1697
     },
     {
      "date": "2025-09-30",
      "label": "Sep 2025",
      "short": "Sep 25",
-     "value": 2.4587
+     "value": 2.5816
     },
     {
      "date": "2025-10-31",
      "label": "Oct 2025",
      "short": "Oct 25",
-     "value": 0.8933
+     "value": 1.039
     },
     {
      "date": "2025-11-30",
      "label": "Nov 2025",
      "short": "Nov 25",
-     "value": 0.7403
+     "value": 0.8861
     },
     {
      "date": "2025-12-31",
      "label": "Dec 2025",
      "short": "Dec 25",
-     "value": 3.0322
+     "value": 3.178
     },
     {
      "date": "2026-01-31",
      "label": "Jan 2026",
      "short": "Jan 26",
-     "value": 3.0047
+     "value": 3.1665
     },
     {
      "date": "2026-02-28",
      "label": "Feb 2026",
      "short": "Feb 26",
-     "value": 5.9859
+     "value": 6.1477
     },
     {
      "date": "2026-03-31",
      "label": "Mar 2026",
      "short": "Mar 26",
-     "value": 3.9474
+     "value": 4.1092
     },
     {
      "date": "2026-04-30",
      "label": "Apr 2026",
      "short": "Apr 26",
-     "value": 10.2939
+     "value": 10.4014
     },
     {
      "date": "2026-05-31",
      "label": "May 2026",
      "short": "May 26",
-     "value": 1.0161
+     "value": 1.1236
     },
     {
      "date": "2026-06-30",
      "label": "Jun 2026",
      "short": "Jun 26",
-     "value": 4.2244
+     "value": 4.3319
     },
     {
      "date": "2026-07-31",
      "label": "Jul 2026",
      "short": "Jul 26",
-     "value": 10.7326
+     "value": 9.4032
     },
     {
      "date": "2026-08-31",
      "label": "Aug 2026",
      "short": "Aug 26",
-     "value": 5.2371
+     "value": 5.9761
+    },
+    {
+     "date": "2026-09-30",
+     "label": "Sep 2026",
+     "short": "Sep 26",
+     "value": 0.4378
     }
    ],
-   "updated_at": "2026-11-20T19:10:30+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Net portfolio investment",
@@ -20089,22 +20082,16 @@
    "change_unit": "bn",
    "id": "fpi_net",
    "mode": "rbi",
-   "value": 1.7432,
+   "value": -6.3334,
    "unit": "US$ bn",
-   "period": "Aug 2026",
-   "compare_value": 4.1082,
-   "compare_period": "Jul 2026",
-   "change": -2.365,
+   "period": "Sep 2026",
+   "compare_value": 2.0718,
+   "compare_period": "Aug 2026",
+   "change": -8.4052,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-09-30",
-     "label": "Sep 2021",
-     "short": "Sep 21",
-     "value": 2.5889
-    },
     {
      "date": "2021-10-31",
      "label": "Oct 2021",
@@ -20451,17 +20438,23 @@
      "date": "2026-07-31",
      "label": "Jul 2026",
      "short": "Jul 26",
-     "value": 4.1082
+     "value": 4.5148
     },
     {
      "date": "2026-08-31",
      "label": "Aug 2026",
      "short": "Aug 26",
-     "value": 1.7432
+     "value": 2.0718
+    },
+    {
+     "date": "2026-09-30",
+     "label": "Sep 2026",
+     "short": "Sep 26",
+     "value": -6.3334
     }
    ],
    "note": "RBI's net portfolio investment, which is wider than FPI equity and debt flows reported by NSDL.",
-   "updated_at": null
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Net NRI deposit inflows",
@@ -20565,22 +20558,16 @@
    "change_unit": "bn",
    "id": "ecb_reg",
    "mode": "rbi",
-   "value": 8.129,
+   "value": 7.045,
    "unit": "US$ bn",
-   "period": "Aug 2026",
-   "compare_value": 3.267,
-   "compare_period": "Aug 2025",
-   "change": 4.862,
+   "period": "Sep 2026",
+   "compare_value": 2.799,
+   "compare_period": "Sep 2025",
+   "change": 4.246,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-09-30",
-     "label": "Sep 2021",
-     "short": "Sep 21",
-     "value": 4.023
-    },
     {
      "date": "2021-10-31",
      "label": "Oct 2021",
@@ -20934,9 +20921,15 @@
      "label": "Aug 2026",
      "short": "Aug 26",
      "value": 8.129
+    },
+    {
+     "date": "2026-09-30",
+     "label": "Sep 2026",
+     "short": "Sep 26",
+     "value": 7.045
     }
    ],
-   "updated_at": null
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Forex reserves",
@@ -20946,22 +20939,16 @@
    "change_unit": "bn",
    "id": "fx_reserves",
    "mode": "rbi",
-   "value": 719.5465,
+   "value": 702.0417,
    "unit": "US$ bn",
-   "period": "Week to 6 Nov 2026",
-   "compare_value": 717.0564,
-   "compare_period": "Week to 30 Oct 2026",
-   "change": 2.4901,
+   "period": "Week to 11 Dec 2026",
+   "compare_value": 698.5876,
+   "compare_period": "Week to 4 Dec 2026",
+   "change": 3.4541,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-12-31",
-     "label": "Dec 2021",
-     "short": "Dec 21",
-     "value": 633.6143
-    },
     {
      "date": "2022-01-28",
      "label": "Jan 2022",
@@ -21311,13 +21298,19 @@
      "value": 717.0564
     },
     {
-     "date": "2026-11-06",
-     "label": "Week to 6 Nov 2026",
+     "date": "2026-11-27",
+     "label": "Nov 2026",
      "short": "Nov 26",
-     "value": 719.5465
+     "value": 699.3896
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Week to 11 Dec 2026",
+     "short": "Dec 26",
+     "value": 702.0417
     }
    ],
-   "updated_at": "2026-11-20T19:10:30+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "Rupee per US dollar",
@@ -21327,22 +21320,16 @@
    "change_unit": "",
    "id": "inr_usd",
    "mode": "rbi",
-   "value": 95.2492,
+   "value": 92.5699,
    "unit": "₹ per US$",
-   "period": "Oct 2026",
-   "compare_value": 95.9832,
-   "compare_period": "Sep 2026",
-   "change": -0.734,
+   "period": "Nov 2026",
+   "compare_value": 95.2492,
+   "compare_period": "Oct 2026",
+   "change": -2.6793,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-11-30",
-     "label": "Nov 2021",
-     "short": "Nov 21",
-     "value": 75.0885
-    },
     {
      "date": "2021-12-31",
      "label": "Dec 2021",
@@ -21696,10 +21683,16 @@
      "label": "Oct 2026",
      "short": "Oct 26",
      "value": 95.2492
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 2026",
+     "short": "Nov 26",
+     "value": 92.5699
     }
    ],
    "note": "RBI reference rate at month end.",
-   "updated_at": null
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "3-month forward premium on US$",
@@ -21709,22 +21702,16 @@
    "change_unit": "pts",
    "id": "fwd_premia_3m",
    "mode": "rbi",
-   "value": 4.7177,
+   "value": 5.4109,
    "unit": "% a year",
-   "period": "Week to 6 Nov 2026",
-   "compare_value": 5.3504,
-   "compare_period": "Week to 30 Oct 2026",
-   "change": -0.6327,
+   "period": "Week to 11 Dec 2026",
+   "compare_value": 5.8751,
+   "compare_period": "Week to 4 Dec 2026",
+   "change": -0.4642,
    "source": "RBI Database on Indian Economy (DBIE), Macro-economic Indicators",
    "source_url": "https://data.rbi.org.in",
    "released": null,
    "history": [
-    {
-     "date": "2021-12-31",
-     "label": "Dec 2021",
-     "short": "Dec 21",
-     "value": 4.1452
-    },
     {
      "date": "2022-01-28",
      "label": "Jan 2022",
@@ -22074,13 +22061,19 @@
      "value": 5.3504
     },
     {
-     "date": "2026-11-06",
-     "label": "Week to 6 Nov 2026",
+     "date": "2026-11-27",
+     "label": "Nov 2026",
      "short": "Nov 26",
-     "value": 4.7177
+     "value": 6.2728
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Week to 11 Dec 2026",
+     "short": "Dec 26",
+     "value": 5.4109
     }
    ],
-   "updated_at": "2026-11-20T19:10:30+00:00"
+   "updated_at": "2026-12-22T07:28:12+00:00"
   },
   {
    "label": "External debt, gross",
