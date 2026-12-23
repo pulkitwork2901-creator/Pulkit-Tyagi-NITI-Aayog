@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:34:23+00:00",
+ "generated_at": "2026-12-23T19:15:06+00:00",
  "forecasts": [
   {
    "id": "credit_nonfood",
@@ -6900,7 +6900,7 @@
     },
     {
      "m": "2026-12",
-     "x": 47.7,
+     "x": 47.65,
      "y": null
     }
    ],
@@ -14012,7 +14012,7 @@
    ]
   },
   "source": "MoSPI CPI API (api.mospi.gov.in), All India combined",
-  "fetched_at": "2026-12-22T19:34:00+00:00"
+  "fetched_at": "2026-12-23T19:14:47+00:00"
  },
  "forecast_record": {
   "entries": [
@@ -16239,7 +16239,7 @@
    "measure": "growth",
    "unit": "% on a year",
    "decimals": 1,
-   "value": 47.701,
+   "value": 47.653,
    "period": "Dec 2026 (to date)",
    "since": "Apr 2021",
    "n": 44,
@@ -16290,7 +16290,7 @@
     66.772,
     84.25,
     45.047,
-    47.701
+    47.653
    ]
   },
   {
