@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-27T18:12:41+00:00",
+ "generated_at": "2026-12-29T20:18:58+00:00",
  "status": {
   "wgi": {
    "state": "ok",
-   "checked_at": "2026-12-27T18:12:41+00:00"
+   "checked_at": "2026-12-29T20:18:58+00:00"
   },
   "ibbi": {
    "state": "ok",
-   "checked_at": "2026-12-27T18:12:41+00:00"
+   "checked_at": "2026-12-29T20:18:58+00:00"
   },
   "njdg": {
    "state": "ok",
-   "checked_at": "2026-12-27T18:12:41+00:00"
+   "checked_at": "2026-12-29T20:18:58+00:00"
   },
   "grievances": {
    "state": "ok",
-   "checked_at": "2026-12-27T18:12:41+00:00"
+   "checked_at": "2026-12-29T20:18:58+00:00"
   },
   "msme": {
    "state": "ok",
-   "checked_at": "2026-12-27T18:12:41+00:00"
+   "checked_at": "2026-12-29T20:18:58+00:00"
   },
   "consultations": {
    "state": "ok",
-   "checked_at": "2026-12-27T18:12:41+00:00"
+   "checked_at": "2026-12-29T20:18:58+00:00"
   }
  },
  "wgi": {
@@ -1781,86 +1781,86 @@
  },
  "njdg": {
   "source": "National Judicial Data Grid (eCommittee, Supreme Court of India)",
-  "read_at": "2026-12-27T18:12:50+00:00",
+  "read_at": "2026-12-29T20:19:07+00:00",
   "levels": {
    "district": {
-    "civil": 11287355,
-    "criminal": 42242305,
-    "total": 53529660,
+    "civil": 11292914,
+    "criminal": 42278068,
+    "total": 53570982,
     "ages": [
      {
       "band": "Under 1 year",
-      "civil": 5021172,
-      "criminal": 18742074,
-      "total": 23763246
+      "civil": 5029496,
+      "criminal": 18785281,
+      "total": 23814777
      },
      {
       "band": "1 to 3 years",
-      "civil": 2563596,
-      "criminal": 8257581,
-      "total": 10821177
+      "civil": 2562682,
+      "criminal": 8254277,
+      "total": 10816959
      },
      {
       "band": "3 to 5 years",
-      "civil": 1411982,
-      "criminal": 4976240,
-      "total": 6388222
+      "civil": 1411438,
+      "criminal": 4974517,
+      "total": 6385955
      },
      {
       "band": "5 to 10 years",
-      "civil": 1502093,
-      "criminal": 6438950,
-      "total": 7941043
+      "civil": 1501006,
+      "criminal": 6436991,
+      "total": 7937997
      },
      {
       "band": "Over 10 years",
-      "civil": 788890,
-      "criminal": 3830347,
-      "total": 4619237
+      "civil": 788667,
+      "criminal": 3829887,
+      "total": 4618554
      }
     ],
-    "instituted_last_month": 2188006,
-    "disposed_last_month": 1294866,
+    "instituted_last_month": 2189217,
+    "disposed_last_month": 1295556,
     "source_url": "https://njdg.ecourts.gov.in/njdg_v3/"
    },
    "high_courts": {
-    "civil": 4512283,
-    "criminal": 2003889,
-    "total": 6516172,
+    "civil": 4514601,
+    "criminal": 2006418,
+    "total": 6521019,
     "ages": [
      {
       "band": "Under 1 year",
-      "civil": 1388578,
-      "criminal": 664686,
-      "total": 2053255
+      "civil": 1391979,
+      "criminal": 667463,
+      "total": 2059442
      },
      {
       "band": "1 to 3 years",
-      "civil": 771238,
-      "criminal": 334134,
-      "total": 1105372
+      "civil": 771011,
+      "criminal": 334029,
+      "total": 1105040
      },
      {
       "band": "3 to 5 years",
-      "civil": 487373,
-      "criminal": 176002,
-      "total": 663375
+      "civil": 487159,
+      "criminal": 175959,
+      "total": 663118
      },
      {
       "band": "5 to 10 years",
-      "civil": 906469,
-      "criminal": 342282,
-      "total": 1248751
+      "civil": 906163,
+      "criminal": 342215,
+      "total": 1248378
      },
      {
       "band": "Over 10 years",
-      "civil": 958625,
-      "criminal": 486782,
-      "total": 1445407
+      "civil": 958289,
+      "criminal": 486752,
+      "total": 1445041
      }
     ],
-    "instituted_last_month": 191641,
-    "disposed_last_month": 172928,
+    "instituted_last_month": 191640,
+    "disposed_last_month": 172995,
     "source_url": "https://njdg.ecourts.gov.in/hcnjdg_v2/"
    }
   },
@@ -2075,6 +2075,11 @@
      "date": "2026-12-27",
      "total": 53529660,
      "over_10_years": 4619237
+    },
+    {
+     "date": "2026-12-29",
+     "total": 53570982,
+     "over_10_years": 4618554
     }
    ],
    "high_courts": [
@@ -2287,13 +2292,18 @@
      "date": "2026-12-27",
      "total": 6516172,
      "over_10_years": 1445407
+    },
+    {
+     "date": "2026-12-29",
+     "total": 6521019,
+     "over_10_years": 1445041
     }
    ]
   }
  },
  "grievances": {
   "from": "2026-01-01",
-  "to": "2026-12-26",
+  "to": "2026-12-29",
   "pending_bands": [
    "0 to 60 days",
    "60 to 180 days",
@@ -2302,24 +2312,24 @@
   ],
   "central": {
    "total": {
-    "received": 2402750,
-    "disposed": 2307444,
-    "pct_disposed": 96.03,
+    "received": 2419958,
+    "disposed": 2328235,
+    "pct_disposed": 96.21,
     "pending": [
-     84114,
-     10284,
-     908,
+     80388,
+     10399,
+     936,
      0
     ]
    },
    "orgs": [
     {
      "name": "Administrative Reforms and Public Grievances - PG Division",
-     "received": 10893,
-     "disposed": 10765,
-     "pct_disposed": 98.82,
+     "received": 10924,
+     "disposed": 10851,
+     "pct_disposed": 99.33,
      "pending": [
-      122,
+      67,
       6,
       0,
       0
@@ -2327,11 +2337,11 @@
     },
     {
      "name": "Ayush",
-     "received": 3950,
-     "disposed": 3876,
-     "pct_disposed": 98.13,
+     "received": 3977,
+     "disposed": 3920,
+     "pct_disposed": 98.57,
      "pending": [
-      74,
+      57,
       0,
       0,
       0
@@ -2339,11 +2349,11 @@
     },
     {
      "name": "O/o the Comptroller & Auditor General of India",
-     "received": 2380,
-     "disposed": 2250,
-     "pct_disposed": 94.54,
+     "received": 2393,
+     "disposed": 2273,
+     "pct_disposed": 94.99,
      "pending": [
-      113,
+      103,
       13,
       4,
       0
@@ -2351,23 +2361,23 @@
     },
     {
      "name": "Central Board of Direct Taxes (Income Tax)",
-     "received": 73975,
-     "disposed": 69384,
-     "pct_disposed": 93.79,
+     "received": 74491,
+     "disposed": 70000,
+     "pct_disposed": 93.97,
      "pending": [
-      3934,
-      508,
-      149,
+      3843,
+      496,
+      152,
       0
      ]
     },
     {
      "name": "Central Board of Excise and Customs",
-     "received": 16751,
-     "disposed": 16358,
-     "pct_disposed": 97.65,
+     "received": 16890,
+     "disposed": 16568,
+     "pct_disposed": 98.09,
      "pending": [
-      393,
+      322,
       0,
       0,
       0
@@ -2375,11 +2385,11 @@
     },
     {
      "name": "Atomic Energy",
-     "received": 1985,
-     "disposed": 1917,
-     "pct_disposed": 96.57,
+     "received": 1996,
+     "disposed": 1922,
+     "pct_disposed": 96.29,
      "pending": [
-      68,
+      74,
       0,
       0,
       0
@@ -2387,11 +2397,11 @@
     },
     {
      "name": "Bio Technology",
-     "received": 350,
-     "disposed": 338,
-     "pct_disposed": 96.57,
+     "received": 355,
+     "disposed": 342,
+     "pct_disposed": 96.34,
      "pending": [
-      12,
+      13,
       0,
       0,
       0
@@ -2399,11 +2409,11 @@
     },
     {
      "name": "Culture",
-     "received": 4898,
-     "disposed": 4665,
-     "pct_disposed": 95.24,
+     "received": 4931,
+     "disposed": 4692,
+     "pct_disposed": 95.15,
      "pending": [
-      231,
+      237,
       2,
       0,
       0
@@ -2411,11 +2421,11 @@
     },
     {
      "name": "Corporate Affairs",
-     "received": 16329,
-     "disposed": 15835,
-     "pct_disposed": 96.97,
+     "received": 16396,
+     "disposed": 15964,
+     "pct_disposed": 97.37,
      "pending": [
-      488,
+      426,
       6,
       0,
       0
@@ -2423,35 +2433,35 @@
     },
     {
      "name": "Ex Servicemen Welfare",
-     "received": 18460,
-     "disposed": 17416,
-     "pct_disposed": 94.34,
+     "received": 18593,
+     "disposed": 17548,
+     "pct_disposed": 94.38,
      "pending": [
-      927,
-      115,
+      931,
+      112,
       2,
       0
      ]
     },
     {
      "name": "Defence Production",
-     "received": 2753,
-     "disposed": 2611,
-     "pct_disposed": 94.84,
+     "received": 2775,
+     "disposed": 2623,
+     "pct_disposed": 94.52,
      "pending": [
-      140,
-      2,
+      149,
+      3,
       0,
       0
      ]
     },
     {
      "name": "Defence Research and Development",
-     "received": 1224,
-     "disposed": 1120,
-     "pct_disposed": 91.5,
+     "received": 1234,
+     "disposed": 1143,
+     "pct_disposed": 92.63,
      "pending": [
-      97,
+      84,
       7,
       0,
       0
@@ -2459,59 +2469,59 @@
     },
     {
      "name": "Financial Services (Banking Division)",
-     "received": 333077,
-     "disposed": 325286,
-     "pct_disposed": 97.66,
+     "received": 335671,
+     "disposed": 328504,
+     "pct_disposed": 97.86,
      "pending": [
-      7766,
-      17,
+      7141,
+      18,
       8,
       0
      ]
     },
     {
      "name": "Financial Services (Insurance Division)",
-     "received": 41255,
-     "disposed": 40300,
-     "pct_disposed": 97.69,
+     "received": 41597,
+     "disposed": 40796,
+     "pct_disposed": 98.07,
      "pending": [
-      954,
-      0,
+      798,
       1,
+      2,
       0
      ]
     },
     {
      "name": "Financial Services (Pension Reforms)",
-     "received": 4949,
-     "disposed": 4888,
-     "pct_disposed": 98.77,
+     "received": 4978,
+     "disposed": 4925,
+     "pct_disposed": 98.94,
      "pending": [
-      60,
-      1,
+      51,
+      2,
       0,
       0
      ]
     },
     {
      "name": "Justice",
-     "received": 14472,
-     "disposed": 13845,
+     "received": 14548,
+     "disposed": 13918,
      "pct_disposed": 95.67,
      "pending": [
-      607,
-      14,
+      612,
+      12,
       6,
       0
      ]
     },
     {
      "name": "Fisheries",
-     "received": 712,
-     "disposed": 687,
-     "pct_disposed": 96.49,
+     "received": 719,
+     "disposed": 701,
+     "pct_disposed": 97.5,
      "pending": [
-      25,
+      18,
       0,
       0,
       0
@@ -2519,11 +2529,11 @@
     },
     {
      "name": "Heavy Industry",
-     "received": 2424,
-     "disposed": 2404,
-     "pct_disposed": 99.17,
+     "received": 2434,
+     "disposed": 2421,
+     "pct_disposed": 99.47,
      "pending": [
-      20,
+      13,
       0,
       0,
       0
@@ -2531,23 +2541,23 @@
     },
     {
      "name": "Health & Family Welfare",
-     "received": 74337,
-     "disposed": 72679,
-     "pct_disposed": 97.77,
+     "received": 74713,
+     "disposed": 73300,
+     "pct_disposed": 98.11,
      "pending": [
-      1597,
+      1351,
       43,
-      18,
+      19,
       0
      ]
     },
     {
      "name": "Health Research",
-     "received": 1573,
-     "disposed": 1549,
-     "pct_disposed": 98.47,
+     "received": 1579,
+     "disposed": 1565,
+     "pct_disposed": 99.11,
      "pending": [
-      24,
+      14,
       0,
       0,
       0
@@ -2555,35 +2565,35 @@
     },
     {
      "name": "Legal Affairs",
-     "received": 5908,
-     "disposed": 5813,
-     "pct_disposed": 98.39,
+     "received": 5939,
+     "disposed": 5873,
+     "pct_disposed": 98.89,
      "pending": [
-      89,
+      61,
       5,
-      1,
+      0,
       0
      ]
     },
     {
      "name": "Military Affairs",
-     "received": 31790,
-     "disposed": 30345,
-     "pct_disposed": 95.45,
+     "received": 32083,
+     "disposed": 30535,
+     "pct_disposed": 95.18,
      "pending": [
-      1298,
-      144,
+      1382,
+      163,
       3,
       0
      ]
     },
     {
      "name": "Agriculture and Farmers Welfare",
-     "received": 41897,
-     "disposed": 40811,
-     "pct_disposed": 97.41,
+     "received": 42299,
+     "disposed": 41372,
+     "pct_disposed": 97.81,
      "pending": [
-      1086,
+      927,
       0,
       0,
       0
@@ -2591,11 +2601,11 @@
     },
     {
      "name": "Animal Husbandry, Dairying",
-     "received": 3657,
-     "disposed": 3531,
+     "received": 3678,
+     "disposed": 3551,
      "pct_disposed": 96.55,
      "pending": [
-      120,
+      121,
       6,
       0,
       0
@@ -2603,35 +2613,35 @@
     },
     {
      "name": "Agriculture Research and Education",
-     "received": 1979,
-     "disposed": 1859,
-     "pct_disposed": 93.94,
+     "received": 1992,
+     "disposed": 1874,
+     "pct_disposed": 94.08,
      "pending": [
-      106,
-      14,
+      99,
+      19,
       0,
       0
      ]
     },
     {
      "name": "Capital Development",
-     "received": 1227,
-     "disposed": 850,
-     "pct_disposed": 69.27,
+     "received": 1330,
+     "disposed": 915,
+     "pct_disposed": 68.8,
      "pending": [
-      377,
-      0,
+      414,
+      1,
       0,
       0
      ]
     },
     {
      "name": "Consumer Affairs",
-     "received": 40000,
-     "disposed": 39449,
-     "pct_disposed": 98.62,
+     "received": 40219,
+     "disposed": 39639,
+     "pct_disposed": 98.56,
      "pending": [
-      547,
+      576,
       4,
       0,
       0
@@ -2639,11 +2649,11 @@
     },
     {
      "name": "Earth Sciences",
-     "received": 389,
-     "disposed": 366,
-     "pct_disposed": 94.09,
+     "received": 390,
+     "disposed": 371,
+     "pct_disposed": 95.13,
      "pending": [
-      23,
+      19,
       0,
       0,
       0
@@ -2651,11 +2661,11 @@
     },
     {
      "name": "Commerce",
-     "received": 5112,
-     "disposed": 4929,
-     "pct_disposed": 96.42,
+     "received": 5144,
+     "disposed": 4971,
+     "pct_disposed": 96.64,
      "pending": [
-      182,
+      172,
       1,
       0,
       0
@@ -2663,11 +2673,11 @@
     },
     {
      "name": "Chemicals and Petrochemicals",
-     "received": 1185,
-     "disposed": 1174,
-     "pct_disposed": 99.07,
+     "received": 1189,
+     "disposed": 1185,
+     "pct_disposed": 99.66,
      "pending": [
-      11,
+      4,
       0,
       0,
       0
@@ -2675,11 +2685,11 @@
     },
     {
      "name": "Empowerment of Persons with Disabilities",
-     "received": 6791,
-     "disposed": 6582,
-     "pct_disposed": 96.92,
+     "received": 6837,
+     "disposed": 6680,
+     "pct_disposed": 97.7,
      "pending": [
-      209,
+      157,
       0,
       0,
       0
@@ -2687,11 +2697,11 @@
     },
     {
      "name": "Investment & Public Asset Management",
-     "received": 885,
-     "disposed": 868,
-     "pct_disposed": 98.08,
+     "received": 889,
+     "disposed": 882,
+     "pct_disposed": 99.21,
      "pending": [
-      17,
+      7,
       0,
       0,
       0
@@ -2699,11 +2709,11 @@
     },
     {
      "name": "Drinking Water and Sanitation",
-     "received": 13748,
-     "disposed": 13159,
-     "pct_disposed": 95.72,
+     "received": 13799,
+     "disposed": 13195,
+     "pct_disposed": 95.62,
      "pending": [
-      541,
+      556,
       33,
       15,
       0
@@ -2711,47 +2721,47 @@
     },
     {
      "name": "Economic Affairs",
-     "received": 4039,
-     "disposed": 3770,
-     "pct_disposed": 93.34,
+     "received": 4063,
+     "disposed": 3829,
+     "pct_disposed": 94.24,
      "pending": [
-      226,
-      37,
-      6,
+      188,
+      42,
+      4,
       0
      ]
     },
     {
      "name": "Expenditure",
-     "received": 2910,
-     "disposed": 2834,
-     "pct_disposed": 97.39,
+     "received": 2945,
+     "disposed": 2857,
+     "pct_disposed": 97.01,
      "pending": [
-      74,
-      1,
-      1,
+      86,
+      2,
+      0,
       0
      ]
     },
     {
      "name": "Food and Public Distribution",
-     "received": 22651,
-     "disposed": 21374,
-     "pct_disposed": 94.36,
+     "received": 22785,
+     "disposed": 21509,
+     "pct_disposed": 94.4,
      "pending": [
-      1069,
-      185,
-      23,
+      1065,
+      187,
+      24,
       0
      ]
     },
     {
      "name": "Food Processing Industries",
-     "received": 753,
-     "disposed": 729,
-     "pct_disposed": 96.81,
+     "received": 758,
+     "disposed": 743,
+     "pct_disposed": 98.02,
      "pending": [
-      24,
+      15,
       0,
       0,
       0
@@ -2759,9 +2769,9 @@
     },
     {
      "name": "Fertilizers",
-     "received": 1069,
-     "disposed": 1035,
-     "pct_disposed": 96.82,
+     "received": 1075,
+     "disposed": 1041,
+     "pct_disposed": 96.84,
      "pending": [
       34,
       0,
@@ -2771,23 +2781,23 @@
     },
     {
      "name": "Promotion of Industry and Internal Trade",
-     "received": 3687,
-     "disposed": 3377,
-     "pct_disposed": 91.59,
+     "received": 3724,
+     "disposed": 3422,
+     "pct_disposed": 91.89,
      "pending": [
-      306,
-      4,
+      297,
+      5,
       0,
       0
      ]
     },
     {
      "name": "Land Resources",
-     "received": 8711,
-     "disposed": 8587,
-     "pct_disposed": 98.58,
+     "received": 8756,
+     "disposed": 8617,
+     "pct_disposed": 98.41,
      "pending": [
-      124,
+      139,
       0,
       0,
       0
@@ -2795,11 +2805,11 @@
     },
     {
      "name": "Development of North Eastern Region",
-     "received": 222,
-     "disposed": 220,
-     "pct_disposed": 99.1,
+     "received": 224,
+     "disposed": 224,
+     "pct_disposed": 100.0,
      "pending": [
-      2,
+      0,
       0,
       0,
       0
@@ -2807,23 +2817,23 @@
     },
     {
      "name": "Personnel and Training",
-     "received": 28246,
-     "disposed": 27344,
-     "pct_disposed": 96.81,
+     "received": 28390,
+     "disposed": 27416,
+     "pct_disposed": 96.57,
      "pending": [
-      867,
-      34,
-      1,
+      941,
+      31,
+      2,
       0
      ]
     },
     {
      "name": "Rural Development",
-     "received": 78213,
-     "disposed": 77124,
-     "pct_disposed": 98.61,
+     "received": 78438,
+     "disposed": 77538,
+     "pct_disposed": 98.85,
      "pending": [
-      1082,
+      893,
       7,
       0,
       0
@@ -2831,23 +2841,23 @@
     },
     {
      "name": "Revenue",
-     "received": 18080,
-     "disposed": 17745,
-     "pct_disposed": 98.15,
+     "received": 18198,
+     "disposed": 17881,
+     "pct_disposed": 98.26,
      "pending": [
-      317,
+      297,
       15,
-      3,
+      5,
       0
      ]
     },
     {
      "name": "Science and Technology",
-     "received": 1993,
-     "disposed": 1914,
-     "pct_disposed": 96.04,
+     "received": 2001,
+     "disposed": 1927,
+     "pct_disposed": 96.3,
      "pending": [
-      79,
+      74,
       0,
       0,
       0
@@ -2855,11 +2865,11 @@
     },
     {
      "name": "School Education and Literacy",
-     "received": 30877,
-     "disposed": 29295,
-     "pct_disposed": 94.88,
+     "received": 31079,
+     "disposed": 29570,
+     "pct_disposed": 95.14,
      "pending": [
-      1574,
+      1501,
       8,
       0,
       0
@@ -2867,11 +2877,11 @@
     },
     {
      "name": "Scientific & Industrial Research",
-     "received": 1191,
-     "disposed": 1156,
-     "pct_disposed": 97.06,
+     "received": 1193,
+     "disposed": 1172,
+     "pct_disposed": 98.24,
      "pending": [
-      35,
+      21,
       0,
       0,
       0
@@ -2879,59 +2889,59 @@
     },
     {
      "name": "Skill Development and Entrepreneurship",
-     "received": 7992,
-     "disposed": 7698,
-     "pct_disposed": 96.32,
+     "received": 8034,
+     "disposed": 7729,
+     "pct_disposed": 96.2,
      "pending": [
-      267,
-      25,
-      2,
+      273,
+      29,
+      3,
       0
      ]
     },
     {
      "name": "Telecommunications",
-     "received": 103458,
-     "disposed": 100907,
-     "pct_disposed": 97.53,
+     "received": 104082,
+     "disposed": 102188,
+     "pct_disposed": 98.18,
      "pending": [
-      2549,
-      2,
+      1893,
+      1,
       0,
       0
      ]
     },
     {
      "name": "Urban Development",
-     "received": 37678,
-     "disposed": 37013,
-     "pct_disposed": 98.24,
+     "received": 37850,
+     "disposed": 37422,
+     "pct_disposed": 98.87,
      "pending": [
-      656,
+      418,
       6,
-      3,
+      4,
       0
      ]
     },
     {
      "name": "Women and Child Development",
-     "received": 13710,
-     "disposed": 13363,
-     "pct_disposed": 97.47,
+     "received": 13789,
+     "disposed": 13491,
+     "pct_disposed": 97.84,
      "pending": [
-      339,
-      8,
+      297,
+      1,
       0,
       0
      ]
     },
     {
      "name": "Pharmaceutical",
-     "received": 1758,
-     "disposed": 1661,
-     "pct_disposed": 94.48,
+     "received": 1776,
+     "disposed": 1670,
+     "pct_disposed": 94.03,
      "pending": [
-      96,
+      105,
       1,
       0,
       0
@@ -2939,381 +2949,9 @@
     },
     {
      "name": "NITI Aayog",
-     "received": 4788,
-     "disposed": 4734,
-     "pct_disposed": 98.87,
-     "pending": [
-      54,
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Posts",
-     "received": 84509,
-     "disposed": 83154,
-     "pct_disposed": 98.4,
-     "pending": [
-      1350,
-      3,
-      2,
-      0
-     ]
-    },
-    {
-     "name": "Public Enterprises",
-     "received": 929,
-     "disposed": 726,
-     "pct_disposed": 78.15,
-     "pending": [
-      126,
-      71,
-      6,
-      0
-     ]
-    },
-    {
-     "name": "Higher Education",
-     "received": 44608,
-     "disposed": 42567,
-     "pct_disposed": 95.42,
-     "pending": [
-      1897,
-      130,
-      14,
-      0
-     ]
-    },
-    {
-     "name": "Space",
-     "received": 887,
-     "disposed": 830,
-     "pct_disposed": 93.57,
-     "pending": [
-      54,
-      3,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Sports",
-     "received": 2502,
-     "disposed": 2398,
-     "pct_disposed": 95.84,
-     "pending": [
-      104,
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Tourism",
-     "received": 3982,
-     "disposed": 3861,
-     "pct_disposed": 96.96,
-     "pending": [
-      121,
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Defence Finance",
-     "received": 66506,
-     "disposed": 61318,
-     "pct_disposed": 92.2,
-     "pending": [
-      4502,
-      669,
-      17,
-      0
-     ]
-    },
-    {
-     "name": "Official Language",
-     "received": 324,
-     "disposed": 309,
-     "pct_disposed": 95.37,
-     "pending": [
-      15,
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Legislative Department",
-     "received": 2166,
-     "disposed": 2093,
-     "pct_disposed": 96.63,
-     "pending": [
-      73,
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Coal",
-     "received": 6618,
-     "disposed": 6428,
-     "pct_disposed": 97.13,
-     "pending": [
-      190,
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "External Affairs",
-     "received": 27184,
-     "disposed": 26025,
-     "pct_disposed": 95.74,
-     "pending": [
-      1133,
-      21,
-      5,
-      0
-     ]
-    },
-    {
-     "name": "Home Affairs",
-     "received": 104203,
-     "disposed": 101181,
-     "pct_disposed": 97.1,
-     "pending": [
-      2953,
-      47,
-      22,
-      0
-     ]
-    },
-    {
-     "name": "Electronics & Information Technology",
-     "received": 22127,
-     "disposed": 21101,
-     "pct_disposed": 95.36,
-     "pending": [
-      1017,
-      8,
-      1,
-      0
-     ]
-    },
-    {
-     "name": "Parliamentary Affairs",
-     "received": 2197,
-     "disposed": 2179,
-     "pct_disposed": 99.18,
-     "pending": [
-      18,
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Water Resources, River Development & Ganga Rejuvenuation,",
-     "received": 5099,
-     "disposed": 4908,
-     "pct_disposed": 96.25,
-     "pending": [
-      191,
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Mines",
-     "received": 2255,
-     "disposed": 2158,
-     "pct_disposed": 95.7,
-     "pending": [
-      94,
-      3,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Micro Small and Medium Enterprises",
-     "received": 33605,
-     "disposed": 32154,
-     "pct_disposed": 95.68,
-     "pending": [
-      1365,
-      79,
-      7,
-      0
-     ]
-    },
-    {
-     "name": "Civil Aviation",
-     "received": 11373,
-     "disposed": 9517,
-     "pct_disposed": 83.68,
-     "pending": [
-      1845,
-      11,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Cooperation",
-     "received": 12920,
-     "disposed": 12443,
-     "pct_disposed": 96.31,
-     "pending": [
-      421,
-      54,
-      2,
-      0
-     ]
-    },
-    {
-     "name": "Defence",
-     "received": 26674,
-     "disposed": 26154,
-     "pct_disposed": 98.05,
-     "pending": [
-      519,
-      1,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Environment, Forest and Climate Change",
-     "received": 12202,
-     "disposed": 11814,
-     "pct_disposed": 96.82,
-     "pending": [
-      386,
-      2,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Information and Broadcasting",
-     "received": 6406,
-     "disposed": 6247,
-     "pct_disposed": 97.52,
-     "pending": [
-      159,
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Labour and Employment",
-     "received": 377402,
-     "disposed": 358554,
-     "pct_disposed": 95.01,
-     "pending": [
-      17515,
-      1247,
-      86,
-      0
-     ]
-    },
-    {
-     "name": "Minority Affairs",
-     "received": 2350,
-     "disposed": 2278,
-     "pct_disposed": 96.94,
-     "pending": [
-      67,
-      5,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "New and Renewable Energy",
-     "received": 4621,
-     "disposed": 4253,
-     "pct_disposed": 92.04,
-     "pending": [
-      360,
-      8,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Panchayati Raj",
-     "received": 25410,
-     "disposed": 23317,
-     "pct_disposed": 91.76,
-     "pending": [
-      1338,
-      585,
-      170,
-      0
-     ]
-    },
-    {
-     "name": "Railways, ( Railway Board)",
-     "received": 107068,
-     "disposed": 102085,
-     "pct_disposed": 95.35,
-     "pending": [
-      4642,
-      277,
-      64,
-      0
-     ]
-    },
-    {
-     "name": "Road Transport and Highways",
-     "received": 65060,
-     "disposed": 62852,
-     "pct_disposed": 96.61,
-     "pending": [
-      2133,
-      66,
-      9,
-      0
-     ]
-    },
-    {
-     "name": "Social Justice and Empowerment",
-     "received": 16902,
-     "disposed": 15989,
-     "pct_disposed": 94.6,
-     "pending": [
-      899,
-      14,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Statistics and Programme Implementation",
-     "received": 679,
-     "disposed": 644,
-     "pct_disposed": 94.85,
-     "pending": [
-      35,
-      0,
-      0,
-      0
-     ]
-    },
-    {
-     "name": "Steel",
-     "received": 2066,
-     "disposed": 2046,
-     "pct_disposed": 99.03,
+     "received": 4811,
+     "disposed": 4791,
+     "pct_disposed": 99.58,
      "pending": [
       20,
       0,
@@ -3322,10 +2960,370 @@
      ]
     },
     {
-     "name": "Youth Affairs",
-     "received": 1348,
-     "disposed": 1318,
-     "pct_disposed": 97.77,
+     "name": "Posts",
+     "received": 85280,
+     "disposed": 84159,
+     "pct_disposed": 98.69,
+     "pending": [
+      1116,
+      2,
+      3,
+      0
+     ]
+    },
+    {
+     "name": "Public Enterprises",
+     "received": 933,
+     "disposed": 726,
+     "pct_disposed": 77.81,
+     "pending": [
+      126,
+      75,
+      6,
+      0
+     ]
+    },
+    {
+     "name": "Higher Education",
+     "received": 44878,
+     "disposed": 42929,
+     "pct_disposed": 95.66,
+     "pending": [
+      1792,
+      140,
+      17,
+      0
+     ]
+    },
+    {
+     "name": "Space",
+     "received": 897,
+     "disposed": 836,
+     "pct_disposed": 93.2,
+     "pending": [
+      58,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Sports",
+     "received": 2519,
+     "disposed": 2425,
+     "pct_disposed": 96.27,
+     "pending": [
+      94,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Tourism",
+     "received": 4016,
+     "disposed": 3903,
+     "pct_disposed": 97.19,
+     "pending": [
+      113,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Defence Finance",
+     "received": 66929,
+     "disposed": 61789,
+     "pct_disposed": 92.32,
+     "pending": [
+      4456,
+      668,
+      16,
+      0
+     ]
+    },
+    {
+     "name": "Official Language",
+     "received": 326,
+     "disposed": 313,
+     "pct_disposed": 96.01,
+     "pending": [
+      13,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Legislative Department",
+     "received": 2174,
+     "disposed": 2102,
+     "pct_disposed": 96.69,
+     "pending": [
+      72,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Coal",
+     "received": 6661,
+     "disposed": 6478,
+     "pct_disposed": 97.25,
+     "pending": [
+      183,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "External Affairs",
+     "received": 27414,
+     "disposed": 26314,
+     "pct_disposed": 95.99,
+     "pending": [
+      1073,
+      22,
+      5,
+      0
+     ]
+    },
+    {
+     "name": "Home Affairs",
+     "received": 105289,
+     "disposed": 102046,
+     "pct_disposed": 96.92,
+     "pending": [
+      3175,
+      43,
+      25,
+      0
+     ]
+    },
+    {
+     "name": "Electronics & Information Technology",
+     "received": 22327,
+     "disposed": 21305,
+     "pct_disposed": 95.42,
+     "pending": [
+      1012,
+      9,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Parliamentary Affairs",
+     "received": 2212,
+     "disposed": 2206,
+     "pct_disposed": 99.73,
+     "pending": [
+      6,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Water Resources, River Development & Ganga Rejuvenuation,",
+     "received": 5132,
+     "disposed": 4981,
+     "pct_disposed": 97.06,
+     "pending": [
+      151,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Mines",
+     "received": 2261,
+     "disposed": 2169,
+     "pct_disposed": 95.93,
+     "pending": [
+      89,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Micro Small and Medium Enterprises",
+     "received": 33755,
+     "disposed": 32342,
+     "pct_disposed": 95.81,
+     "pending": [
+      1319,
+      86,
+      8,
+      0
+     ]
+    },
+    {
+     "name": "Civil Aviation",
+     "received": 11527,
+     "disposed": 9605,
+     "pct_disposed": 83.33,
+     "pending": [
+      1909,
+      13,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Cooperation",
+     "received": 13167,
+     "disposed": 12556,
+     "pct_disposed": 95.36,
+     "pending": [
+      550,
+      60,
+      1,
+      0
+     ]
+    },
+    {
+     "name": "Defence",
+     "received": 26846,
+     "disposed": 26353,
+     "pct_disposed": 98.16,
+     "pending": [
+      491,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Environment, Forest and Climate Change",
+     "received": 12258,
+     "disposed": 11917,
+     "pct_disposed": 97.22,
+     "pending": [
+      339,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Information and Broadcasting",
+     "received": 6453,
+     "disposed": 6299,
+     "pct_disposed": 97.61,
+     "pending": [
+      154,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Labour and Employment",
+     "received": 380416,
+     "disposed": 361362,
+     "pct_disposed": 94.99,
+     "pending": [
+      17680,
+      1282,
+      92,
+      0
+     ]
+    },
+    {
+     "name": "Minority Affairs",
+     "received": 2366,
+     "disposed": 2297,
+     "pct_disposed": 97.08,
+     "pending": [
+      64,
+      5,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "New and Renewable Energy",
+     "received": 4658,
+     "disposed": 4315,
+     "pct_disposed": 92.64,
+     "pending": [
+      335,
+      8,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Panchayati Raj",
+     "received": 25517,
+     "disposed": 23543,
+     "pct_disposed": 92.26,
+     "pending": [
+      1209,
+      598,
+      167,
+      0
+     ]
+    },
+    {
+     "name": "Railways, ( Railway Board)",
+     "received": 107945,
+     "disposed": 103121,
+     "pct_disposed": 95.53,
+     "pending": [
+      4470,
+      288,
+      66,
+      0
+     ]
+    },
+    {
+     "name": "Road Transport and Highways",
+     "received": 65412,
+     "disposed": 63469,
+     "pct_disposed": 97.03,
+     "pending": [
+      1869,
+      62,
+      12,
+      0
+     ]
+    },
+    {
+     "name": "Social Justice and Empowerment",
+     "received": 16991,
+     "disposed": 16042,
+     "pct_disposed": 94.41,
+     "pending": [
+      933,
+      16,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Statistics and Programme Implementation",
+     "received": 687,
+     "disposed": 648,
+     "pct_disposed": 94.32,
+     "pending": [
+      39,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Steel",
+     "received": 2085,
+     "disposed": 2055,
+     "pct_disposed": 98.56,
      "pending": [
       30,
       0,
@@ -3334,24 +3332,36 @@
      ]
     },
     {
-     "name": "Petroleum and Natural Gas",
-     "received": 82945,
-     "disposed": 72662,
-     "pct_disposed": 87.6,
+     "name": "Youth Affairs",
+     "received": 1356,
+     "disposed": 1325,
+     "pct_disposed": 97.71,
      "pending": [
-      4340,
-      5686,
-      257,
+      31,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Petroleum and Natural Gas",
+     "received": 83369,
+     "disposed": 73280,
+     "pct_disposed": 87.9,
+     "pending": [
+      4119,
+      5706,
+      264,
       0
      ]
     },
     {
      "name": "Power",
-     "received": 15194,
-     "disposed": 14970,
-     "pct_disposed": 98.53,
+     "received": 15286,
+     "disposed": 15156,
+     "pct_disposed": 99.15,
      "pending": [
-      224,
+      130,
       0,
       0,
       0
@@ -3359,11 +3369,11 @@
     },
     {
      "name": "Shipping",
-     "received": 2210,
-     "disposed": 2154,
-     "pct_disposed": 97.47,
+     "received": 2222,
+     "disposed": 2178,
+     "pct_disposed": 98.02,
      "pending": [
-      56,
+      44,
       0,
       0,
       0
@@ -3371,11 +3381,11 @@
     },
     {
      "name": "Tribal Affairs",
-     "received": 3440,
-     "disposed": 3319,
-     "pct_disposed": 96.48,
+     "received": 3456,
+     "disposed": 3369,
+     "pct_disposed": 97.48,
      "pending": [
-      120,
+      86,
       1,
       0,
       0
@@ -3383,11 +3393,11 @@
     },
     {
      "name": "Textiles",
-     "received": 1100,
-     "disposed": 1081,
-     "pct_disposed": 98.27,
+     "received": 1106,
+     "disposed": 1086,
+     "pct_disposed": 98.19,
      "pending": [
-      19,
+      20,
       0,
       0,
       0
@@ -3395,12 +3405,12 @@
     },
     {
      "name": "Unique Identification Authority of India",
-     "received": 62338,
-     "disposed": 60568,
-     "pct_disposed": 97.16,
+     "received": 62879,
+     "disposed": 61180,
+     "pct_disposed": 97.3,
      "pending": [
-      1751,
-      19,
+      1682,
+      17,
       0,
       0
      ]
@@ -3409,241 +3419,241 @@
   },
   "states": {
    "total": {
-    "received": 1060790,
-    "disposed": 877678,
-    "pct_disposed": 82.74,
+    "received": 1068447,
+    "disposed": 884503,
+    "pct_disposed": 82.78,
     "pending": [
-     86865,
-     59882,
-     36365,
+     86456,
+     59841,
+     37647,
      0
     ]
    },
    "orgs": [
     {
      "name": "NCT of Delhi",
-     "received": 57476,
-     "disposed": 53327,
-     "pct_disposed": 92.78,
+     "received": 57880,
+     "disposed": 53627,
+     "pct_disposed": 92.65,
      "pending": [
-      2668,
-      843,
-      638,
+      2797,
+      809,
+      647,
       0
      ]
     },
     {
      "name": "Union Territory of Andaman & Nicobar",
-     "received": 1484,
-     "disposed": 1339,
-     "pct_disposed": 90.23,
+     "received": 1497,
+     "disposed": 1343,
+     "pct_disposed": 89.71,
      "pending": [
-      138,
-      6,
+      144,
+      9,
       1,
       0
      ]
     },
     {
      "name": "Andhra Pradesh",
-     "received": 22132,
-     "disposed": 16946,
-     "pct_disposed": 76.57,
+     "received": 22331,
+     "disposed": 17154,
+     "pct_disposed": 76.82,
      "pending": [
-      2300,
-      1802,
-      1084,
+      2295,
+      1760,
+      1122,
       0
      ]
     },
     {
      "name": "Arunachal Pradesh",
-     "received": 562,
-     "disposed": 287,
-     "pct_disposed": 51.07,
+     "received": 565,
+     "disposed": 288,
+     "pct_disposed": 50.97,
      "pending": [
-      65,
-      133,
+      64,
+      136,
       77,
       0
      ]
     },
     {
      "name": "Assam",
-     "received": 10181,
-     "disposed": 6146,
-     "pct_disposed": 60.37,
+     "received": 10259,
+     "disposed": 6166,
+     "pct_disposed": 60.1,
      "pending": [
-      1546,
-      1564,
-      925,
+      1520,
+      1607,
+      966,
       0
      ]
     },
     {
      "name": "Bihar",
-     "received": 50415,
-     "disposed": 38942,
-     "pct_disposed": 77.24,
+     "received": 50766,
+     "disposed": 39560,
+     "pct_disposed": 77.93,
      "pending": [
-      6452,
-      3497,
-      1524,
+      6210,
+      3452,
+      1544,
       0
      ]
     },
     {
      "name": "Union Territory of Chandigarh",
-     "received": 4063,
-     "disposed": 3830,
-     "pct_disposed": 94.27,
+     "received": 4079,
+     "disposed": 3841,
+     "pct_disposed": 94.17,
      "pending": [
-      181,
+      185,
       38,
-      14,
+      15,
       0
      ]
     },
     {
      "name": "Chattisgarh",
-     "received": 14998,
+     "received": 15073,
      "disposed": 6577,
-     "pct_disposed": 43.85,
+     "pct_disposed": 43.63,
      "pending": [
-      2235,
-      4198,
-      1988,
+      2168,
+      4237,
+      2091,
       0
      ]
     },
     {
      "name": "Union Territory of Dadra & Nagar Haveli",
-     "received": 240,
+     "received": 242,
      "disposed": 87,
-     "pct_disposed": 36.25,
+     "pct_disposed": 35.95,
      "pending": [
       42,
-      63,
+      65,
       48,
       0
      ]
     },
     {
      "name": "Union Territory of Daman & Diu",
-     "received": 368,
+     "received": 371,
      "disposed": 175,
-     "pct_disposed": 47.55,
+     "pct_disposed": 47.17,
      "pending": [
       40,
-      79,
-      74,
+      78,
+      78,
       0
      ]
     },
     {
      "name": "Gujarat",
-     "received": 70190,
-     "disposed": 63732,
-     "pct_disposed": 90.8,
+     "received": 70758,
+     "disposed": 64163,
+     "pct_disposed": 90.68,
      "pending": [
-      5437,
-      811,
-      210,
+      5549,
+      824,
+      222,
       0
      ]
     },
     {
      "name": "Goa",
-     "received": 1762,
-     "disposed": 1204,
-     "pct_disposed": 68.33,
+     "received": 1773,
+     "disposed": 1210,
+     "pct_disposed": 68.25,
      "pending": [
       198,
-      182,
-      178,
+      185,
+      180,
       0
      ]
     },
     {
      "name": "Himachal Pradesh",
-     "received": 4836,
-     "disposed": 1423,
+     "received": 4882,
+     "disposed": 1437,
      "pct_disposed": 29.43,
      "pending": [
-      673,
-      1304,
-      1436,
+      679,
+      1279,
+      1487,
       0
      ]
     },
     {
      "name": "Haryana",
-     "received": 61940,
-     "disposed": 49411,
-     "pct_disposed": 79.77,
+     "received": 62366,
+     "disposed": 49664,
+     "pct_disposed": 79.63,
      "pending": [
-      6311,
-      4212,
-      2006,
+      6352,
+      4269,
+      2081,
       0
      ]
     },
     {
      "name": "Jharkhand",
-     "received": 23931,
-     "disposed": 20716,
-     "pct_disposed": 86.57,
+     "received": 24147,
+     "disposed": 20804,
+     "pct_disposed": 86.16,
      "pending": [
-      2107,
-      858,
-      250,
+      2198,
+      877,
+      268,
       0
      ]
     },
     {
      "name": "Union Territory of Jammu and Kashmir",
-     "received": 10542,
-     "disposed": 6211,
-     "pct_disposed": 58.92,
+     "received": 10598,
+     "disposed": 6253,
+     "pct_disposed": 59.0,
      "pending": [
-      995,
-      1463,
-      1873,
+      986,
+      1453,
+      1906,
       0
      ]
     },
     {
      "name": "Kerala",
-     "received": 8492,
-     "disposed": 7165,
-     "pct_disposed": 84.37,
+     "received": 8549,
+     "disposed": 7241,
+     "pct_disposed": 84.7,
      "pending": [
-      647,
+      625,
       440,
-      240,
+      243,
       0
      ]
     },
     {
      "name": "Karnataka",
-     "received": 38981,
-     "disposed": 31608,
-     "pct_disposed": 81.09,
+     "received": 39167,
+     "disposed": 31812,
+     "pct_disposed": 81.22,
      "pending": [
-      2722,
-      3134,
-      1517,
+      2575,
+      3213,
+      1567,
       0
      ]
     },
     {
      "name": "Union Territory of Lakshadweep",
-     "received": 134,
+     "received": 135,
      "disposed": 97,
-     "pct_disposed": 72.39,
+     "pct_disposed": 71.85,
      "pending": [
       26,
-      5,
+      6,
       6,
       0
      ]
@@ -3655,66 +3665,66 @@
      "pct_disposed": 20.55,
      "pending": [
       11,
-      48,
-      57,
+      47,
+      58,
       0
      ]
     },
     {
      "name": "Meghalaya",
-     "received": 313,
+     "received": 314,
      "disposed": 142,
-     "pct_disposed": 45.37,
+     "pct_disposed": 45.22,
      "pending": [
-      38,
-      67,
-      66,
+      35,
+      68,
+      69,
       0
      ]
     },
     {
      "name": "Maharashtra",
-     "received": 61803,
-     "disposed": 36368,
-     "pct_disposed": 58.85,
+     "received": 62201,
+     "disposed": 36827,
+     "pct_disposed": 59.21,
      "pending": [
-      8201,
-      10723,
-      6511,
+      7974,
+      10666,
+      6734,
       0
      ]
     },
     {
      "name": "Manipur",
-     "received": 885,
-     "disposed": 46,
-     "pct_disposed": 5.2,
+     "received": 891,
+     "disposed": 48,
+     "pct_disposed": 5.39,
      "pending": [
-      92,
-      468,
-      279,
+      98,
+      456,
+      289,
       0
      ]
     },
     {
      "name": "Madhya Pradesh",
-     "received": 56787,
-     "disposed": 44375,
-     "pct_disposed": 78.14,
+     "received": 57166,
+     "disposed": 44626,
+     "pct_disposed": 78.06,
      "pending": [
-      6315,
-      4349,
-      1748,
+      6316,
+      4441,
+      1783,
       0
      ]
     },
     {
      "name": "Mizoram",
-     "received": 211,
+     "received": 212,
      "disposed": 159,
-     "pct_disposed": 75.36,
+     "pct_disposed": 75.0,
      "pending": [
-      33,
+      34,
       16,
       3,
       0
@@ -3722,71 +3732,71 @@
     },
     {
      "name": "Nagaland",
-     "received": 215,
+     "received": 217,
      "disposed": 91,
-     "pct_disposed": 42.33,
+     "pct_disposed": 41.94,
      "pending": [
-      11,
-      51,
-      62,
+      12,
+      50,
+      64,
       0
      ]
     },
     {
      "name": "Odisha",
-     "received": 19932,
-     "disposed": 13735,
-     "pct_disposed": 68.91,
+     "received": 20049,
+     "disposed": 13792,
+     "pct_disposed": 68.79,
      "pending": [
-      2296,
-      2624,
-      1277,
+      2275,
+      2651,
+      1331,
       0
      ]
     },
     {
      "name": "Punjab",
-     "received": 22223,
-     "disposed": 14730,
-     "pct_disposed": 66.28,
+     "received": 22389,
+     "disposed": 14789,
+     "pct_disposed": 66.05,
      "pending": [
-      2636,
-      2290,
-      2567,
+      2652,
+      2271,
+      2677,
       0
      ]
     },
     {
      "name": "Union Territory of Puducherry",
-     "received": 2523,
-     "disposed": 2173,
-     "pct_disposed": 86.13,
+     "received": 2531,
+     "disposed": 2202,
+     "pct_disposed": 87.0,
      "pending": [
-      226,
-      102,
-      22,
+      192,
+      113,
+      24,
       0
      ]
     },
     {
      "name": "Rajasthan",
-     "received": 54359,
-     "disposed": 51555,
-     "pct_disposed": 94.84,
+     "received": 54723,
+     "disposed": 52023,
+     "pct_disposed": 95.07,
      "pending": [
-      2349,
-      223,
-      232,
+      2247,
+      220,
+      233,
       0
      ]
     },
     {
      "name": "Sikkim",
-     "received": 206,
+     "received": 208,
      "disposed": 176,
-     "pct_disposed": 85.44,
+     "pct_disposed": 84.62,
      "pending": [
-      11,
+      13,
       12,
       7,
       0
@@ -3794,73 +3804,73 @@
     },
     {
      "name": "Telangana",
-     "received": 13894,
-     "disposed": 13747,
-     "pct_disposed": 98.94,
+     "received": 13987,
+     "disposed": 13789,
+     "pct_disposed": 98.58,
      "pending": [
-      128,
+      178,
       7,
-      12,
+      13,
       0
      ]
     },
     {
      "name": "Tamil Nadu",
-     "received": 34735,
-     "disposed": 30462,
-     "pct_disposed": 87.7,
+     "received": 34982,
+     "disposed": 30602,
+     "pct_disposed": 87.48,
      "pending": [
-      3095,
-      836,
-      342,
+      3161,
+      870,
+      349,
       0
      ]
     },
     {
      "name": "Tripura",
-     "received": 2002,
-     "disposed": 1741,
-     "pct_disposed": 86.96,
+     "received": 2016,
+     "disposed": 1750,
+     "pct_disposed": 86.81,
      "pending": [
-      107,
-      105,
-      49,
+      111,
+      104,
+      51,
       0
      ]
     },
     {
      "name": "Uttarakhand",
-     "received": 17750,
-     "disposed": 16191,
-     "pct_disposed": 91.22,
+     "received": 17935,
+     "disposed": 16264,
+     "pct_disposed": 90.68,
      "pending": [
-      1103,
-      348,
-      108,
+      1211,
+      351,
+      109,
       0
      ]
     },
     {
      "name": "Uttar Pradesh",
-     "received": 360882,
-     "disposed": 337400,
-     "pct_disposed": 93.49,
+     "received": 363635,
+     "disposed": 340293,
+     "pct_disposed": 93.58,
      "pending": [
-      20737,
-      1547,
-      1198,
+      20575,
+      1508,
+      1259,
       0
      ]
     },
     {
      "name": "West Bengal",
-     "received": 29197,
-     "disposed": 5334,
-     "pct_disposed": 18.27,
+     "received": 29407,
+     "disposed": 5401,
+     "pct_disposed": 18.37,
      "pending": [
-      4693,
-      11434,
-      7736,
+      4708,
+      11253,
+      8045,
       0
      ]
     }
@@ -3868,346 +3878,346 @@
   },
   "source": "DARPG, Centralized Public Grievance Redress and Monitoring System (CPGRAMS) dashboard",
   "source_url": "https://pgportal.gov.in/darpgdashboard",
-  "read_at": "2026-12-27T18:13:02+00:00"
+  "read_at": "2026-12-29T20:19:19+00:00"
  },
  "msme": {
   "states": [
    {
     "name": "Maharashtra",
-    "micro": 8504498,
-    "small": 84026,
-    "medium": 7956,
-    "udyam": 8596480,
-    "uap": 4458453,
-    "total": 13054933
+    "micro": 8515963,
+    "small": 84024,
+    "medium": 7958,
+    "udyam": 8607945,
+    "uap": 4464110,
+    "total": 13072055
    },
    {
     "name": "Uttar Pradesh",
-    "micro": 6113809,
-    "small": 45674,
+    "micro": 6124765,
+    "small": 45679,
     "medium": 3076,
-    "udyam": 6162559,
-    "uap": 6169874,
-    "total": 12332433
+    "udyam": 6173520,
+    "uap": 6180565,
+    "total": 12354085
    },
    {
     "name": "Tamil Nadu",
-    "micro": 4893547,
-    "small": 43166,
-    "medium": 3210,
-    "udyam": 4939923,
-    "uap": 3004234,
-    "total": 7944157
+    "micro": 4901978,
+    "small": 43171,
+    "medium": 3212,
+    "udyam": 4948361,
+    "uap": 3008016,
+    "total": 7956377
    },
    {
     "name": "Rajasthan",
-    "micro": 3718125,
-    "small": 30133,
+    "micro": 3724083,
+    "small": 30138,
     "medium": 1886,
-    "udyam": 3750144,
-    "uap": 2378301,
-    "total": 6128445
+    "udyam": 3756107,
+    "uap": 2382387,
+    "total": 6138494
    },
    {
     "name": "Gujarat",
-    "micro": 3540489,
-    "small": 61635,
-    "medium": 4925,
-    "udyam": 3607049,
-    "uap": 2034555,
-    "total": 5641604
+    "micro": 3546021,
+    "small": 61630,
+    "medium": 4929,
+    "udyam": 3612580,
+    "uap": 2036542,
+    "total": 5649122
    },
    {
     "name": "Karnataka",
-    "micro": 3089255,
-    "small": 34864,
-    "medium": 2646,
-    "udyam": 3126765,
-    "uap": 3350494,
-    "total": 6477259
+    "micro": 3094678,
+    "small": 34866,
+    "medium": 2648,
+    "udyam": 3132192,
+    "uap": 3353965,
+    "total": 6486157
    },
    {
     "name": "Madhya Pradesh",
-    "micro": 2909463,
-    "small": 22295,
-    "medium": 1395,
-    "udyam": 2933153,
-    "uap": 3418752,
-    "total": 6351905
+    "micro": 2914162,
+    "small": 22298,
+    "medium": 1394,
+    "udyam": 2937854,
+    "uap": 3422788,
+    "total": 6360642
    },
    {
     "name": "West Bengal",
-    "micro": 2800761,
-    "small": 27445,
-    "medium": 2016,
-    "udyam": 2830222,
-    "uap": 4356872,
-    "total": 7187094
+    "micro": 2809013,
+    "small": 27446,
+    "medium": 2017,
+    "udyam": 2838476,
+    "uap": 4361572,
+    "total": 7200048
    },
    {
     "name": "Telangana",
-    "micro": 2597703,
-    "small": 22722,
-    "medium": 2013,
-    "udyam": 2622438,
-    "uap": 2714682,
-    "total": 5337120
+    "micro": 2603272,
+    "small": 22729,
+    "medium": 2015,
+    "udyam": 2628016,
+    "uap": 2717925,
+    "total": 5345941
    },
    {
     "name": "Andhra Pradesh",
-    "micro": 2591954,
-    "small": 18345,
-    "medium": 1103,
-    "udyam": 2611402,
-    "uap": 2605875,
-    "total": 5217277
+    "micro": 2597471,
+    "small": 18353,
+    "medium": 1104,
+    "udyam": 2616928,
+    "uap": 2608443,
+    "total": 5225371
    },
    {
     "name": "Bihar",
-    "micro": 2466288,
-    "small": 14060,
+    "micro": 2471367,
+    "small": 14067,
     "medium": 674,
-    "udyam": 2481022,
-    "uap": 3441080,
-    "total": 5922102
+    "udyam": 2486108,
+    "uap": 3445849,
+    "total": 5931957
    },
    {
     "name": "Odisha",
-    "micro": 1882793,
-    "small": 11063,
+    "micro": 1886817,
+    "small": 11064,
     "medium": 655,
-    "udyam": 1894511,
-    "uap": 1548710,
-    "total": 3443221
+    "udyam": 1898536,
+    "uap": 1550677,
+    "total": 3449213
    },
    {
     "name": "Punjab",
-    "micro": 1854225,
-    "small": 18923,
+    "micro": 1855947,
+    "small": 18928,
     "medium": 1407,
-    "udyam": 1874555,
-    "uap": 836787,
-    "total": 2711342
+    "udyam": 1876282,
+    "uap": 837976,
+    "total": 2714258
    },
    {
     "name": "Haryana",
-    "micro": 1661195,
-    "small": 26086,
-    "medium": 2044,
-    "udyam": 1689325,
-    "uap": 1156992,
-    "total": 2846317
+    "micro": 1663749,
+    "small": 26094,
+    "medium": 2043,
+    "udyam": 1691886,
+    "uap": 1159057,
+    "total": 2850943
    },
    {
     "name": "Assam",
-    "micro": 1461379,
-    "small": 7263,
-    "medium": 561,
-    "udyam": 1469203,
-    "uap": 899561,
-    "total": 2368764
+    "micro": 1464808,
+    "small": 7265,
+    "medium": 562,
+    "udyam": 1472635,
+    "uap": 901532,
+    "total": 2374167
    },
    {
     "name": "Kerala",
-    "micro": 1319509,
-    "small": 13969,
-    "medium": 873,
-    "udyam": 1334351,
-    "uap": 1151343,
-    "total": 2485694
+    "micro": 1322002,
+    "small": 13973,
+    "medium": 874,
+    "udyam": 1336849,
+    "uap": 1152272,
+    "total": 2489121
    },
    {
     "name": "Delhi",
-    "micro": 1265095,
-    "small": 31935,
+    "micro": 1267380,
+    "small": 31942,
     "medium": 3216,
-    "udyam": 1300246,
-    "uap": 844842,
-    "total": 2145088
+    "udyam": 1302538,
+    "uap": 846184,
+    "total": 2148722
    },
    {
     "name": "Jharkhand",
-    "micro": 970465,
+    "micro": 972181,
     "small": 6618,
     "medium": 391,
-    "udyam": 977474,
-    "uap": 1123816,
-    "total": 2101290
+    "udyam": 979190,
+    "uap": 1125122,
+    "total": 2104312
    },
    {
     "name": "Chhattisgarh",
-    "micro": 883686,
-    "small": 9424,
+    "micro": 885447,
+    "small": 9426,
     "medium": 805,
-    "udyam": 893915,
-    "uap": 887535,
-    "total": 1781450
+    "udyam": 895678,
+    "uap": 888681,
+    "total": 1784359
    },
    {
     "name": "Jammu and Kashmir",
-    "micro": 731539,
+    "micro": 732140,
     "small": 3581,
     "medium": 236,
-    "udyam": 735356,
-    "uap": 324603,
-    "total": 1059959
+    "udyam": 735957,
+    "uap": 324750,
+    "total": 1060707
    },
    {
     "name": "Uttarakhand",
-    "micro": 542434,
-    "small": 4726,
+    "micro": 543252,
+    "small": 4727,
     "medium": 305,
-    "udyam": 547465,
-    "uap": 358353,
-    "total": 905818
+    "udyam": 548284,
+    "uap": 358879,
+    "total": 907163
    },
    {
     "name": "Himachal Pradesh",
-    "micro": 316158,
-    "small": 2864,
+    "micro": 316676,
+    "small": 2863,
     "medium": 228,
-    "udyam": 319250,
-    "uap": 145989,
-    "total": 465239
+    "udyam": 319767,
+    "uap": 146199,
+    "total": 465966
    },
    {
     "name": "Manipur",
-    "micro": 161664,
+    "micro": 161846,
     "small": 451,
     "medium": 18,
-    "udyam": 162133,
-    "uap": 70282,
-    "total": 232415
+    "udyam": 162315,
+    "uap": 70374,
+    "total": 232689
    },
    {
     "name": "Tripura",
-    "micro": 154169,
+    "micro": 154441,
     "small": 800,
     "medium": 51,
-    "udyam": 155020,
-    "uap": 226894,
-    "total": 381914
+    "udyam": 155292,
+    "uap": 227049,
+    "total": 382341
    },
    {
     "name": "Goa",
-    "micro": 110357,
+    "micro": 110574,
     "small": 1238,
     "medium": 81,
-    "udyam": 111676,
-    "uap": 55811,
-    "total": 167487
+    "udyam": 111893,
+    "uap": 55878,
+    "total": 167771
    },
    {
     "name": "Meghalaya",
-    "micro": 78524,
+    "micro": 78614,
     "small": 475,
     "medium": 30,
-    "udyam": 79029,
-    "uap": 35692,
-    "total": 114721
+    "udyam": 79119,
+    "uap": 35737,
+    "total": 114856
    },
    {
     "name": "Chandigarh",
-    "micro": 77260,
-    "small": 1407,
+    "micro": 77349,
+    "small": 1408,
     "medium": 140,
-    "udyam": 78807,
-    "uap": 41475,
-    "total": 120282
+    "udyam": 78897,
+    "uap": 41531,
+    "total": 120428
    },
    {
     "name": "Puducherry",
-    "micro": 76222,
-    "small": 712,
+    "micro": 76391,
+    "small": 713,
     "medium": 70,
-    "udyam": 77004,
-    "uap": 62218,
-    "total": 139222
+    "udyam": 77174,
+    "uap": 62269,
+    "total": 139443
    },
    {
     "name": "Nagaland",
-    "micro": 59879,
+    "micro": 59913,
     "small": 199,
     "medium": 12,
-    "udyam": 60090,
-    "uap": 35159,
-    "total": 95249
+    "udyam": 60124,
+    "uap": 35185,
+    "total": 95309
    },
    {
     "name": "Mizoram",
-    "micro": 45586,
+    "micro": 45634,
     "small": 216,
     "medium": 8,
-    "udyam": 45810,
-    "uap": 25109,
-    "total": 70919
+    "udyam": 45858,
+    "uap": 25127,
+    "total": 70985
    },
    {
     "name": "Arunachal Pradesh",
-    "micro": 40536,
-    "small": 430,
+    "micro": 40606,
+    "small": 431,
     "medium": 23,
-    "udyam": 40989,
-    "uap": 28358,
-    "total": 69347
+    "udyam": 41060,
+    "uap": 28373,
+    "total": 69433
    },
    {
     "name": "The Dadra and Nagar Haveli and Daman and Diu",
-    "micro": 32304,
+    "micro": 32357,
     "small": 983,
     "medium": 138,
-    "udyam": 33425,
-    "uap": 12581,
-    "total": 46006
+    "udyam": 33478,
+    "uap": 12596,
+    "total": 46074
    },
    {
     "name": "Sikkim",
-    "micro": 26875,
+    "micro": 26901,
     "small": 170,
     "medium": 17,
-    "udyam": 27062,
-    "uap": 19221,
-    "total": 46283
+    "udyam": 27088,
+    "uap": 19236,
+    "total": 46324
    },
    {
     "name": "Andaman and Nicobar Islands",
-    "micro": 22024,
+    "micro": 22052,
     "small": 180,
     "medium": 4,
-    "udyam": 22208,
-    "uap": 4880,
-    "total": 27088
+    "udyam": 22236,
+    "uap": 4884,
+    "total": 27120
    },
    {
     "name": "Ladakh",
-    "micro": 17144,
+    "micro": 17151,
     "small": 136,
     "medium": 3,
-    "udyam": 17283,
-    "uap": 6169,
-    "total": 23452
+    "udyam": 17290,
+    "uap": 6171,
+    "total": 23461
    },
    {
     "name": "Lakshadweep",
-    "micro": 2009,
+    "micro": 2017,
     "small": 1,
     "medium": 0,
-    "udyam": 2010,
+    "udyam": 2018,
     "uap": 934,
-    "total": 2944
+    "total": 2952
    }
   ],
   "total": {
-   "micro": 57018923,
-   "small": 548215,
-   "medium": 42216,
-   "udyam": 57609354,
-   "uap": 47836486,
-   "total": 105445840
+   "micro": 57119018,
+   "small": 548283,
+   "medium": 42230,
+   "udyam": 57709531,
+   "uap": 47898835,
+   "total": 105608366
   },
   "source": "Ministry of MSME dashboard, state-wise Udyam registration",
   "source_url": "https://dashboard.msme.gov.in/Udyam_Statewise.aspx",
-  "read_at": "2026-12-27T18:13:20+00:00",
+  "read_at": "2026-12-29T20:19:36+00:00",
   "history": [
    {
     "date": "2026-11-08",
@@ -4418,11 +4428,23 @@
     "date": "2026-12-27",
     "udyam": 57609354,
     "total": 105445840
+   },
+   {
+    "date": "2026-12-29",
+    "udyam": 57709531,
+    "total": 105608366
    }
   ]
  },
  "consultations": {
   "items": [
+   {
+    "regulator": "RBI",
+    "date": "2026-12-29",
+    "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64278",
+    "kind": "Draft for comments"
+   },
    {
     "regulator": "SEBI",
     "date": "2026-12-24",
@@ -4600,13 +4622,6 @@
     "date": "2026-08-07",
     "title": "RBI invites public comments on the draft Directions on ‘Credit Valuation Adjustment (CVA) Framework’",
     "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63314",
-    "kind": "Draft for comments"
-   },
-   {
-    "regulator": "RBI",
-    "date": "2026-08-07",
-    "title": "RBI invites comments on the draft “Reserve Bank of India (Commercial Banks – Prudential Norms on Capital Adequacy) Eleventh Amendment Directions, 2026”",
-    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63313",
     "kind": "Draft for comments"
    },
    {
@@ -4806,7 +4821,7 @@
     "page": "https://irdai.gov.in/exposure-drafts"
    }
   },
-  "read_at": "2026-12-27T18:13:26+00:00"
+  "read_at": "2026-12-29T20:19:44+00:00"
  },
  "milestones": [
   {
