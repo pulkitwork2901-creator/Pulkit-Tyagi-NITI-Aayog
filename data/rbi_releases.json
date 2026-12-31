@@ -7407,7 +7407,24 @@
      "nri_deposits": 0.7
     }
    }
+  },
+  "64297": {
+   "kind": "sectoral",
+   "title": "Sectoral Deployment of Bank Credit – November 2026",
+   "date": "Dec 31, 2026",
+   "data": {
+    "2026-11": {
+     "credit_agri": 18.0,
+     "credit_agri_year_ago": 8.7,
+     "credit_industry": 19.9,
+     "credit_industry_year_ago": 9.4,
+     "credit_services": 25.1,
+     "credit_services_year_ago": 12.1,
+     "credit_personal": 15.9,
+     "credit_personal_year_ago": 12.6
+    }
+   }
   }
  },
- "fetched_at": "2026-12-30"
+ "fetched_at": "2026-12-31"
 }

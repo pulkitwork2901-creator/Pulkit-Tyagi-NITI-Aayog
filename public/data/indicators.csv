@@ -757,7 +757,7 @@ crude_basket,Crude oil price (Indian basket),Prices and inflation,Aug 2026,2026-
 crude_basket,Crude oil price (Indian basket),Prices and inflation,Sep 2026,2026-09-30,116.09,US$ per barrel,"PPAC, Crude Oil FOB Price (Indian Basket)"
 crude_basket,Crude oil price (Indian basket),Prices and inflation,Oct 2026,2026-10-31,119.91,US$ per barrel,"PPAC, Crude Oil FOB Price (Indian Basket)"
 crude_basket,Crude oil price (Indian basket),Prices and inflation,Nov 2026,2026-11-30,93.28,US$ per barrel,"PPAC, Crude Oil FOB Price (Indian Basket)"
-crude_basket,Crude oil price (Indian basket),Prices and inflation,Dec 2026 (to date),2026-12-31,91.35,US$ per barrel,"PPAC, Crude Oil FOB Price (Indian Basket)"
+crude_basket,Crude oil price (Indian basket),Prices and inflation,Dec 2026 (to date),2026-12-31,90.98,US$ per barrel,"PPAC, Crude Oil FOB Price (Indian Basket)"
 crude_basket_inr,Crude oil price in rupees,Prices and inflation,Dec 2021,2021-12-31,5446,₹ per barrel,PPAC Indian basket (US$) x RBI reference rate (month end)
 crude_basket_inr,Crude oil price in rupees,Prices and inflation,Jan 2022,2022-01-31,6347,₹ per barrel,PPAC Indian basket (US$) x RBI reference rate (month end)
 crude_basket_inr,Crude oil price in rupees,Prices and inflation,Feb 2022,2022-02-28,7101,₹ per barrel,PPAC Indian basket (US$) x RBI reference rate (month end)
@@ -1471,6 +1471,7 @@ credit_agri,Credit to agriculture and allied activities,Banking and credit,Jul 2
 credit_agri,Credit to agriculture and allied activities,Banking and credit,Aug 2026,2026-08-31,17.2,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_agri,Credit to agriculture and allied activities,Banking and credit,Sep 2026,2026-09-30,19.5,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_agri,Credit to agriculture and allied activities,Banking and credit,Oct 2026,2026-10-31,17.6,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
+credit_agri,Credit to agriculture and allied activities,Banking and credit,Nov 2026,2026-11-30,18.0,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_industry,Credit to industry,Banking and credit,Jan 2021,2021-01-31,0.7,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_industry,Credit to industry,Banking and credit,Feb 2021,2021-02-28,1.0,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_industry,Credit to industry,Banking and credit,Mar 2021,2021-03-31,-0.4,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
@@ -1541,6 +1542,7 @@ credit_industry,Credit to industry,Banking and credit,Jul 2026,2026-07-31,20.0,%
 credit_industry,Credit to industry,Banking and credit,Aug 2026,2026-08-31,18.2,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_industry,Credit to industry,Banking and credit,Sep 2026,2026-09-30,19.5,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_industry,Credit to industry,Banking and credit,Oct 2026,2026-10-31,18.1,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
+credit_industry,Credit to industry,Banking and credit,Nov 2026,2026-11-30,19.9,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_services,Credit to services,Banking and credit,Jan 2021,2021-01-31,8.1,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_services,Credit to services,Banking and credit,Feb 2021,2021-02-28,8.8,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_services,Credit to services,Banking and credit,Mar 2021,2021-03-31,3.0,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
@@ -1611,6 +1613,7 @@ credit_services,Credit to services,Banking and credit,Jul 2026,2026-07-31,22.9,%
 credit_services,Credit to services,Banking and credit,Aug 2026,2026-08-31,24.3,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_services,Credit to services,Banking and credit,Sep 2026,2026-09-30,28.3,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_services,Credit to services,Banking and credit,Oct 2026,2026-10-31,24.3,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
+credit_services,Credit to services,Banking and credit,Nov 2026,2026-11-30,25.1,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_personal,Personal loans,Banking and credit,Jan 2021,2021-01-31,8.7,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_personal,Personal loans,Banking and credit,Feb 2021,2021-02-28,9.6,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_personal,Personal loans,Banking and credit,Mar 2021,2021-03-31,10.7,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
@@ -1681,6 +1684,7 @@ credit_personal,Personal loans,Banking and credit,Jul 2026,2026-07-31,16.2,% YoY
 credit_personal,Personal loans,Banking and credit,Aug 2026,2026-08-31,16.9,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_personal,Personal loans,Banking and credit,Sep 2026,2026-09-30,17.3,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 credit_personal,Personal loans,Banking and credit,Oct 2026,2026-10-31,15.1,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
+credit_personal,Personal loans,Banking and credit,Nov 2026,2026-11-30,15.9,% YoY,"RBI, Sectoral Deployment of Bank Credit (monthly release)"
 deposit_growth,Bank deposit growth,Banking and credit,Dec 2021,2021-12-31,10.2881,% YoY,"RBI Database on Indian Economy (DBIE), Macro-economic Indicators"
 deposit_growth,Bank deposit growth,Banking and credit,Jan 2022,2022-01-28,8.3076,% YoY,"RBI Database on Indian Economy (DBIE), Macro-economic Indicators"
 deposit_growth,Bank deposit growth,Banking and credit,Feb 2022,2022-02-25,8.5977,% YoY,"RBI Database on Indian Economy (DBIE), Macro-economic Indicators"
