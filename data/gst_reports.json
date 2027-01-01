@@ -49,7 +49,17 @@
    "gross": 216548.0,
    "source_url": "https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_nov_2026_for_publishing.pdf",
    "posted": "01/12/2026"
+  },
+  "2026-12": {
+   "domestic_year_ago": 122574.0,
+   "domestic": 144476.0,
+   "imports_year_ago": 51977.0,
+   "imports": 71887.0,
+   "gross_year_ago": 174550.0,
+   "gross": 216363.0,
+   "source_url": "https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_dec_2026_for_publishing.pdf",
+   "posted": "01/01/2027"
   }
  },
- "fetched_at": "2026-12-31"
+ "fetched_at": "2027-01-01"
 }

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T20:06:25+00:00",
+ "generated_at": "2027-01-01T20:16:34+00:00",
  "sources": {
   "mospi": {
    "status": "ok",
-   "fetched_at": "2026-12-31T20:06:25+00:00",
+   "fetched_at": "2027-01-01T20:16:34+00:00",
    "message": null
   },
   "rbi": {
@@ -12,7 +12,7 @@
    "message": null,
    "skipped": [],
    "latest_reading": "2026-12-11",
-   "age_days": 20
+   "age_days": 21
   }
  },
  "indicators": [
@@ -4560,12 +4560,12 @@
    "change_unit": "$",
    "id": "crude_basket",
    "mode": "ppac",
-   "value": 90.98,
+   "value": 90.81,
    "unit": "US$ per barrel",
-   "period": "Dec 2026 (to date)",
+   "period": "Dec 2026",
    "compare_value": 93.28,
    "compare_period": "Nov 2026",
-   "change": -2.3,
+   "change": -2.47,
    "source": "PPAC, Crude Oil FOB Price (Indian Basket)",
    "source_url": "https://ppac.gov.in/prices/international-prices-of-crude-oil",
    "released": null,
@@ -4980,13 +4980,13 @@
     },
     {
      "date": "2026-12-31",
-     "label": "Dec 2026 (to date)",
+     "label": "Dec 2026",
      "short": "Dec 26",
-     "value": 90.98
+     "value": 90.81
     }
    ],
    "note": "Monthly average FOB price of the crude basket Indian refineries import (Brent Dated as the sweet grade, Oman and Dubai as the sour grade). PPAC does not publish monthly figures for 2022-23 on its site, so that year is a gap.",
-   "updated_at": "2026-12-31T20:06:25+00:00"
+   "updated_at": "2027-01-01T20:16:34+00:00"
   },
   {
    "label": "Crude oil price in rupees",
@@ -12574,14 +12574,14 @@
    "change_unit": "lakh cr",
    "id": "gst_gross",
    "mode": "gstn",
-   "value": 2.1655,
+   "value": 2.1636,
    "unit": "₹ lakh crore",
-   "period": "Nov 2026",
-   "compare_value": 1.7028,
-   "compare_period": "Nov 2025",
-   "change": 0.46,
+   "period": "Dec 2026",
+   "compare_value": 1.7455,
+   "compare_period": "Dec 2025",
+   "change": 0.42,
    "source": "GSTN, monthly GST revenue report (provisional)",
-   "source_url": "https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_nov_2026_for_publishing.pdf",
+   "source_url": "https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_dec_2026_for_publishing.pdf",
    "released": null,
    "history": [
     {
@@ -13009,10 +13009,16 @@
      "label": "Nov 2026",
      "short": "Nov 26",
      "value": 2.1655
+    },
+    {
+     "date": "2026-12-31",
+     "label": "Dec 2026",
+     "short": "Dec 26",
+     "value": 2.1636
     }
    ],
    "note": "Published gross collections. Up to October 2025 they include compensation cess; from November 2025 they do not, so the change against a year earlier is measured on the excluding-cess series.",
-   "updated_at": "2026-12-01T14:39:58+00:00"
+   "updated_at": "2027-01-01T20:16:34+00:00"
   },
   {
    "label": "GST on domestic transactions (gross)",
@@ -13022,14 +13028,14 @@
    "change_unit": "lakh cr",
    "id": "gst_domestic",
    "mode": "gstn",
-   "value": 1.5185,
+   "value": 1.4448,
    "unit": "₹ lakh crore",
-   "period": "Nov 2026",
-   "compare_value": 1.243,
-   "compare_period": "Nov 2025",
-   "change": 0.28,
+   "period": "Dec 2026",
+   "compare_value": 1.2257,
+   "compare_period": "Dec 2025",
+   "change": 0.22,
    "source": "GSTN, monthly GST revenue report (provisional)",
-   "source_url": "https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_nov_2026_for_publishing.pdf",
+   "source_url": "https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_dec_2026_for_publishing.pdf",
    "released": null,
    "history": [
     {
@@ -13061,10 +13067,16 @@
      "label": "Nov 2026",
      "short": "Nov 26",
      "value": 1.5185
+    },
+    {
+     "date": "2026-12-31",
+     "label": "Dec 2026",
+     "short": "Dec 26",
+     "value": 1.4448
     }
    ],
    "note": "GST on domestic transactions, as reported by GSTN for the month (provisional). Compared with the same month a year earlier, as stated in the same report, so both exclude compensation cess.",
-   "updated_at": "2026-12-01T14:39:58+00:00"
+   "updated_at": "2027-01-01T20:16:34+00:00"
   },
   {
    "label": "GST on imports (gross)",
@@ -13074,14 +13086,14 @@
    "change_unit": "lakh cr",
    "id": "gst_imports",
    "mode": "gstn",
-   "value": 0.647,
+   "value": 0.7189,
    "unit": "₹ lakh crore",
-   "period": "Nov 2026",
-   "compare_value": 0.4598,
-   "compare_period": "Nov 2025",
-   "change": 0.19,
+   "period": "Dec 2026",
+   "compare_value": 0.5198,
+   "compare_period": "Dec 2025",
+   "change": 0.2,
    "source": "GSTN, monthly GST revenue report (provisional)",
-   "source_url": "https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_nov_2026_for_publishing.pdf",
+   "source_url": "https://tutorial.gst.gov.in/downloads/news/final_monthly_gst_data_for_dec_2026_for_publishing.pdf",
    "released": null,
    "history": [
     {
@@ -13113,10 +13125,16 @@
      "label": "Nov 2026",
      "short": "Nov 26",
      "value": 0.647
+    },
+    {
+     "date": "2026-12-31",
+     "label": "Dec 2026",
+     "short": "Dec 26",
+     "value": 0.7189
     }
    ],
    "note": "GST on imports, as reported by GSTN for the month (provisional). Compared with the same month a year earlier, as stated in the same report, so both exclude compensation cess.",
-   "updated_at": "2026-12-01T14:39:58+00:00"
+   "updated_at": "2027-01-01T20:16:34+00:00"
   },
   {
    "label": "State government market borrowing",
