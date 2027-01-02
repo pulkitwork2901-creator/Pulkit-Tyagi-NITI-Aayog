@@ -1,31 +1,31 @@
 {
- "generated_at": "2027-01-01T20:17:22+00:00",
+ "generated_at": "2027-01-02T18:40:54+00:00",
  "status": {
   "wgi": {
    "state": "ok",
-   "checked_at": "2027-01-01T20:17:22+00:00"
+   "checked_at": "2027-01-02T18:40:54+00:00"
   },
   "ibbi": {
    "state": "ok",
-   "checked_at": "2027-01-01T20:17:22+00:00"
+   "checked_at": "2027-01-02T18:40:54+00:00"
   },
   "njdg": {
    "state": "ok",
-   "checked_at": "2027-01-01T20:17:22+00:00"
+   "checked_at": "2027-01-02T18:40:54+00:00"
   },
   "grievances": {
    "state": "stale",
    "error": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'",
-   "checked_at": "2027-01-01T20:17:22+00:00",
+   "checked_at": "2027-01-02T18:40:54+00:00",
    "last_ok": "2026-12-30T23:43:58+00:00"
   },
   "msme": {
    "state": "ok",
-   "checked_at": "2027-01-01T20:17:22+00:00"
+   "checked_at": "2027-01-02T18:40:54+00:00"
   },
   "consultations": {
    "state": "ok",
-   "checked_at": "2027-01-01T20:17:22+00:00"
+   "checked_at": "2027-01-02T18:40:54+00:00"
   }
  },
  "wgi": {
@@ -1783,86 +1783,86 @@
  },
  "njdg": {
   "source": "National Judicial Data Grid (eCommittee, Supreme Court of India)",
-  "read_at": "2027-01-01T20:17:34+00:00",
+  "read_at": "2027-01-02T18:41:01+00:00",
   "levels": {
    "district": {
-    "civil": 10631691,
-    "criminal": 39826614,
-    "total": 50458305,
+    "civil": 10631727,
+    "criminal": 39827496,
+    "total": 50459223,
     "ages": [
      {
       "band": "Under 1 year",
-      "civil": 2866483,
-      "criminal": 11700521,
-      "total": 14567004
+      "civil": 2866744,
+      "criminal": 11701672,
+      "total": 14568416
      },
      {
       "band": "1 to 3 years",
-      "civil": 3238708,
-      "criminal": 10446351,
-      "total": 13685059
+      "civil": 3238583,
+      "criminal": 10446249,
+      "total": 13684832
      },
      {
       "band": "3 to 5 years",
-      "civil": 1844866,
-      "criminal": 6096494,
-      "total": 7941360
+      "civil": 1844806,
+      "criminal": 6096403,
+      "total": 7941209
      },
      {
       "band": "5 to 10 years",
-      "civil": 1764609,
-      "criminal": 7222138,
-      "total": 8986747
+      "civil": 1764557,
+      "criminal": 7222075,
+      "total": 8986632
      },
      {
       "band": "Over 10 years",
-      "civil": 917189,
-      "criminal": 4361866,
-      "total": 5279055
+      "civil": 917201,
+      "criminal": 4361853,
+      "total": 5279054
      }
     ],
-    "instituted_last_month": 3870107,
-    "disposed_last_month": 3157524,
+    "instituted_last_month": 3870296,
+    "disposed_last_month": 3157891,
     "source_url": "https://njdg.ecourts.gov.in/njdg_v3/"
    },
    "high_courts": {
-    "civil": 4516870,
-    "criminal": 2007819,
-    "total": 6524689,
+    "civil": 4517886,
+    "criminal": 2008406,
+    "total": 6526292,
     "ages": [
      {
       "band": "Under 1 year",
-      "civil": 817614,
-      "criminal": 425547,
-      "total": 1243161
+      "civil": 818921,
+      "criminal": 426215,
+      "total": 1245136
      },
      {
       "band": "1 to 3 years",
-      "civil": 999162,
-      "criminal": 424474,
-      "total": 1423636
+      "civil": 999098,
+      "criminal": 424428,
+      "total": 1423526
      },
      {
       "band": "3 to 5 years",
-      "civil": 631008,
-      "criminal": 266295,
-      "total": 897303
+      "civil": 630977,
+      "criminal": 266271,
+      "total": 897248
      },
      {
       "band": "5 to 10 years",
-      "civil": 971795,
-      "criminal": 347546,
-      "total": 1319341
+      "civil": 971701,
+      "criminal": 347535,
+      "total": 1319236
      },
      {
       "band": "Over 10 years",
-      "civil": 1097291,
+      "civil": 1097189,
       "criminal": 543957,
-      "total": 1641248
+      "total": 1641146
      }
     ],
-    "instituted_last_month": 236786,
-    "disposed_last_month": 200731,
+    "instituted_last_month": 236480,
+    "disposed_last_month": 201465,
     "source_url": "https://njdg.ecourts.gov.in/hcnjdg_v2/"
    }
   },
@@ -2097,6 +2097,11 @@
      "date": "2027-01-01",
      "total": 50458305,
      "over_10_years": 5279055
+    },
+    {
+     "date": "2027-01-02",
+     "total": 50459223,
+     "over_10_years": 5279054
     }
    ],
    "high_courts": [
@@ -2329,6 +2334,11 @@
      "date": "2027-01-01",
      "total": 6524689,
      "over_10_years": 1641248
+    },
+    {
+     "date": "2027-01-02",
+     "total": 6526292,
+     "over_10_years": 1641146
     }
    ]
   }
@@ -3916,340 +3926,340 @@
   "states": [
    {
     "name": "Maharashtra",
-    "micro": 8526580,
-    "small": 84041,
-    "medium": 7959,
-    "udyam": 8618580,
-    "uap": 4474301,
-    "total": 13092881
+    "micro": 8532099,
+    "small": 84044,
+    "medium": 7958,
+    "udyam": 8624101,
+    "uap": 4480894,
+    "total": 13104995
    },
    {
     "name": "Uttar Pradesh",
-    "micro": 6133632,
-    "small": 45681,
-    "medium": 3075,
-    "udyam": 6182388,
-    "uap": 6198617,
-    "total": 12381005
+    "micro": 6138656,
+    "small": 45686,
+    "medium": 3076,
+    "udyam": 6187418,
+    "uap": 6207072,
+    "total": 12394490
    },
    {
     "name": "Tamil Nadu",
-    "micro": 4906774,
-    "small": 43172,
+    "micro": 4909797,
+    "small": 43177,
     "medium": 3212,
-    "udyam": 4953158,
-    "uap": 3013326,
-    "total": 7966484
+    "udyam": 4956186,
+    "uap": 3017194,
+    "total": 7973380
    },
    {
     "name": "Rajasthan",
-    "micro": 3728785,
-    "small": 30145,
+    "micro": 3731330,
+    "small": 30150,
     "medium": 1885,
-    "udyam": 3760815,
-    "uap": 2389498,
-    "total": 6150313
+    "udyam": 3763365,
+    "uap": 2392875,
+    "total": 6156240
    },
    {
     "name": "Gujarat",
-    "micro": 3551705,
-    "small": 61645,
+    "micro": 3554263,
+    "small": 61649,
     "medium": 4927,
-    "udyam": 3618277,
-    "uap": 2041454,
-    "total": 5659731
+    "udyam": 3620839,
+    "uap": 2044287,
+    "total": 5665126
    },
    {
     "name": "Karnataka",
-    "micro": 3099235,
-    "small": 34871,
+    "micro": 3101504,
+    "small": 34876,
     "medium": 2650,
-    "udyam": 3136756,
-    "uap": 3362743,
-    "total": 6499499
+    "udyam": 3139030,
+    "uap": 3367727,
+    "total": 6506757
    },
    {
     "name": "Madhya Pradesh",
-    "micro": 2918000,
-    "small": 22306,
+    "micro": 2920068,
+    "small": 22309,
     "medium": 1394,
-    "udyam": 2941700,
-    "uap": 3429227,
-    "total": 6370927
+    "udyam": 2943771,
+    "uap": 3432991,
+    "total": 6376762
    },
    {
     "name": "West Bengal",
-    "micro": 2814482,
-    "small": 27446,
+    "micro": 2817729,
+    "small": 27448,
     "medium": 2017,
-    "udyam": 2843945,
-    "uap": 4371131,
-    "total": 7215076
+    "udyam": 2847194,
+    "uap": 4375083,
+    "total": 7222277
    },
    {
     "name": "Telangana",
-    "micro": 2607133,
-    "small": 22730,
+    "micro": 2609479,
+    "small": 22731,
     "medium": 2015,
-    "udyam": 2631878,
-    "uap": 2723152,
-    "total": 5355030
+    "udyam": 2634225,
+    "uap": 2725140,
+    "total": 5359365
    },
    {
     "name": "Andhra Pradesh",
-    "micro": 2600789,
-    "small": 18359,
+    "micro": 2603106,
+    "small": 18357,
     "medium": 1104,
-    "udyam": 2620252,
-    "uap": 2613194,
-    "total": 5233446
+    "udyam": 2622567,
+    "uap": 2614906,
+    "total": 5237473
    },
    {
     "name": "Bihar",
-    "micro": 2474314,
-    "small": 14074,
+    "micro": 2476566,
+    "small": 14076,
     "medium": 674,
-    "udyam": 2489062,
-    "uap": 3455699,
-    "total": 5944761
+    "udyam": 2491316,
+    "uap": 3458239,
+    "total": 5949555
    },
    {
     "name": "Odisha",
-    "micro": 1888958,
+    "micro": 1890572,
     "small": 11063,
     "medium": 655,
-    "udyam": 1900676,
-    "uap": 1553989,
-    "total": 3454665
+    "udyam": 1902290,
+    "uap": 1555646,
+    "total": 3457936
    },
    {
     "name": "Punjab",
-    "micro": 1857863,
-    "small": 18930,
+    "micro": 1858853,
+    "small": 18933,
     "medium": 1407,
-    "udyam": 1878200,
-    "uap": 839848,
-    "total": 2718048
+    "udyam": 1879193,
+    "uap": 840616,
+    "total": 2719809
    },
    {
     "name": "Haryana",
-    "micro": 1665757,
-    "small": 26098,
+    "micro": 1666859,
+    "small": 26099,
     "medium": 2043,
-    "udyam": 1693898,
-    "uap": 1162879,
-    "total": 2856777
+    "udyam": 1695001,
+    "uap": 1164285,
+    "total": 2859286
    },
    {
     "name": "Assam",
-    "micro": 1467368,
-    "small": 7268,
+    "micro": 1469387,
+    "small": 7269,
     "medium": 562,
-    "udyam": 1475198,
-    "uap": 905239,
-    "total": 2380437
+    "udyam": 1477218,
+    "uap": 906520,
+    "total": 2383738
    },
    {
     "name": "Kerala",
-    "micro": 1324331,
-    "small": 13977,
+    "micro": 1324956,
+    "small": 13978,
     "medium": 874,
-    "udyam": 1339182,
-    "uap": 1154673,
-    "total": 2493855
+    "udyam": 1339808,
+    "uap": 1155408,
+    "total": 2495216
    },
    {
     "name": "Delhi",
-    "micro": 1269063,
-    "small": 31946,
+    "micro": 1270008,
+    "small": 31949,
     "medium": 3216,
-    "udyam": 1304225,
-    "uap": 849298,
-    "total": 2153523
+    "udyam": 1305173,
+    "uap": 850278,
+    "total": 2155451
    },
    {
     "name": "Jharkhand",
-    "micro": 973162,
-    "small": 6617,
+    "micro": 973990,
+    "small": 6618,
     "medium": 390,
-    "udyam": 980169,
-    "uap": 1127881,
-    "total": 2108050
+    "udyam": 980998,
+    "uap": 1128675,
+    "total": 2109673
    },
    {
     "name": "Chhattisgarh",
-    "micro": 886735,
+    "micro": 887455,
     "small": 9426,
     "medium": 805,
-    "udyam": 896966,
-    "uap": 891061,
-    "total": 1788027
+    "udyam": 897686,
+    "uap": 891938,
+    "total": 1789624
    },
    {
     "name": "Jammu and Kashmir",
-    "micro": 732902,
-    "small": 3579,
+    "micro": 733254,
+    "small": 3580,
     "medium": 237,
-    "udyam": 736718,
-    "uap": 325197,
-    "total": 1061915
+    "udyam": 737071,
+    "uap": 325368,
+    "total": 1062439
    },
    {
     "name": "Uttarakhand",
-    "micro": 543956,
-    "small": 4727,
+    "micro": 544365,
+    "small": 4728,
     "medium": 305,
-    "udyam": 548988,
-    "uap": 359719,
-    "total": 908707
+    "udyam": 549398,
+    "uap": 360086,
+    "total": 909484
    },
    {
     "name": "Himachal Pradesh",
-    "micro": 317052,
+    "micro": 317250,
     "small": 2864,
     "medium": 229,
-    "udyam": 320145,
-    "uap": 146866,
-    "total": 467011
+    "udyam": 320343,
+    "uap": 147159,
+    "total": 467502
    },
    {
     "name": "Manipur",
-    "micro": 161937,
+    "micro": 162008,
     "small": 451,
     "medium": 18,
-    "udyam": 162406,
-    "uap": 70534,
-    "total": 232940
+    "udyam": 162477,
+    "uap": 70576,
+    "total": 233053
    },
    {
     "name": "Tripura",
-    "micro": 154614,
-    "small": 800,
+    "micro": 154710,
+    "small": 801,
     "medium": 51,
-    "udyam": 155465,
-    "uap": 227436,
-    "total": 382901
+    "udyam": 155562,
+    "uap": 227566,
+    "total": 383128
    },
    {
     "name": "Goa",
-    "micro": 110707,
+    "micro": 110777,
     "small": 1239,
     "medium": 81,
-    "udyam": 112027,
-    "uap": 56003,
-    "total": 168030
+    "udyam": 112097,
+    "uap": 56053,
+    "total": 168150
    },
    {
     "name": "Meghalaya",
-    "micro": 78654,
+    "micro": 78686,
     "small": 475,
     "medium": 30,
-    "udyam": 79159,
-    "uap": 35811,
-    "total": 114970
+    "udyam": 79191,
+    "uap": 35878,
+    "total": 115069
    },
    {
     "name": "Chandigarh",
-    "micro": 77439,
+    "micro": 77485,
     "small": 1408,
     "medium": 140,
-    "udyam": 78987,
-    "uap": 41664,
-    "total": 120651
+    "udyam": 79033,
+    "uap": 41723,
+    "total": 120756
    },
    {
     "name": "Puducherry",
-    "micro": 76484,
+    "micro": 76540,
     "small": 713,
     "medium": 70,
-    "udyam": 77267,
-    "uap": 62359,
-    "total": 139626
+    "udyam": 77323,
+    "uap": 62443,
+    "total": 139766
    },
    {
     "name": "Nagaland",
-    "micro": 59948,
+    "micro": 59975,
     "small": 199,
     "medium": 12,
-    "udyam": 60159,
-    "uap": 35272,
-    "total": 95431
+    "udyam": 60186,
+    "uap": 35294,
+    "total": 95480
    },
    {
     "name": "Mizoram",
-    "micro": 45645,
+    "micro": 45648,
     "small": 216,
     "medium": 8,
-    "udyam": 45869,
-    "uap": 25175,
-    "total": 71044
+    "udyam": 45872,
+    "uap": 25182,
+    "total": 71054
    },
    {
     "name": "Arunachal Pradesh",
-    "micro": 40646,
-    "small": 430,
+    "micro": 40666,
+    "small": 431,
     "medium": 23,
-    "udyam": 41099,
-    "uap": 28436,
-    "total": 69535
+    "udyam": 41120,
+    "uap": 28447,
+    "total": 69567
    },
    {
     "name": "The Dadra and Nagar Haveli and Daman and Diu",
-    "micro": 32398,
+    "micro": 32430,
     "small": 983,
     "medium": 138,
-    "udyam": 33519,
-    "uap": 12639,
-    "total": 46158
+    "udyam": 33551,
+    "uap": 12647,
+    "total": 46198
    },
    {
     "name": "Sikkim",
-    "micro": 26888,
+    "micro": 26897,
     "small": 170,
     "medium": 17,
-    "udyam": 27075,
-    "uap": 19283,
-    "total": 46358
+    "udyam": 27084,
+    "uap": 19287,
+    "total": 46371
    },
    {
     "name": "Andaman and Nicobar Islands",
-    "micro": 22073,
+    "micro": 22079,
     "small": 180,
     "medium": 4,
-    "udyam": 22257,
-    "uap": 4895,
-    "total": 27152
+    "udyam": 22263,
+    "uap": 4897,
+    "total": 27160
    },
    {
     "name": "Ladakh",
-    "micro": 17169,
+    "micro": 17185,
     "small": 136,
     "medium": 3,
-    "udyam": 17308,
-    "uap": 6172,
-    "total": 23480
+    "udyam": 17324,
+    "uap": 6173,
+    "total": 23497
    },
    {
     "name": "Lakshadweep",
-    "micro": 2024,
+    "micro": 2028,
     "small": 1,
     "medium": 0,
-    "udyam": 2025,
+    "udyam": 2029,
     "uap": 934,
-    "total": 2959
+    "total": 2963
    }
   ],
   "total": {
-   "micro": 57195202,
-   "small": 548366,
+   "micro": 57238660,
+   "small": 548413,
    "medium": 42230,
-   "udyam": 57785798,
-   "uap": 48015605,
-   "total": 105801403
+   "udyam": 57829303,
+   "uap": 48069487,
+   "total": 105898790
   },
   "source": "Ministry of MSME dashboard, state-wise Udyam registration",
   "source_url": "https://dashboard.msme.gov.in/Udyam_Statewise.aspx",
-  "read_at": "2027-01-01T20:18:00+00:00",
+  "read_at": "2027-01-02T18:41:27+00:00",
   "history": [
    {
     "date": "2026-11-08",
@@ -4480,6 +4490,11 @@
     "date": "2027-01-01",
     "udyam": 57785798,
     "total": 105801403
+   },
+   {
+    "date": "2027-01-02",
+    "udyam": 57829303,
+    "total": 105898790
    }
   ]
  },
@@ -4868,7 +4883,7 @@
     "page": "https://irdai.gov.in/exposure-drafts"
    }
   },
-  "read_at": "2027-01-01T20:18:09+00:00"
+  "read_at": "2027-01-02T18:41:36+00:00"
  },
  "milestones": [
   {
